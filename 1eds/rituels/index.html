@@ -1342,6 +1342,33 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rituel-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⏱️ Rituel 10
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rituel-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⏱️ Rituel 11
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rituel-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⏱️ Rituel 12
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3701,6 +3728,33 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rituel-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⏱️ Rituel 10
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rituel-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⏱️ Rituel 11
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rituel-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⏱️ Rituel 12
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -4273,10 +4327,279 @@ y &amp;= \dfrac{1}{2}x-1
 </details>
 </div>
 </div>
+<hr />
+<h2 id="rituel-10">⏱️ Rituel 10<a class="headerlink" href="#rituel-10" title="Permanent link">⚓︎</a></h2>
+<div class="ritual-grid">
+<div class="q-card q-yellow">
+<p><span class="q-badge q-yellow">Q1</span> On considère l'arbre de probabilité ci-dessous. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</p>
+<script data-disable-cache="true" data-show-console="true" type="text/tikz">
+\begin{tikzpicture}[xscale=2.4,yscale=0.75,font=\small]
+    \coordinate (O) at (0,0);
+    \node (A)  at (1, 1.5) {$A$};
+    \node (Ab) at (1,-1.5) {$\overline{A}$};
+    \node (B1) at (2, 2.25) {$B$};
+    \node (N1) at (2, 0.75) {$\overline{B}$};
+    \node (B2) at (2,-0.75) {$B$};
+    \node (N2) at (2,-2.25) {$\overline{B}$};
+    \draw[thick] (O)  -- (A)  node[midway,above left]  {$0{,}6$};
+    \draw[thick] (O)  -- (Ab) node[midway,below left]  {$0{,}4$};
+    \draw[thick] (A)  -- (B1) node[midway,above]       {$0{,}7$};
+    \draw[thick] (A)  -- (N1) node[midway,below]       {$0{,}3$};
+    \draw[thick] (Ab) -- (B2) node[midway,above]       {$0{,}2$};
+    \draw[thick] (Ab) -- (N2) node[midway,below]       {$0{,}8$};
+\end{tikzpicture}
+</script>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p>On suit le chemin <span class="arithmatex">\(A\)</span> puis <span class="arithmatex">\(B\)</span> et on multiplie les probabilités portées par les branches :</p>
+<p><span class="arithmatex">\(P(A\cap B)=P(A)\times P_A(B)=0{,}6\times0{,}7=0{,}42\)</span>.</p>
+</details>
+</div>
+<div class="q-card q-green">
+<p><span class="q-badge q-green">Q2</span> Une culture de pois comporte des pois jaunes ou verts, lisses ou ridés. Le tableau ci-dessous est partiellement renseigné à partir des observations effectuées sur un grand nombre de pois de cette culture.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: center;">Pois jaunes (<span class="arithmatex">\(J\)</span>)</th>
+<th style="text-align: center;">Pois verts (<span class="arithmatex">\(\overline{J}\)</span>)</th>
+<th style="text-align: center;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Pois ridés (<span class="arithmatex">\(R\)</span>)</td>
+<td style="text-align: center;"><span class="arithmatex">\(100\)</span></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><span class="arithmatex">\(600\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Pois lisses (<span class="arithmatex">\(\overline{R}\)</span>)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Total</td>
+<td style="text-align: center;"><span class="arithmatex">\(300\)</span></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><span class="arithmatex">\(10\,000\)</span></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Compléter le tableau des effectifs.</li>
+<li>On choisit un pois au hasard dans la culture. Calculer <span class="arithmatex">\(P_J(R)\)</span> et interpréter ce résultat dans le contexte.</li>
+</ol>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<ol>
+<li>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: center;">Pois jaunes (<span class="arithmatex">\(J\)</span>)</th>
+<th style="text-align: center;">Pois verts (<span class="arithmatex">\(\overline{J}\)</span>)</th>
+<th style="text-align: center;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Pois ridés (<span class="arithmatex">\(R\)</span>)</td>
+<td style="text-align: center;"><span class="arithmatex">\(100\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(500\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(600\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Pois lisses (<span class="arithmatex">\(\overline{R}\)</span>)</td>
+<td style="text-align: center;"><span class="arithmatex">\(200\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(9\,200\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(9\,400\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Total</td>
+<td style="text-align: center;"><span class="arithmatex">\(300\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(9\,700\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(10\,000\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><span class="arithmatex">\(600-100=500\)</span> pois verts et ridés ; <span class="arithmatex">\(300-100=200\)</span> pois jaunes et lisses ; <span class="arithmatex">\(10\,000-300=9\,700\)</span> pois verts ; <span class="arithmatex">\(9\,700-500=9\,200\)</span> pois verts et lisses ; <span class="arithmatex">\(10\,000-600=9\,400\)</span> pois lisses.</p>
+</li>
+<li>
+<p><span class="arithmatex">\(P_J(R)=\dfrac{100}{300}=\dfrac13\)</span> : parmi les pois jaunes, un tiers sont ridés.</p>
+</li>
+</ol>
+</details>
+</div>
+<div class="timer-slot"></div>
+<div class="q-card q-blue">
+<p><span class="q-badge q-blue">Q3</span> Soit <span class="arithmatex">\(f\)</span> la fonction définie sur <span class="arithmatex">\(\mathbb{R}\)</span> par <span class="arithmatex">\(f(x)=2x^2-6x+5\)</span>. Calculer <span class="arithmatex">\(f'(x)\)</span> puis résoudre <span class="arithmatex">\(f'(x)=0\)</span>.</p>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p><span class="arithmatex">\(f'(x)=2\times2x-6=4x-6\)</span>.</p>
+<p><span class="arithmatex">\(f'(x)=0\iff 4x-6=0\iff x=\dfrac{3}{2}\)</span>.</p>
+</details>
+</div>
+<div class="q-card q-purple">
+<p><span class="q-badge q-purple">Q4</span> Donner le tableau de variations de <span class="arithmatex">\(f(x)=\dfrac13\left(\dfrac12-x\right)^2-10\)</span>.</p>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p><span class="arithmatex">\(f(x)=\dfrac13\left(\dfrac12-x\right)^2-10=\dfrac13\left(x-\dfrac12\right)^2-10\)</span>.</p>
+<p>Forme canonique avec <span class="arithmatex">\(a=\dfrac13&gt;0\)</span>, <span class="arithmatex">\(\alpha=\dfrac12\)</span>, <span class="arithmatex">\(\beta=-10\)</span> : minimum <span class="arithmatex">\(-10\)</span> atteint en <span class="arithmatex">\(x=\dfrac12\)</span>.</p>
+<div class="arithmatex">\[
+\begin{array}{c|ccccc}
+x &amp; -\infty &amp; &amp; \dfrac12 &amp; &amp; +\infty \\[4pt]
+\hline
+f(x) &amp; &amp; \searrow &amp; -10 &amp; \nearrow &amp;
+\end{array}
+\]</div>
+</details>
+</div>
+</div>
+<hr />
+<h2 id="rituel-11">⏱️ Rituel 11<a class="headerlink" href="#rituel-11" title="Permanent link">⚓︎</a></h2>
+<div class="ritual-grid">
+<div class="q-card q-yellow">
+<p><span class="q-badge q-yellow">Q1</span> On considère l'arbre de probabilité ci-dessous. Calculer <span class="arithmatex">\(P(B)\)</span>.</p>
+<script data-disable-cache="true" data-show-console="true" type="text/tikz">
+\begin{tikzpicture}[xscale=2.4,yscale=0.75,font=\small]
+    \coordinate (O) at (0,0);
+    \node (A)  at (1, 1.5) {$A$};
+    \node (Ab) at (1,-1.5) {$\overline{A}$};
+    \node (B1) at (2, 2.25) {$B$};
+    \node (N1) at (2, 0.75) {$\overline{B}$};
+    \node (B2) at (2,-0.75) {$B$};
+    \node (N2) at (2,-2.25) {$\overline{B}$};
+    \draw[thick] (O)  -- (A)  node[midway,above left]  {$0{,}35$};
+    \draw[thick] (O)  -- (Ab) node[midway,below left]  {$0{,}65$};
+    \draw[thick] (A)  -- (B1) node[midway,above]       {$0{,}8$};
+    \draw[thick] (A)  -- (N1) node[midway,below]       {$0{,}2$};
+    \draw[thick] (Ab) -- (B2) node[midway,above]       {$0{,}1$};
+    \draw[thick] (Ab) -- (N2) node[midway,below]       {$0{,}9$};
+\end{tikzpicture}
+</script>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(\overline{A}\)</span> forment une partition de l'univers (formule des probabilités totales) :</p>
+<p><span class="arithmatex">\(P(B)=P(A\cap B)+P(\overline{A}\cap B)=0{,}35\times0{,}8+0{,}65\times0{,}1=0{,}28+0{,}065=0{,}345\)</span>.</p>
+</details>
+</div>
+<div class="q-card q-green">
+<p><span class="q-badge q-green">Q2</span> Soit <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> deux événements tels que <span class="arithmatex">\(P(A)=0{,}4\)</span> et <span class="arithmatex">\(P(A\cap B)=0{,}14\)</span>. On modélise la situation par l'arbre ci-dessous. Quelle probabilité faut-il placer sur la branche marquée d'un point d'interrogation ?</p>
+<script data-disable-cache="true" data-show-console="true" type="text/tikz">
+\begin{tikzpicture}[xscale=2.4,yscale=0.75,font=\small]
+    \coordinate (O) at (0,0);
+    \node (A)  at (1, 1.5) {$A$};
+    \node (Ab) at (1,-1.5) {$\overline{A}$};
+    \node (B1) at (2, 2.25) {$B$};
+    \node (N1) at (2, 0.75) {$\overline{B}$};
+    \node (B2) at (2,-0.75) {$B$};
+    \node (N2) at (2,-2.25) {$\overline{B}$};
+    \draw[thick] (O)  -- (A);
+    \draw[thick] (O)  -- (Ab);
+    \draw[thick] (A)  -- (B1) node[midway,above] {$?$};
+    \draw[thick] (A)  -- (N1);
+    \draw[thick] (Ab) -- (B2);
+    \draw[thick] (Ab) -- (N2);
+\end{tikzpicture}
+</script>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p>La branche <span class="arithmatex">\(A\to B\)</span> porte la probabilité conditionnelle <span class="arithmatex">\(P_A(B)\)</span> :</p>
+<p><span class="arithmatex">\(P_A(B)=\dfrac{P(A\cap B)}{P(A)}=\dfrac{0{,}14}{0{,}4}=0{,}35\)</span>.</p>
+</details>
+</div>
+<div class="timer-slot"></div>
+<div class="q-card q-blue">
+<p><span class="q-badge q-blue">Q3</span> Soit <span class="arithmatex">\(f\)</span> la fonction définie sur <span class="arithmatex">\(\mathbb{R}\)</span> par <span class="arithmatex">\(f(x)=x^3-3x^2+2x+1\)</span>. Déterminer l'équation réduite de la tangente à la courbe de <span class="arithmatex">\(f\)</span> au point d'abscisse <span class="arithmatex">\(2\)</span>.</p>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p><span class="arithmatex">\(f(2)=8-12+4+1=1\)</span> ; <span class="arithmatex">\(f'(x)=3x^2-6x+2\)</span> donc <span class="arithmatex">\(f'(2)=12-12+2=2\)</span>.</p>
+<div class="arithmatex">\[
+\begin{aligned}
+y &amp;= f'(2)(x-2)+f(2) \\
+y &amp;= 2(x-2)+1 \\
+y &amp;= 2x-3
+\end{aligned}
+\]</div>
+</details>
+</div>
+<div class="q-card q-purple">
+<p><span class="q-badge q-purple">Q4</span> Déterminer l'équation réduite de la droite <span class="arithmatex">\((CD)\)</span> passant par <span class="arithmatex">\(C(-1\,;-2)\)</span> et <span class="arithmatex">\(D(3\,;10)\)</span>.</p>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p>Pente : <span class="arithmatex">\(m=\dfrac{y_C-y_D}{x_C-x_D}=\dfrac{-2-10}{-1-3}=\dfrac{-12}{-4}=3\)</span>.</p>
+<div class="arithmatex">\[
+\begin{aligned}
+y-y_C &amp;= m(x-x_C) \\
+y-(-2) &amp;= 3\big(x-(-1)\big) \\
+y+2 &amp;= 3x+3 \\
+y &amp;= 3x+1
+\end{aligned}
+\]</div>
+</details>
+</div>
+</div>
+<hr />
+<h2 id="rituel-12">⏱️ Rituel 12<a class="headerlink" href="#rituel-12" title="Permanent link">⚓︎</a></h2>
+<div class="ritual-grid">
+<div class="q-card q-yellow">
+<p><span class="q-badge q-yellow">Q1</span> On considère l'arbre de probabilité ci-dessous, où <span class="arithmatex">\(p\)</span> désigne un nombre de l'intervalle <span class="arithmatex">\([0\,;1]\)</span>. Sachant que <span class="arithmatex">\(P(B)=0{,}41\)</span>, déterminer la valeur de <span class="arithmatex">\(p\)</span>.</p>
+<script data-disable-cache="true" data-show-console="true" type="text/tikz">
+\begin{tikzpicture}[xscale=2.4,yscale=0.75,font=\small]
+    \coordinate (O) at (0,0);
+    \node (A)  at (1, 1.5) {$A$};
+    \node (Ab) at (1,-1.5) {$\overline{A}$};
+    \node (B1) at (2, 2.25) {$B$};
+    \node (N1) at (2, 0.75) {$\overline{B}$};
+    \node (B2) at (2,-0.75) {$B$};
+    \node (N2) at (2,-2.25) {$\overline{B}$};
+    \draw[thick] (O)  -- (A)  node[midway,above left]  {$p$};
+    \draw[thick] (O)  -- (Ab) node[midway,below left]  {$1-p$};
+    \draw[thick] (A)  -- (B1) node[midway,above]       {$0{,}9$};
+    \draw[thick] (A)  -- (N1) node[midway,below]       {$0{,}1$};
+    \draw[thick] (Ab) -- (B2) node[midway,above]       {$0{,}2$};
+    \draw[thick] (Ab) -- (N2) node[midway,below]       {$0{,}8$};
+\end{tikzpicture}
+</script>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p>Probabilités totales : <span class="arithmatex">\(P(B)=p\times0{,}9+(1-p)\times0{,}2=0{,}7p+0{,}2\)</span>.</p>
+<p><span class="arithmatex">\(0{,}7p+0{,}2=0{,}41\iff 0{,}7p=0{,}21\iff p=\dfrac{0{,}21}{0{,}7}=0{,}3\)</span>.</p>
+</details>
+</div>
+<div class="q-card q-green">
+<p><span class="q-badge q-green">Q2</span> Soit <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> deux événements tels que <span class="arithmatex">\(P(A)=0{,}5\)</span>, <span class="arithmatex">\(P_A(B)=0{,}6\)</span> et <span class="arithmatex">\(P_{\overline{A}}(B)=0{,}2\)</span>. Calculer <span class="arithmatex">\(P_B(A)\)</span>.</p>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p><span class="arithmatex">\(P(A\cap B)=0{,}5\times0{,}6=0{,}3\)</span> et <span class="arithmatex">\(P(\overline{A}\cap B)=0{,}5\times0{,}2=0{,}1\)</span>, donc <span class="arithmatex">\(P(B)=0{,}3+0{,}1=0{,}4\)</span>.</p>
+<p><span class="arithmatex">\(P_B(A)=\dfrac{P(A\cap B)}{P(B)}=\dfrac{0{,}3}{0{,}4}=0{,}75\)</span>.</p>
+</details>
+</div>
+<div class="timer-slot"></div>
+<div class="q-card q-blue">
+<p><span class="q-badge q-blue">Q3</span> Soit <span class="arithmatex">\(f\)</span> la fonction définie sur <span class="arithmatex">\(]0\,;+\infty[\)</span> par <span class="arithmatex">\(f(x)=\sqrt{x}\left(5\sqrt{x}-3\right)\)</span>. Déterminer <span class="arithmatex">\(f'(x)\)</span>.</p>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p>Pour tout <span class="arithmatex">\(x&gt;0\)</span>, <span class="arithmatex">\(f(x)=5\sqrt{x}\times\sqrt{x}-3\sqrt{x}=5x-3\sqrt{x}\)</span>.</p>
+<p>Donc <span class="arithmatex">\(f'(x)=5-3\times\dfrac{1}{2\sqrt{x}}=5-\dfrac{3}{2\sqrt{x}}\)</span>.</p>
+</details>
+</div>
+<div class="q-card q-purple">
+<p><span class="q-badge q-purple">Q4</span> Simplifier <span class="arithmatex">\(\dfrac{x^2-36}{x^2+7x+6}\)</span> en factorisant le numérateur et le dénominateur.</p>
+<details class="success">
+<summary>Voir le corrigé</summary>
+<p><span class="arithmatex">\(x^2-36=(x-6)(x+6)\)</span> (identité remarquable) et <span class="arithmatex">\(x^2+7x+6=(x+1)(x+6)\)</span> (racines <span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(-6\)</span> : somme <span class="arithmatex">\(-7\)</span>, produit <span class="arithmatex">\(6\)</span>).</p>
+<p>Pour <span class="arithmatex">\(x\neq-1\)</span> et <span class="arithmatex">\(x\neq-6\)</span> : <span class="arithmatex">\(\dfrac{x^2-36}{x^2+7x+6}=\dfrac{(x-6)(x+6)}{(x+1)(x+6)}=\dfrac{x-6}{x+1}\)</span>.</p>
+</details>
+</div>
+</div>
 <hr /><script type="text/javascript">
 CONFIG.needMermaid = false;
 CONFIG.overlordClasses = [];
-globalThis.PAGE_IDES_CONFIG = '.\x1e}{\x1e0b0a.'
+globalThis.PAGE_IDES_CONFIG = '.\x1e{}\x1e0a0b.'
 </script>
 
 
