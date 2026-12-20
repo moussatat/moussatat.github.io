@@ -45,7 +45,7 @@ If not, see <https://www.gnu.org/licenses/>.
     
     
       
-        <title>2 - Le hexadécimal - Maths au CSJA</title>
+        <title>2 - Images et couleurs - Maths au CSJA</title>
       
     
     
@@ -75,10 +75,6 @@ If not, see <https://www.gnu.org/licenses/>.
 
 <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" integrity="sha256-eZrrJcwDc/3uDhsdt61sL2oOBY362qM3lon1gyExkL0=" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" rel="stylesheet"/>
 
-<script src="https://cdn.jsdelivr.net/npm/jquery.terminal@2.43.1/js/jquery.terminal.min.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
-
-<script src="https://cdn.jsdelivr.net/pyodide/v0.25.0/full/pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
-
 <script src="../../js-libs/0-config.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
 
 <script type="text/javascript">
@@ -98,7 +94,7 @@ CONFIG.pmtUrl="https://gitlab.com/frederic-zinelli/pyodide-mkdocs-theme"
 CONFIG.projectId="csja"
 CONFIG.projectMoveFromOldId=null
 CONFIG.projectNoJsWarning=false
-CONFIG.pythonLibs=['alien_python', 'turtle']
+CONFIG.pythonLibs=['alien_python', 'images_snt', 'turtle']
 CONFIG.siteUrl="https://moussatat.github.io/"
 CONFIG.version="5.5.3"
 CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au projet en cours a \u00e9t\u00e9 trouv\u00e9e. Voulez-vous la supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)", "plural": "{N} entr\u00e9es non associ\u00e9es au projet en cours ont \u00e9t\u00e9 trouv\u00e9es. Voulez-vous toutes les supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)"}, "attemptsLeft": {"msg": "\u00c9valuations restantes"}, "check": {"msg": "Valider<br><kbd>Ctrl</kbd>+<kbd>Enter</kbd><br>(Clic droit pour l'historique)", "em": 9, "kbd": ""}, "comments": {"msg": "(D\u00e9s-)Active le code apr\u00e8s la ligne <code># Tests</code> (insensible \u00e0 la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)", "em": 17, "kbd": "Ctrl+I"}, "complementTrash": {"msg": "Nota : 1 entr\u00e9e non associ\u00e9e \u00e0 ce projet, qui ne sera pas supprim\u00e9e", "plural": "Nota : {N} entr\u00e9es non associ\u00e9es \u00e0 ce projet, qui ne seront pas supprim\u00e9es"}, "corr": {"msg": "\ud83d\udc0d Proposition de correction"}, "corrBtn": {"msg": "Tester la correction (serve)", "em": 0, "kbd": ""}, "delayedReveal": {"msg": "Solution affich\u00e9e dans {N} essai(s).", "format": "info"}, "download": {"msg": "T\u00e9l\u00e9charger", "em": 0, "kbd": ""}, "editorCode": {"msg": "\u00c9diteur", "format": "info"}, "failHead": {"msg": "Dommage !", "format": "warning"}, "failTail": {"msg": "est maintenant disponible", "plural": "sont maintenant disponibles"}, "feedback": {"msg": "Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)", "em": 19, "kbd": ""}, "figureAdmoTitle": {"msg": "Votre figure"}, "figureText": {"msg": "Votre trac\u00e9 sera ici"}, "fullScreen": {"msg": "Entrer ou sortir du mode \"plein \u00e9cran\"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)", "em": 10, "kbd": "Esc"}, "installDone": {"msg": "Installations termin\u00e9es !", "format": "info"}, "installStart": {"msg": "Installation de paquets python. Ceci peut prendre un certain temps...", "format": "info"}, "loadIde": {"msg": "Configure l'IDE avec ces donn\u00e9es", "em": 10, "kbd": ""}, "noCodesTrash": {"msg": "Pas de codes trouv\u00e9s pour le projet en cours sur ce navigateur."}, "p5Start": {"msg": "D\u00e9marre l'animation", "em": 0, "kbd": ""}, "p5Step": {"msg": "Avance d'une image", "em": 0, "kbd": ""}, "p5Stop": {"msg": "Arr\u00eate l'animation", "em": 0, "kbd": ""}, "pickerFailure": {"msg": "Veuillez cliquer sur la page entre deux utilisations des raccourcis clavier ou utiliser un bouton, afin de pouvoir t\u00e9l\u00e9verser un fichier."}, "play": {"msg": "Ex\u00e9cuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)", "em": 9, "kbd": "Ctrl+S"}, "publicTests": {"msg": "Tests publics", "format": "info"}, "pyBtn": {"msg": "Ex\u00e9cuter le code", "em": 9, "kbd": ""}, "qcmCheckTip": {"msg": "V\u00e9rifier les r\u00e9ponses", "em": 11, "kbd": ""}, "qcmMaskTip": {"msg": "Les r\u00e9ponses resteront cach\u00e9es...", "em": 11, "kbd": ""}, "qcmRedoTip": {"msg": "Recommencer", "em": 9, "kbd": ""}, "qcmTitle": {"msg": "Question", "plural": "Questions"}, "refresh": {"msg": "Une version plus r\u00e9cente du code existe.\nVeuillez copier vos \u00e9ventuelles modifications puis r\u00e9initialiser l'IDE.", "format": "warning"}, "rem": {"msg": "Remarques"}, "removeTrash": {"msg": "Il y a actuellement 1 r\u00e9f\u00e9rence enregistr\u00e9e sur ce navigateur.\nVoulez-vous l'effacer ?", "plural": "Il y a actuellement {N} r\u00e9f\u00e9rences enregistr\u00e9es sur ce navigateur.\nVoulez-vous toutes les effacer ?"}, "restart": {"msg": "R\u00e9initialiser l'\u00e9diteur", "em": 0, "kbd": ""}, "restartConfirm": {"msg": "ATTENTION: r\u00e9initialiser l'\u00e9diteur fera perdre les anciens codes, status de validation et historiques.", "em": 0, "kbd": ""}, "revealCorr": {"msg": "le corrig\u00e9"}, "revealJoin": {"msg": "et"}, "revealRem": {"msg": "les commentaires"}, "runScript": {"msg": "Script lanc\u00e9...", "format": "info"}, "save": {"msg": "Sauvegarder dans le navigateur", "em": 0, "kbd": ""}, "secretTests": {"msg": "Tests secrets", "format": "info"}, "show": {"msg": "Afficher corr & REMs", "em": 0, "kbd": ""}, "splitModePlaceholder": {"msg": "\u00c9diteur dans l'autre colonne"}, "splitScreen": {"msg": "Entrer ou sortir du mode \"deux colonnes\"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)", "em": 23, "kbd": ""}, "storageIdCollision": {"msg": "Contacter l'auteur du site web en lui fournissant ce message complet. Une collision potentielle d'ids entre plusieurs projets \u00e0 \u00e9t\u00e9 rencontr\u00e9e. Il faut ajouter ou modifier l'argument ID pour l'IDE suivant:"}, "successHead": {"msg": "Bravo !", "format": "success"}, "successHeadExtra": {"msg": "Vous avez r\u00e9ussi tous les tests !"}, "successMsg": {"msg": "OK", "format": "success"}, "successMsgNoTests": {"msg": "Termin\u00e9 sans erreur.", "format": "info"}, "successTail": {"msg": "Pensez \u00e0 lire"}, "test1Ide": {"msg": "Lance ce test", "em": 7, "kbd": ""}, "testIdes": {"msg": "Lance tous les tests...", "em": 7, "kbd": ""}, "testStop": {"msg": "Arr\u00eate les tests", "em": 6, "kbd": ""}, "tests": {"msg": "\n\n\n# Tests\n\n\n", "as_pattern": "^#\\s*Tests"}, "testsDone": {"msg": "Tests termin\u00e9s", "format": "info"}, "tipTrash": {"msg": "Supprimer du navigateur les codes enregistr\u00e9s pour Maths au CSJA", "em": 15, "kbd": ""}, "titleCorr": {"msg": "Solution"}, "titleRem": {"msg": "Remarques"}, "unforgettable": {"msg": "N'oubliez pas de faire une validation !", "format": "warning"}, "upload": {"msg": "T\u00e9l\u00e9verser", "em": 0, "kbd": ""}, "validation": {"msg": "Validation - ", "format": "info"}, "wrapTerm": {"msg": "Si activ\u00e9, le texte copi\u00e9 dans le terminal est joint sur une seule ligne avant d'\u00eatre copi\u00e9 dans le presse-papier", "em": 19, "kbd": ""}, "zip": {"msg": "Archiver les codes des IDEs exportables de la page", "em": 14, "kbd": ""}, "zipAskForNames": {"msg": "Veuillez pr\u00e9ciser votre/vos noms (cha\u00eene vide interdite) :"}}
@@ -176,6 +172,8 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     
       <link rel="stylesheet" href="../../xtra/stylesheets/exerciseurs.css">
     
+      <link rel="stylesheet" href="../../xtra/stylesheets/alien.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -212,7 +210,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <div data-md-component="skip">
       
         
-        <a href="#codage-hexadecimal-et-utilisations" class="md-skip">
+        <a href="#images-et-couleurs" class="md-skip">
           Aller au contenu
         </a>
       
@@ -245,7 +243,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              2 - Le hexadécimal
+              2 - Images et couleurs
             
           </span>
         </div>
@@ -2230,7 +2228,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    🚧 Alien (débranché)
+    Python avec Alien
     
   </span>
   
@@ -2248,12 +2246,12 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
     <li class="md-nav__item">
-      <a href="../../python/TP_turtle/" class="md-nav__link">
+      <a href="../../python/atelier_module_turtle/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    🚧 Le module turtle
+    Le module turtle
     
   </span>
   
@@ -2449,7 +2447,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    1 - Le binaire
+    1 - Bits, octets et texte
     
   </span>
   
@@ -2481,7 +2479,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    2 - Le hexadécimal
+    2 - Images et couleurs
     
   </span>
   
@@ -2494,7 +2492,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    2 - Le hexadécimal
+    2 - Images et couleurs
     
   </span>
   
@@ -2517,27 +2515,63 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#le-systeme-hexadecimal" class="md-nav__link">
+  <a href="#1-decouvrir-avec-algorea" class="md-nav__link">
     <span class="md-ellipsis">
-      Le système hexadécimal
+      1. Découvrir avec Algoréa
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#le-systeme-rgb" class="md-nav__link">
+  <a href="#2-une-image-est-un-tableau-de-pixels" class="md-nav__link">
     <span class="md-ellipsis">
-      Le système RGB
+      2. Une image est un tableau de pixels
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#application-les-adresses-mac" class="md-nav__link">
+  <a href="#3-coder-une-couleur-le-systeme-rgb" class="md-nav__link">
     <span class="md-ellipsis">
-      Application : les adresses MAC
+      3. Coder une couleur : le système RGB
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-numeriser-cest-approcher" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Numériser, c'est approcher
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-compresser-et-enregistrer" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Compresser et enregistrer
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-pour-aller-plus-loin" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Pour aller plus loin
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-fais-le-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Fais le point
     </span>
   </a>
   
@@ -2564,7 +2598,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    3 - Les caractères
+    3 - (TP) Du monde aux données
     
   </span>
   
@@ -2587,7 +2621,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    4 - Les images
+    Bonus - Binaire et hexadécimal
     
   </span>
   
@@ -3514,32 +3548,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5v-2H5V8h14v1h2V5a2 2 0 0 0-2-2m2.7 10.35-1 1-2.05-2 1-1c.2-.21.54-.22.77 0l1.28 1.28c.19.2.19.52 0 .72M12 18.94l6.07-6.06 2.05 2L14.06 21H12z"/></svg>
   
   <span class="md-ellipsis">
-    Déroulement
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../dnl/archive2025/" class="md-nav__link">
-        
-  
-  
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 21H4V10h2v9h12v-9h2zM3 3h18v6H3zm6.5 8h5c.28 0 .5.22.5.5V13H9v-1.5c0-.28.22-.5.5-.5M5 5v2h14V5z"/></svg>
-  
-  <span class="md-ellipsis">
-    Archives 2024-2025
+    Déroulement 2026-2027
     
   </span>
   
@@ -3586,27 +3595,63 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#le-systeme-hexadecimal" class="md-nav__link">
+  <a href="#1-decouvrir-avec-algorea" class="md-nav__link">
     <span class="md-ellipsis">
-      Le système hexadécimal
+      1. Découvrir avec Algoréa
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#le-systeme-rgb" class="md-nav__link">
+  <a href="#2-une-image-est-un-tableau-de-pixels" class="md-nav__link">
     <span class="md-ellipsis">
-      Le système RGB
+      2. Une image est un tableau de pixels
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#application-les-adresses-mac" class="md-nav__link">
+  <a href="#3-coder-une-couleur-le-systeme-rgb" class="md-nav__link">
     <span class="md-ellipsis">
-      Application : les adresses MAC
+      3. Coder une couleur : le système RGB
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-numeriser-cest-approcher" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Numériser, c'est approcher
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-compresser-et-enregistrer" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Compresser et enregistrer
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-pour-aller-plus-loin" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Pour aller plus loin
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-fais-le-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Fais le point
     </span>
   </a>
   
@@ -3660,310 +3705,284 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
 
 
-<h1 id="codage-hexadecimal-et-utilisations">Codage hexadécimal et utilisations<a class="headerlink" href="#codage-hexadecimal-et-utilisations" title="Permanent link">⚓︎</a></h1>
+<h1 id="images-et-couleurs">Images et couleurs<a class="headerlink" href="#images-et-couleurs" title="Permanent link">⚓︎</a></h1>
 <div class="admonition abstract">
 <p class="admonition-title">Objectifs</p>
-<p>Système hexadécimal, et quelques utilisations.</p>
-</div>
-<div class="admonition info">
-<p class="admonition-title">Consignes</p>
 <ul>
-<li>Continuez à compléter le document</li>
+<li>Décrire une image numérique : pixel, définition, résolution, codage d'une couleur.</li>
+<li>Calculer la quantité de données d'une image.</li>
+<li>Comprendre pourquoi la numérisation est une <strong>approximation</strong>, et à quoi sert la <strong>compression</strong>.</li>
 </ul>
 </div>
-<h2 id="le-systeme-hexadecimal">Le système hexadécimal<a class="headerlink" href="#le-systeme-hexadecimal" title="Permanent link">⚓︎</a></h2>
-<p>Le système hexadécimal est utilisé notamment en informatique car permet un compromis entre le code binaire des machines et une base de numération pratique à utiliser pour les ingénieurs. </p>
-<p>Il s'agit d'un système de numération en base 16. Il utilise donc 16 symboles, les chiffres arabes pour les dix premiers chiffres (0 à 9) et les lettres A (= 10 en décimal), B (= 11 en décimal) ... à F (= 15 en décimal) pour les six suivants.</p>
-<div class="grid">
+<h2 id="1-decouvrir-avec-algorea">1. Découvrir avec Algoréa<a class="headerlink" href="#1-decouvrir-avec-algorea" title="Permanent link">⚓︎</a></h2>
+<p>Commence par les activités <strong>Photographie numérique</strong> d'Algoréa, proposées par l'association France-ioi. Ouvre le site, puis entre le code de ta séance :</p>
 <table>
 <thead>
 <tr>
-<th style="text-align: center;">décimale</th>
-<th style="text-align: center;">hexadécimale</th>
-<th style="text-align: center;">binaire</th>
+<th style="text-align: left;">Séance</th>
+<th style="text-align: center;">Code de groupe</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;"><code>0</code></td>
-<td style="text-align: center;"><code>0000</code></td>
+<td style="text-align: left;">Séance 1</td>
+<td style="text-align: center;"><code>b37tbc76</code></td>
 </tr>
 <tr>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;"><code>1</code></td>
-<td style="text-align: center;"><code>0001</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;"><code>2</code></td>
-<td style="text-align: center;"><code>0010</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">3</td>
-<td style="text-align: center;"><code>3</code></td>
-<td style="text-align: center;"><code>0011</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;"><code>4</code></td>
-<td style="text-align: center;"><code>0100</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">5</td>
-<td style="text-align: center;"><code>5</code></td>
-<td style="text-align: center;"><code>0101</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">6</td>
-<td style="text-align: center;"><code>6</code></td>
-<td style="text-align: center;"><code>0110</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">7</td>
-<td style="text-align: center;"><code>7</code></td>
-<td style="text-align: center;"><code>0111</code></td>
+<td style="text-align: left;">Séance 2</td>
+<td style="text-align: center;"><code>vha6qrps</code></td>
 </tr>
 </tbody>
 </table>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">décimale</th>
-<th style="text-align: center;">hexadécimale</th>
-<th style="text-align: center;">binaire</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">8</td>
-<td style="text-align: center;"><code>8</code></td>
-<td style="text-align: center;"><code>1000</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;"><code>9</code></td>
-<td style="text-align: center;"><code>1001</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">10</td>
-<td style="text-align: center;"><code>A</code></td>
-<td style="text-align: center;"><code>1010</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">11</td>
-<td style="text-align: center;"><code>B</code></td>
-<td style="text-align: center;"><code>1011</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">12</td>
-<td style="text-align: center;"><code>C</code></td>
-<td style="text-align: center;"><code>1100</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">13</td>
-<td style="text-align: center;"><code>D</code></td>
-<td style="text-align: center;"><code>1101</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">14</td>
-<td style="text-align: center;"><code>E</code></td>
-<td style="text-align: center;"><code>1110</code></td>
-</tr>
-<tr>
-<td style="text-align: center;">15</td>
-<td style="text-align: center;"><code>F</code></td>
-<td style="text-align: center;"><code>1111</code></td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="admonition example">
-<p class="admonition-title">Exemple</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">Puissances de 16</th>
-<th style="text-align: center;"><span class="arithmatex">\(16^{3}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(16^{2}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(16^{1}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(16^{0}\)</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">4096</td>
-<td style="text-align: center;">256</td>
-<td style="text-align: center;">16</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(1237_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;">D</td>
-<td style="text-align: center;">5</td>
-</tr>
-</tbody>
-</table>
-<div class="arithmatex">\[4D5_\text{hex} = 4\times 16^{2} + 13\times 16^{1}+ 5\times 16^{0} = 1237_{base 10}\]</div>
-</div>
-<div class="admonition tip">
-<p class="admonition-title">Conversion binaire <span class="arithmatex">\(\leftrightarrow\)</span> hexadécimal</p>
-<p>Un octet, correspond à 8 bit, soit 2 chiffres dans l'écriture hexadécimale.</p>
-<ol>
-<li>
-<p>Pour exprimer la valeur binaire <code>101111100001</code>, on regroupe les bits par groupes de 4 : <code>1011 1110 0001</code>. <br />
-    D'après la table de conversion :</p>
-<ul>
-<li>Les 4 premiers bits <code>1011</code> correspondent à <span class="arithmatex">\(11\)</span> soit donc <span class="arithmatex">\(B\)</span> en hexadécimal.</li>
-<li>Les 4 bits suivants <code>1110</code> correspondent à <span class="arithmatex">\(14\)</span> soit donc <span class="arithmatex">\(E\)</span> en hexadécimal.</li>
-<li>Les 4 derniers bits <code>0001</code> correspondent à <span class="arithmatex">\(1\)</span> soit donc <span class="arithmatex">\(1\)</span> en hexadécimal.</li>
+<p><a class="md-button md-button--primary" href="https://concours.castor-informatique.fr/">Entrer mon code de groupe</a></p>
+<p>Note ton <strong>code de secours personnel</strong> : il permet de reprendre en cas de coupure.</p>
+<p>Au programme des deux séances :</p>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Vidéo d'introduction, puis <strong>Quiz sur la vidéo</strong></li>
+<li class="task-list-item"><input type="checkbox"/> <strong>Le poisson de Castor</strong>, puis <strong>Quiz - Image pixelisée</strong></li>
+<li class="task-list-item"><input type="checkbox"/> <strong>Image encodée, image compressée</strong> (versions 2 et 3 étoiles), puis son quiz</li>
+<li class="task-list-item"><input type="checkbox"/> <strong>Ambiance lumineuse</strong>, puis <strong>Quiz - Codage des couleurs</strong></li>
 </ul>
-<p>L'écriture binaire <code>101111100001</code> correspond à <code>BE1</code> en hexadécimal.</p>
-</li>
-<li>
-<p>Inversement l'écriture hexadécimale <code>21FD</code> correspond à <code>0010 0001 1111 1101</code>.</p>
-</li>
-</ol>
-</div>
-<details class="question" open="open">
-<summary>Exercice 8</summary>
-<p>Complète le tableau ci-dessous. Les valeurs hexadécimales sont à 2 chiffres. Celles en binaires sont sur 1 octet.</p>
-<div class="grid" markdown>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">décimale</th>
-<th style="text-align: center;">hexadécimale</th>
-<th style="text-align: center;">binaire</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"><code>0</code></td>
-<td style="text-align: center;"><code>00</code></td>
-<td style="text-align: center;"><code>0000 0000</code></td>
-</tr>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><code>10</code></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><code>B3</code></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><code>6C</code></td>
-<td style="text-align: center;"></td>
-</tr>
-</tbody>
-</table>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">décimale</th>
-<th style="text-align: center;">hexadécimale</th>
-<th style="text-align: center;">binaire</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><code>0011 1001</code></td>
-</tr>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><code>1111 0101</code></td>
-</tr>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><code>1010 1110</code></td>
-</tr>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><code>1111 1111</code></td>
-</tr>
-</tbody>
-</table>
-</div>
+<details class="info">
+<summary>Sans code : accès au parcours</summary>
+<p>Les mêmes activités sont en accès libre, sans compte. Pour retrouver tes résultats plus tard, il faut se connecter.</p>
+<p><a class="md-button" href="https://parcours.algorea.org/fr/a/1089626022569595539;p=4702,1067253748629066205,1625996270397195025;a=0;pa=0">Photographie numérique : Découverte</a></p>
 </details>
-<div class="admonition info">
-<p class="admonition-title">Point Python</p>
-<p>Comme pour le binaire, on peut rentrer les nombres entiers directement en écriture hexadécimale à l'aide du préfixe <code>0x</code>.</p>
-<p>Rentrer dans la console python <code>0x6C</code> et retrouver ses écritures décimales et binaires.</p>
-<p><div style="--n-buttons:2" class="term_wrapper"><div style="line-height:24px;--n-lines:5;" id="term_only_5807642b654662b641cb048fa0bbebff0cab3580" class="py_mk_wrapper term_solo py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div> </p>
-</div>
-<h2 id="le-systeme-rgb">Le système RGB<a class="headerlink" href="#le-systeme-rgb" title="Permanent link">⚓︎</a></h2>
-<p>Le système RGB est un système de codage informatique des couleurs, qui indique comment reconstituer une couleur par synthèse additive à partir de trois couleurs primaires, un rouge (Red), un vert (Green) et un bleu (Blue). Le codage RGB indique une valeur pour chacune de ces couleurs primaires qui va de 0 à 255.</p>
-<div class="admonition example">
-<p class="admonition-title">Exemple</p>
-<p>Une couleur est donc identifiée par 3 octets (1 octet pour chaque couleur), ou 6 caractères hexadécimaux (2 pour chaque octet, précédés d'un #).</p>
-<p>Par exemple la couleur primaire rouge ci-dessous correspond à <code>RGB(255,0,0)</code> soit en hexadécimal <code>#FF0000</code>.</p>
-<p><img alt="RGB calculator" src="sequenceBinaire-RGB.png" /></p>
-</div>
-<details class="question" open="open">
-<summary>Exercice 9</summary>
-<p>À l'aide du calculateur <a class="md-button md-button--primary" href="https://www.w3schools.com/colors/colors_rgb.asp">W3schools RGB calculator</a> répondre aux questions suivantes :</p>
-<ol>
-<li>Quelle couleur correspond à <code>RGB(255,255,0)</code>. Préciser son code hexadécimal.</li>
-<li>Quelle couleur correspond à <code>RGB(255,255,255)</code>. Préciser son code hexadécimal.</li>
-<li>Donner le code <code>RGB</code> et hexadécimal associés au noir.</li>
-<li>Sur la page <a href="https://www.w3schools.com/colors/colors_picker.asp">Color picker</a> vous pouvez retrouver les codes <code>RGB</code> en choisissant une couleur. Donner un code hexadécimal correspondant à un violet (plusieurs réponses possibles). </li>
-<li>Combien de couleurs différentes peut-on coder avec le système RGB ?  (3 octets = 24 bits)</li>
-</ol>
-</details>
-<h2 id="application-les-adresses-mac">Application : les adresses MAC<a class="headerlink" href="#application-les-adresses-mac" title="Permanent link">⚓︎</a></h2>
-<p>Une <strong>adresse MAC</strong> est un identifiant physique qui sert dans la plupart des systèmes réseaux qu'ils soient filaires (Ethernet, ATM...) ou sans fil (Bluetooth, Wi-Fi,...). Tout objet capable de communiquer sur un réseau a une adresse MAC. Des objets avec plusieurs périphériques réseau auront plusieurs adresses MAC associées à chaque périphérique du réseau. Imprimantes, PC, routeurs Ethernet ou wifi ont tous une adresse MAC.  </p>
-<div class="admonition example">
-<p class="admonition-title">Exemple</p>
-<p>Une adresse MAC est constituée de <strong>48 bits ( 6  octets )</strong> que l'on représente en 6  groupes de 2 chiffres hexadécimaux :  <code>NN:NN:NN:DD:DD:DD</code> :</p>
+<h2 id="2-une-image-est-un-tableau-de-pixels">2. Une image est un tableau de pixels<a class="headerlink" href="#2-une-image-est-un-tableau-de-pixels" title="Permanent link">⚓︎</a></h2>
+<div class="admonition coeur">
+<p class="admonition-title">À retenir</p>
 <ul>
-<li>La première moitié indique le fabriquant de la carte réseau. </li>
-<li>La seconde moitié indique le numéro de série de la carte. </li>
+<li>Un <strong>pixel</strong> est le plus petit élément d'une image numérique. Il n'a qu'une seule couleur.</li>
+<li>La <strong>définition</strong> est le nombre de pixels de l'image : largeur × hauteur.</li>
+<li>La <strong>résolution</strong> est le nombre de pixels par unité de longueur, une fois l'image affichée ou imprimée. Elle se mesure en pixels par pouce (ppp).</li>
 </ul>
-<p>Ainsi <code>00:1C:B3:4F:25:FE</code> est une carte de réseau fabriquée par Apple. </p>
 </div>
+<p>Une même photo de 1 200 × 900 pixels est nette sur un téléphone et floue sur une affiche : sa définition n'a pas changé, sa résolution si.</p>
+<h2 id="3-coder-une-couleur-le-systeme-rgb">3. Coder une couleur : le système RGB<a class="headerlink" href="#3-coder-une-couleur-le-systeme-rgb" title="Permanent link">⚓︎</a></h2>
+<p>La couleur d'un pixel est obtenue en mélangeant trois lumières : rouge (<em>Red</em>), verte (<em>Green</em>) et bleue (<em>Blue</em>). L'intensité de chacune est codée sur <strong>un octet</strong>, donc par un nombre entre 0 et 255. Un pixel occupe ainsi <strong>3 octets</strong>.</p>
+<div id="melangeur" class="melangeur">
+  <div class="melangeur-couleur" role="img" aria-label="Couleur obtenue"></div>
+  <div class="melangeur-reglages">
+    <label>Rouge <input type="range" min="0" max="255" value="255"><output></output></label>
+    <label>Vert <input type="range" min="0" max="255" value="140"><output></output></label>
+    <label>Bleu <input type="range" min="0" max="255" value="0"><output></output></label>
+  </div>
+</div>
+
+<style>
+.melangeur { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1em 0; }
+.melangeur-couleur { flex: 1 1 8rem; min-height: 6.5rem; border: 1px solid var(--md-default-fg-color--lighter); border-radius: .2rem; }
+.melangeur-reglages { flex: 3 1 16rem; }
+.melangeur label { display: grid; grid-template-columns: 3.2rem 1fr 7.5rem; gap: .6rem; align-items: center; margin: .5rem 0; }
+.melangeur input { width: 100%; min-width: 0; }
+.melangeur output { font-family: var(--md-code-font-family, monospace); font-size: .85em; white-space: nowrap; }
+</style>
+
+<script>
+(function () {
+  const bloc = document.getElementById("melangeur");
+  const curseurs = [...bloc.querySelectorAll("input")];
+  function actualiser() {
+    const valeurs = curseurs.map(c => Number(c.value));
+    bloc.querySelector(".melangeur-couleur").style.background = "rgb(" + valeurs.join(",") + ")";
+    curseurs.forEach((c, i) => {
+      c.nextElementSibling.textContent = String(valeurs[i]).padStart(3, "\u2007") + " = " + valeurs[i].toString(2).padStart(8, "0");
+    });
+  }
+  curseurs.forEach(c => c.addEventListener("input", actualiser));
+  actualiser();
+})();
+</script>
+
 <details class="question" open="open">
-<summary>Exercice 10</summary>
-<p>Retrouver l'adresse MAC du périphérique wifi de votre téléphone.  Joindre une capture d'écran pour le point complet.</p>
+<summary>Exercice 1 : mélanger les lumières</summary>
+<p>À l'aide des curseurs, trouve les trois nombres qui donnent :</p>
+<ol>
+<li>du noir, puis du blanc ;</li>
+<li>du jaune ;</li>
+<li>un gris ;</li>
+<li>un violet de ton choix.</li>
+</ol>
+<p>Combien de couleurs différentes peut-on coder avec 3 octets ?</p>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>Noir : (0, 0, 0). Blanc : (255, 255, 255).</li>
+<li>Jaune : (255, 255, 0), du rouge et du vert sans bleu.</li>
+<li>Trois nombres égaux, par exemple (128, 128, 128).</li>
+<li>Par exemple (130, 0, 200).</li>
+</ol>
+<p>On peut coder 256 × 256 × 256 = <strong>16 777 216 couleurs</strong>.</p>
+</details>
 </details>
 <details class="question" open="open">
-<summary>Exercice bonus : travail de recherche (article en anglais)</summary>
-<p>Les adresses MAC peuvent servir à <strong>identifier un appareil</strong>. Depuis juillet 2019, <strong>Transport for London</strong> récolte les données Wi-Fi des utilisateurs du métro londonien.</p>
-<p>À l'aide de la page officielle <a class="md-button md-button--primary" href="https://tfl.gov.uk/corporate/privacy-and-cookies/wi-fi-data-collection">Transport for London</a> expliquer :</p>
+<summary>Exercice 2 : le poids d'une photo</summary>
+<p>Un téléphone prend des photos de 4 000 × 3 000 pixels.</p>
 <ol>
-<li>La signification de <em>Wi-Fi connection data</em> (lire le paragraphe <em>What Wi-Fi connection data is</em>)</li>
-<li>Les objectifs d'une telle récolte de données (lire paragraphe <em>Why TfL is doing this</em>)</li>
-<li>Le(s) action(s) à faire pour ne pas être pisté lors d'un passage dans le métro de Londres (au début de l'article).</li>
+<li>Quelle est la définition de ces photos, en millions de pixels (mégapixels) ?</li>
+<li>Chaque pixel occupe 3 octets. Quelle est la quantité de données d'une photo, en Mo ?</li>
+<li>Dans la galerie du téléphone, la photo ne pèse pourtant que 4 Mo environ. Par combien sa taille a-t-elle été divisée ?</li>
 </ol>
-</details><script type="text/javascript">
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>4 000 × 3 000 = 12 000 000 pixels, soit <strong>12 mégapixels</strong>.</li>
+<li>12 000 000 × 3 = 36 000 000 octets, soit <strong>36 Mo</strong>.</li>
+<li>36 ÷ 4 = 9 : la photo a été <strong>compressée</strong>, sa taille a été divisée par 9.</li>
+</ol>
+</details>
+</details>
+<h2 id="4-numeriser-cest-approcher">4. Numériser, c'est approcher<a class="headerlink" href="#4-numeriser-cest-approcher" title="Permanent link">⚓︎</a></h2>
+<p>Dans un appareil photo, un <strong>capteur</strong> mesure la lumière. La réalité a une infinité de détails et de nuances, mais on ne garde qu'un nombre limité de valeurs. On fait deux choix :</p>
+<ul>
+<li>l'<strong>échantillonnage</strong> : à combien d'endroits mesure-t-on ? Pour une photo, c'est le nombre de pixels ;</li>
+<li>la <strong>quantification</strong> : combien de valeurs possibles pour chaque mesure ? Pour une couleur, 256 niveaux par composante en général.</li>
+</ul>
+<div class="admonition coeur">
+<p class="admonition-title">À retenir</p>
+<p>La numérisation d'une image ou d'un son est une <strong>approximation</strong>. Plus elle est précise, plus elle est fidèle, et plus elle produit de données.</p>
+</div>
+<div class="admonition example">
+<p class="admonition-title">Et le son ?</p>
+<p>Un micro mesure la pression de l'air. Sur un CD, on garde 44 100 mesures par seconde, chacune sur 2 octets, pour l'oreille gauche et pour l'oreille droite : 44 100 × 2 × 2 = 176 400 octets, soit environ 176 ko <strong>par seconde</strong> de musique.</p>
+</div>
+<h2 id="5-compresser-et-enregistrer">5. Compresser et enregistrer<a class="headerlink" href="#5-compresser-et-enregistrer" title="Permanent link">⚓︎</a></h2>
+<p><strong>Compresser</strong>, c'est réduire la taille des données.</p>
+<ul>
+<li><strong>Sans perte</strong> : on retrouve exactement les données de départ. Exemple : écrire « 12 blancs, 3 noirs » au lieu de répéter chaque pixel.</li>
+<li><strong>Avec perte</strong> : on supprime des détails peu visibles. On gagne beaucoup plus de place, mais ces détails sont perdus définitivement.</li>
+</ul>
+<p>Le résultat est enregistré dans un <strong>fichier</strong>, selon un <strong>format</strong> souvent indiqué par l'<strong>extension</strong> de son nom.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Extension</th>
+<th style="text-align: left;">Compression</th>
+<th style="text-align: left;">Usage courant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>.bmp</code></td>
+<td style="text-align: left;">aucune, en général</td>
+<td style="text-align: left;">rare aujourd'hui</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.png</code></td>
+<td style="text-align: left;">sans perte</td>
+<td style="text-align: left;">dessins, logos, captures d'écran</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.jpg</code></td>
+<td style="text-align: left;">avec perte</td>
+<td style="text-align: left;">photos</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.xcf</code></td>
+<td style="text-align: left;">sans perte</td>
+<td style="text-align: left;">travail en cours dans GIMP, avec ses calques</td>
+</tr>
+</tbody>
+</table>
+<p>Un fichier contient aussi des <strong>métadonnées</strong>, c'est-à-dire des données sur les données : date, modèle de l'appareil, réglages, et parfois le lieu. Pour les photos, elles suivent souvent le standard <strong>EXIF</strong>.</p>
+<h2 id="6-pour-aller-plus-loin">6. Pour aller plus loin<a class="headerlink" href="#6-pour-aller-plus-loin" title="Permanent link">⚓︎</a></h2>
+<p>Dans le parcours Algoréa en accès libre, la partie <a href="https://parcours.algorea.org/fr/a/46565211246879839;p=4702,1067253748629066205,1625996270397195025;a=0;pa=0">Progresser &amp; Valider</a> contient <em>Pixels et couleurs</em>, <em>Réglages appareil</em> et <em>Utiliser un logiciel de traitement d'image</em>, avec GIMP.</p>
+<h2 id="7-fais-le-point">7. Fais le point<a class="headerlink" href="#7-fais-le-point" title="Permanent link">⚓︎</a></h2>
+<div class="admonition tip py_mk_admonition_qcm qcm_shuffle qcm_single py_mk_qcm_id_00015">
+<p class="admonition-title">Questions</p>
+<p></p KEEP><ol class="py_mk_questions_list_qcm py_mk_question_qcm"></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="3" markdown>
+Une image de 200 × 100 pixels, avec 3 octets par pixel et sans compression, occupe :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+300 octets</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+20 ko</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+60 ko</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+60 Mo</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="2" markdown>
+En RGB, la couleur (0, 0, 255) est :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+du noir</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+du bleu</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+du rouge</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+du blanc</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="1" markdown>
+Garder moins de pixels pour représenter la même scène, c'est changer :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+l'échantillonnage</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+la quantification</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+les métadonnées</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+l'extension</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="2" markdown>
+Une compression avec perte :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+peut être annulée pour retrouver l'image exacte</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+supprime définitivement des détails</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+augmente la taille du fichier</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+ne fonctionne que sur les textes</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="3" markdown>
+La date et le lieu d'une prise de vue, enregistrés dans le fichier, sont :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+des pixels</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+des octets perdus</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+des métadonnées</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+une extension</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP></ol></p>
+</div>
+<p><a class="md-button md-button--primary" href="../CodagesC/">Suite : le TP <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a></p><script type="text/javascript">
 CONFIG.needMermaid = false;
-CONFIG.overlordClasses = ["GlobalRunnersManager", "Terminal"];
-globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:,l1qfa_[k2{e.hyxB}ungcr pwoC6-4si3]tm0\x1e0r010Q0s0D0R0n0H0A0i0v0n0a0d0S0e0J0L0q0f0J0a0L0J0J0/0-0j0C0f0S0L0d0l0m0S0f0f0s0f0l0l0S0C0m0f0O0)0S010g0E0T0F0%0A0m0R0s1h0E010I0H0b0m0B0s0M0x0t1l010h1s0s0A0c0n0C0!0V0A0Q1r011E1G1I0n0V0X1K1M1H1P1i1R1F010z0M0W1Y1O1!1Q1S011L0D0D1-1N1#1s1;0F0z0f0i0N0C1V1z0Q0M1:1(1+0C0D0s0Q240M26281s0F0H2g241X1L1.1O2i012k2m2p1`2s0s0w0C0i0z0b0s0b1r0o0P1(2z2B2D2F0n1p0Q0u1v271i2I2K2A2C2E0b0n0p0G2U0E2W2j0v2R0!0n210f2)0o0U0z0D0Q0i1q1(0m211H0n1l2.0A012J2,0F0N0n0G0u0N0V1r0A0z0i0i1(2c23210R3e1r0K0j1(3c3e0s2:0N2g2H37010m0z0Q0H0n0D0z351i0S3l3K0n0B0D0H0z0F1r3N1s0H0D2E1^0N0A3Q3S3U1r3t1s1+0k3I3K2s3/320i0m0v1r110i1+3l0s0R0H0c3x0m0M1+2`0N0!0M0n2g0m0C0p0Q0D4f1q1i3}3 2j2c0l0N3j2n0R1Q0S0w0J0I1;2g0b3T2e0C3F0Z181r0q0S3X1=4H0l0s2F0f4f0p1r4i0z0s0y0y.'
-</script><script src="../../js-per-pages/0-generic-python-snippets-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
-
-<script src="../../js-per-pages/1-error_logs-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
-
-<script src="../../js-per-pages/1-packagesInstaller-install-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
-
-<script src="../../js-per-pages/1-runtimeManager-runtime-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
-
-<script src="../../js-per-pages/2-0-runnersManager-runners.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
-
-<script src="../../js-per-pages/2-pyodideSectionsRunner-runner-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
-
-<script src="../../js-per-pages/3-terminalRunner-term.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
-
-<script src="../../js-per-pages/start-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+CONFIG.overlordClasses = ["Qcm"];
+globalThis.PAGE_IDES_CONFIG = '.\x1e{}\x1e0a0b.'
+</script><script src="../../js-per-pages/qcms-qcm.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
 
 
@@ -4013,7 +4032,7 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:,l1qfa_[k2{e.hyxB}ungcr pwoC6-4si3]tm
       <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
         
           
-          <a href="../CodagesA/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: 1 - Le binaire">
+          <a href="../CodagesA/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: 1 - Bits, octets et texte">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -4023,20 +4042,20 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:,l1qfa_[k2{e.hyxB}ungcr pwoC6-4si3]tm
                 Précédent
               </span>
               <div class="md-ellipsis">
-                1 - Le binaire
+                1 - Bits, octets et texte
               </div>
             </div>
           </a>
         
         
           
-          <a href="../CodagesC/" class="md-footer__link md-footer__link--next" aria-label="Suivant: 3 - Les caractères">
+          <a href="../CodagesC/" class="md-footer__link md-footer__link--next" aria-label="Suivant: 3 - (TP) Du monde aux données">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Suivant
               </span>
               <div class="md-ellipsis">
-                3 - Les caractères
+                3 - (TP) Du monde aux données
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -4211,6 +4230,8 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:,l1qfa_[k2{e.hyxB}ungcr pwoC6-4si3]tm
         <script src="../../xtra/javascripts/rituels.js"></script>
       
         <script src="../../xtra/javascripts/exerciseurs.js"></script>
+      
+        <script src="../../xtra/javascripts/alien.js"></script>
       
         <script src="../../js/open_in_new_tab.js"></script>
       

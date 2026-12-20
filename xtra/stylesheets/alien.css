@@ -1,0 +1,46 @@
+/* Page "Python avec Alien" : voir xtra/javascripts/alien.js */
+:root { --al-case: #ffd7d7; --al-fort: #ffa6a6; --al-bord: #5a3a3a; --al-txt: #4a2c2c; --al-trace: #0b6e55; --al-halo: #fff; --al-ok: #1b7f3b; --al-ko: #c62828; }
+[data-md-color-scheme="slate"] { --al-case: #4a3238; --al-fort: #6e3f48; --al-bord: #1b1417; --al-txt: #e3cdd0; --al-trace: #7be0c0; --al-halo: #14201c; --al-ok: #6fdc8c; --al-ko: #ff8a80; }
+
+.alien-grille { display: block; width: 100%; max-width: 26rem; margin: 0 auto; }
+.alien-grille rect[data-case] { fill: var(--al-case); stroke: var(--al-bord); stroke-width: .6; }
+.alien-grille rect.fort { fill: var(--al-fort); }
+.alien-grille text { font: 600 9px sans-serif; text-anchor: middle; fill: var(--al-txt); pointer-events: none; }
+.alien-grille polyline { fill: none; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+.alien-grille .halo { stroke: var(--al-halo); stroke-width: 6; }
+.alien-grille .trace { stroke: var(--al-trace); stroke-width: 3; }
+.alien-grille .etape { pointer-events: none; }
+.alien-grille .etape rect { fill: var(--al-trace); }
+.alien-grille .etape text { fill: var(--al-halo); font-size: 8.5px; }
+.alien-perso { pointer-events: none; fill: #6fc4a9; stroke: #fff; stroke-width: 1.2; }
+.alien-perso .oeil { fill: #1f3d35; stroke: none; }
+.alien-grille .choix { fill: none; stroke: #1565c0; stroke-width: 3; pointer-events: none; }
+.alien-grille .choix.juste { stroke: #1b9e4b; }
+.alien-grille .choix.faux { stroke: #d50000; }
+.alien-jeu .alien-grille rect[data-case] { cursor: pointer; }
+.alien-jeu .alien-grille rect[data-case]:hover { filter: brightness(.85); }
+
+.alien-corps { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: flex-start; padding: .6rem 0; }
+.alien-code { flex: 1 1 13rem; min-width: 0; counter-reset: ligne; }
+.alien-jeu { flex: 1 1 17rem; min-width: 0; max-width: 26rem; }
+.alien-ligne { counter-increment: ligne; }
+.alien-ligne::before { content: counter(ligne); display: inline-block; width: 1.4em; margin-right: .9em; text-align: right; opacity: .5; }
+.alien-ligne.active { background: #ffd54f66; box-shadow: 0 0 0 .12em #ffd54f66; }
+
+.alien-barre, .alien-pas { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .6rem 0 0; }
+.alien-pas[hidden] { display: none; }
+.alien-barre input { font: inherit; width: 3.4em; padding: .25em .4em; border: 1px solid var(--md-default-fg-color--light); border-radius: 4px; background: var(--md-default-bg-color); color: inherit; }
+.alien-pas input { flex: 1; min-width: 6rem; }
+.md-typeset .alien-jeu .md-button { padding: .3em .9em; }
+.md-typeset .alien-jeu .md-button:disabled { opacity: .35; pointer-events: none; }
+.md-typeset .alien-message { min-height: 3em; margin: .5rem 0 0; }
+.alien-message.juste { color: var(--al-ok); font-weight: 700; }
+.alien-message.faux { color: var(--al-ko); font-weight: 700; }
+
+.alien-ok { display: none; }
+.alien-script.reussi .alien-ok { display: inline; }
+.alien-bilan button { margin-left: .6em; text-decoration: underline; cursor: pointer; color: var(--md-typeset-a-color); }
+
+.alien-duo { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+.md-typeset .alien-duo figure { flex: 1 1 15rem; max-width: 26rem; margin: 0 auto .6rem; width: auto; }
+.md-typeset .alien-duo figcaption { margin: 0 0 .3rem; font-style: normal; font-weight: 700; }

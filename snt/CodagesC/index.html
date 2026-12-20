@@ -45,7 +45,7 @@ If not, see <https://www.gnu.org/licenses/>.
     
     
       
-        <title>3 - Les caractères - Maths au CSJA</title>
+        <title>3 - (TP) Du monde aux données - Maths au CSJA</title>
       
     
     
@@ -77,6 +77,10 @@ If not, see <https://www.gnu.org/licenses/>.
 
 <script src="https://cdn.jsdelivr.net/npm/jquery.terminal@2.43.1/js/jquery.terminal.min.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/ace-builds@1.44.0/src-min-noconflict/ace.js" integrity="sha256-By0T5T0R4s7M//4aD6fxXPacVDXYl99T2YxxvhxKLn8=" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/ace-builds@1.44.0/src-min-noconflict/ext-language_tools.js" integrity="sha256-eZ46N0b3QkDX+7GjjlJfoBuXGKIH86UKJVARHhGzpWA=" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
+
 <script src="https://cdn.jsdelivr.net/pyodide/v0.25.0/full/pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
 
 <script src="../../js-libs/0-config.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
@@ -98,7 +102,7 @@ CONFIG.pmtUrl="https://gitlab.com/frederic-zinelli/pyodide-mkdocs-theme"
 CONFIG.projectId="csja"
 CONFIG.projectMoveFromOldId=null
 CONFIG.projectNoJsWarning=false
-CONFIG.pythonLibs=['alien_python', 'turtle']
+CONFIG.pythonLibs=['alien_python', 'images_snt', 'turtle']
 CONFIG.siteUrl="https://moussatat.github.io/"
 CONFIG.version="5.5.3"
 CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au projet en cours a \u00e9t\u00e9 trouv\u00e9e. Voulez-vous la supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)", "plural": "{N} entr\u00e9es non associ\u00e9es au projet en cours ont \u00e9t\u00e9 trouv\u00e9es. Voulez-vous toutes les supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)"}, "attemptsLeft": {"msg": "\u00c9valuations restantes"}, "check": {"msg": "Valider<br><kbd>Ctrl</kbd>+<kbd>Enter</kbd><br>(Clic droit pour l'historique)", "em": 9, "kbd": ""}, "comments": {"msg": "(D\u00e9s-)Active le code apr\u00e8s la ligne <code># Tests</code> (insensible \u00e0 la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)", "em": 17, "kbd": "Ctrl+I"}, "complementTrash": {"msg": "Nota : 1 entr\u00e9e non associ\u00e9e \u00e0 ce projet, qui ne sera pas supprim\u00e9e", "plural": "Nota : {N} entr\u00e9es non associ\u00e9es \u00e0 ce projet, qui ne seront pas supprim\u00e9es"}, "corr": {"msg": "\ud83d\udc0d Proposition de correction"}, "corrBtn": {"msg": "Tester la correction (serve)", "em": 0, "kbd": ""}, "delayedReveal": {"msg": "Solution affich\u00e9e dans {N} essai(s).", "format": "info"}, "download": {"msg": "T\u00e9l\u00e9charger", "em": 0, "kbd": ""}, "editorCode": {"msg": "\u00c9diteur", "format": "info"}, "failHead": {"msg": "Dommage !", "format": "warning"}, "failTail": {"msg": "est maintenant disponible", "plural": "sont maintenant disponibles"}, "feedback": {"msg": "Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)", "em": 19, "kbd": ""}, "figureAdmoTitle": {"msg": "Votre figure"}, "figureText": {"msg": "Votre trac\u00e9 sera ici"}, "fullScreen": {"msg": "Entrer ou sortir du mode \"plein \u00e9cran\"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)", "em": 10, "kbd": "Esc"}, "installDone": {"msg": "Installations termin\u00e9es !", "format": "info"}, "installStart": {"msg": "Installation de paquets python. Ceci peut prendre un certain temps...", "format": "info"}, "loadIde": {"msg": "Configure l'IDE avec ces donn\u00e9es", "em": 10, "kbd": ""}, "noCodesTrash": {"msg": "Pas de codes trouv\u00e9s pour le projet en cours sur ce navigateur."}, "p5Start": {"msg": "D\u00e9marre l'animation", "em": 0, "kbd": ""}, "p5Step": {"msg": "Avance d'une image", "em": 0, "kbd": ""}, "p5Stop": {"msg": "Arr\u00eate l'animation", "em": 0, "kbd": ""}, "pickerFailure": {"msg": "Veuillez cliquer sur la page entre deux utilisations des raccourcis clavier ou utiliser un bouton, afin de pouvoir t\u00e9l\u00e9verser un fichier."}, "play": {"msg": "Ex\u00e9cuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)", "em": 9, "kbd": "Ctrl+S"}, "publicTests": {"msg": "Tests publics", "format": "info"}, "pyBtn": {"msg": "Ex\u00e9cuter le code", "em": 9, "kbd": ""}, "qcmCheckTip": {"msg": "V\u00e9rifier les r\u00e9ponses", "em": 11, "kbd": ""}, "qcmMaskTip": {"msg": "Les r\u00e9ponses resteront cach\u00e9es...", "em": 11, "kbd": ""}, "qcmRedoTip": {"msg": "Recommencer", "em": 9, "kbd": ""}, "qcmTitle": {"msg": "Question", "plural": "Questions"}, "refresh": {"msg": "Une version plus r\u00e9cente du code existe.\nVeuillez copier vos \u00e9ventuelles modifications puis r\u00e9initialiser l'IDE.", "format": "warning"}, "rem": {"msg": "Remarques"}, "removeTrash": {"msg": "Il y a actuellement 1 r\u00e9f\u00e9rence enregistr\u00e9e sur ce navigateur.\nVoulez-vous l'effacer ?", "plural": "Il y a actuellement {N} r\u00e9f\u00e9rences enregistr\u00e9es sur ce navigateur.\nVoulez-vous toutes les effacer ?"}, "restart": {"msg": "R\u00e9initialiser l'\u00e9diteur", "em": 0, "kbd": ""}, "restartConfirm": {"msg": "ATTENTION: r\u00e9initialiser l'\u00e9diteur fera perdre les anciens codes, status de validation et historiques.", "em": 0, "kbd": ""}, "revealCorr": {"msg": "le corrig\u00e9"}, "revealJoin": {"msg": "et"}, "revealRem": {"msg": "les commentaires"}, "runScript": {"msg": "Script lanc\u00e9...", "format": "info"}, "save": {"msg": "Sauvegarder dans le navigateur", "em": 0, "kbd": ""}, "secretTests": {"msg": "Tests secrets", "format": "info"}, "show": {"msg": "Afficher corr & REMs", "em": 0, "kbd": ""}, "splitModePlaceholder": {"msg": "\u00c9diteur dans l'autre colonne"}, "splitScreen": {"msg": "Entrer ou sortir du mode \"deux colonnes\"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)", "em": 23, "kbd": ""}, "storageIdCollision": {"msg": "Contacter l'auteur du site web en lui fournissant ce message complet. Une collision potentielle d'ids entre plusieurs projets \u00e0 \u00e9t\u00e9 rencontr\u00e9e. Il faut ajouter ou modifier l'argument ID pour l'IDE suivant:"}, "successHead": {"msg": "Bravo !", "format": "success"}, "successHeadExtra": {"msg": "Vous avez r\u00e9ussi tous les tests !"}, "successMsg": {"msg": "OK", "format": "success"}, "successMsgNoTests": {"msg": "Termin\u00e9 sans erreur.", "format": "info"}, "successTail": {"msg": "Pensez \u00e0 lire"}, "test1Ide": {"msg": "Lance ce test", "em": 7, "kbd": ""}, "testIdes": {"msg": "Lance tous les tests...", "em": 7, "kbd": ""}, "testStop": {"msg": "Arr\u00eate les tests", "em": 6, "kbd": ""}, "tests": {"msg": "\n\n\n# Tests\n\n\n", "as_pattern": "^#\\s*Tests"}, "testsDone": {"msg": "Tests termin\u00e9s", "format": "info"}, "tipTrash": {"msg": "Supprimer du navigateur les codes enregistr\u00e9s pour Maths au CSJA", "em": 15, "kbd": ""}, "titleCorr": {"msg": "Solution"}, "titleRem": {"msg": "Remarques"}, "unforgettable": {"msg": "N'oubliez pas de faire une validation !", "format": "warning"}, "upload": {"msg": "T\u00e9l\u00e9verser", "em": 0, "kbd": ""}, "validation": {"msg": "Validation - ", "format": "info"}, "wrapTerm": {"msg": "Si activ\u00e9, le texte copi\u00e9 dans le terminal est joint sur une seule ligne avant d'\u00eatre copi\u00e9 dans le presse-papier", "em": 19, "kbd": ""}, "zip": {"msg": "Archiver les codes des IDEs exportables de la page", "em": 14, "kbd": ""}, "zipAskForNames": {"msg": "Veuillez pr\u00e9ciser votre/vos noms (cha\u00eene vide interdite) :"}}
@@ -176,6 +180,8 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     
       <link rel="stylesheet" href="../../xtra/stylesheets/exerciseurs.css">
     
+      <link rel="stylesheet" href="../../xtra/stylesheets/alien.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -212,7 +218,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <div data-md-component="skip">
       
         
-        <a href="#codage-de-caracteres" class="md-skip">
+        <a href="#tp-du-monde-aux-donnees" class="md-skip">
           Aller au contenu
         </a>
       
@@ -245,7 +251,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              3 - Les caractères
+              3 - (TP) Du monde aux données
             
           </span>
         </div>
@@ -2230,7 +2236,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    🚧 Alien (débranché)
+    Python avec Alien
     
   </span>
   
@@ -2248,12 +2254,12 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
     <li class="md-nav__item">
-      <a href="../../python/TP_turtle/" class="md-nav__link">
+      <a href="../../python/atelier_module_turtle/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    🚧 Le module turtle
+    Le module turtle
     
   </span>
   
@@ -2449,7 +2455,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    1 - Le binaire
+    1 - Bits, octets et texte
     
   </span>
   
@@ -2472,7 +2478,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    2 - Le hexadécimal
+    2 - Images et couleurs
     
   </span>
   
@@ -2504,7 +2510,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    3 - Les caractères
+    3 - (TP) Du monde aux données
     
   </span>
   
@@ -2517,7 +2523,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    3 - Les caractères
+    3 - (TP) Du monde aux données
     
   </span>
   
@@ -2540,18 +2546,69 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#le-codage-des-caracteres-en-ascii" class="md-nav__link">
+  <a href="#1-coder-exactement-une-image" class="md-nav__link">
     <span class="md-ellipsis">
-      Le codage des caractères en ASCII
+      1. Coder exactement une image
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#codages-de-caracteres-daujourdhui" class="md-nav__link">
+  <a href="#2-numeriser-cest-approcher" class="md-nav__link">
     <span class="md-ellipsis">
-      Codages de caractères d'aujourd'hui
+      2. Numériser, c'est approcher
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Numériser, c&#39;est approcher">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#moins-de-pixels-lechantillonnage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moins de pixels : l'échantillonnage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moins-de-couleurs-la-quantification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moins de couleurs : la quantification
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-compresser" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Compresser
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ce-que-revele-le-fichier" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Ce que révèle le fichier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-deposer-sur-elea" class="md-nav__link">
+    <span class="md-ellipsis">
+      À déposer sur Éléa
     </span>
   </a>
   
@@ -2578,7 +2635,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    4 - Les images
+    Bonus - Binaire et hexadécimal
     
   </span>
   
@@ -3505,32 +3562,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5v-2H5V8h14v1h2V5a2 2 0 0 0-2-2m2.7 10.35-1 1-2.05-2 1-1c.2-.21.54-.22.77 0l1.28 1.28c.19.2.19.52 0 .72M12 18.94l6.07-6.06 2.05 2L14.06 21H12z"/></svg>
   
   <span class="md-ellipsis">
-    Déroulement
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../dnl/archive2025/" class="md-nav__link">
-        
-  
-  
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 21H4V10h2v9h12v-9h2zM3 3h18v6H3zm6.5 8h5c.28 0 .5.22.5.5V13H9v-1.5c0-.28.22-.5.5-.5M5 5v2h14V5z"/></svg>
-  
-  <span class="md-ellipsis">
-    Archives 2024-2025
+    Déroulement 2026-2027
     
   </span>
   
@@ -3577,18 +3609,69 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#le-codage-des-caracteres-en-ascii" class="md-nav__link">
+  <a href="#1-coder-exactement-une-image" class="md-nav__link">
     <span class="md-ellipsis">
-      Le codage des caractères en ASCII
+      1. Coder exactement une image
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#codages-de-caracteres-daujourdhui" class="md-nav__link">
+  <a href="#2-numeriser-cest-approcher" class="md-nav__link">
     <span class="md-ellipsis">
-      Codages de caractères d'aujourd'hui
+      2. Numériser, c'est approcher
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Numériser, c&#39;est approcher">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#moins-de-pixels-lechantillonnage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moins de pixels : l'échantillonnage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moins-de-couleurs-la-quantification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moins de couleurs : la quantification
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-compresser" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Compresser
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ce-que-revele-le-fichier" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Ce que révèle le fichier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-deposer-sur-elea" class="md-nav__link">
+    <span class="md-ellipsis">
+      À déposer sur Éléa
     </span>
   </a>
   
@@ -3642,58 +3725,181 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
 
 
-<h1 id="codage-de-caracteres">Codage de caractères<a class="headerlink" href="#codage-de-caracteres" title="Permanent link">⚓︎</a></h1>
+<h1 id="tp-du-monde-aux-donnees">TP : du monde aux données<a class="headerlink" href="#tp-du-monde-aux-donnees" title="Permanent link">⚓︎</a></h1>
 <div class="admonition abstract">
 <p class="admonition-title">Objectifs</p>
-<p>Codage des caractères et applications.</p>
+<ul>
+<li>Coder exactement une petite image, puis la faire décoder.</li>
+<li>Observer l'effet de l'échantillonnage et de la quantification sur la fidélité et sur la quantité de données.</li>
+<li>Comparer des formats de fichiers, avec et sans perte.</li>
+<li>Découvrir ce que révèlent les métadonnées d'une photo.</li>
+</ul>
 </div>
 <div class="admonition info">
 <p class="admonition-title">Consignes</p>
 <ul>
-<li>Continuez à compléter le document donné</li>
+<li>Travail en <strong>binôme</strong>, sur deux séances : parties 1 et 2, puis parties 3 et 4.</li>
+<li>Dans les parties 1 à 3, les programmes sont fournis. Tu n'as que les <strong>valeurs</strong> à modifier, puis à observer.</li>
+<li>Réponds dans un document aux questions marquées <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> et ajoutes-y les captures d'écran demandées. Dépose-le sur <strong>Éléa</strong> à la fin de la deuxième séance.</li>
 </ul>
 </div>
-<h2 id="le-codage-des-caracteres-en-ascii">Le codage des caractères en ASCII<a class="headerlink" href="#le-codage-des-caracteres-en-ascii" title="Permanent link">⚓︎</a></h2>
-<p>Un caractère est stocké par l'ordinateur sous la forme d'un entier. Pour l'utilisation commerciale de centres de données, IBM a popularisé le codage ASCII (American Standard Code for Information Interchange) . C'est la norme de codage de caractères la plus influente à ce jour. </p>
-<div class="admonition coeur">
-<p class="admonition-title">ASCII</p>
-<p>ASCII définit <code>128</code> codes sur <code>7</code> bits, comprenant <code>95</code> caractères imprimables : les chiffres de <code>0</code> à <code>9</code>, les lettres minuscules a à z (de 97 à 122) et majuscules A à Z (de 65 à 90), et des symboles mathématiques et de ponctuation. </p>
-<p><img alt="128 premiers codes ASCII" src="sequenceBinaire-ASCII.png" /></p>
-<p>Un 8e bit fut rajouté pour étendre le nombre possible de caractères à 256 et incorporer des caractères accentués. Les caractères associés aux valeurs <code>128</code> à <code>255</code> diffèrent selon les variantes linguistiques du codage ASCII. Pour l'Europe occidentale il s'agit de <a class="md-button md-button--primary" href="https://fr.wikipedia.org/wiki/Page_de_code_850">la page de code 850</a> </p>
-</div>
-<div class="admonition example">
-<p class="admonition-title">Exemple</p>
-<p>Dans la norme ASCII un caractère correspond à un octet (8bit). On peut le représenter par une valeur entre 0 et 255, ou en écriture binaire à 8chiffres, ou en écriture hexadécimale à 2 chiffres.</p>
-<p>Le prénom <code>Lyna</code> correspond en ASCII aux valeurs <code>76.121.110.97</code> soit <code>4C.79.6E.62</code> en hexadécimal et <code>01001100.01111001.01101110.01100001</code>en binaire. </p>
+<h2 id="1-coder-exactement-une-image">1. Coder exactement une image<a class="headerlink" href="#1-coder-exactement-une-image" title="Permanent link">⚓︎</a></h2>
+<p>Règle choisie : un pixel noir est codé <code>1</code>, un pixel blanc est codé <code>0</code>. On écrit les lignes de haut en bas, 8 pixels par ligne.</p>
+<div id="global_editor_2fa97d96b3c051acd26ae5b9d797b1f101320cab" class="py_mk_ide"><div class="py_mk_wrapper md-typeset"><div class="comment_py_mk_wrapper"><div is_v="false" mode="" id="editor_2fa97d96b3c051acd26ae5b9d797b1f101320cab"></div><span id="comment_editor_2fa97d96b3c051acd26ae5b9d797b1f101320cab" class="comment tooltip">###<span style="--tool_shift: 95%;width:17em;" class="tooltiptext bottom">(Dés-)Active le code après la ligne <code># Tests</code> (insensible à la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)</span></span><div class="ide-split-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M3,3H11V5H3V3M13,3H21V5H13V3M3,7H11V9H3V7M13,7H21V9H13V7M3,11H11V13H3V11M13,11H21V13H13V11M3,15H11V17H3V15M13,15H21V17H13V15M3,19H11V21H3V19M13,19H21V21H13V19Z" /> </svg><span style="--tool_shift: 95%;width:23em;" class="tooltiptext bottom">Entrer ou sortir du mode "deux colonnes"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)</span></div><div class="ide-full-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M17 4H20C21.1 4 22 4.9 22 6V8H20V6H17V4M4 8V6H7V4H4C2.9 4 2 4.9 2 6V8H4M20 16V18H17V20H20C21.1 20 22 19.1 22 18V16H20M7 18H4V16H2V18C2 19.1 2.9 20 4 20H7V18M18 8H6V16H18V8Z" /> </svg><span style="--tool_shift: 95%;width:10em;" class="tooltiptext bottom">Entrer ou sortir du mode "plein écran"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)</span></div></div><div style="--n-buttons:2" class="term_wrapper"><div is_v="False" style="line-height:24px;--n-lines:5;" id="term_editor_2fa97d96b3c051acd26ae5b9d797b1f101320cab" class="term_editor py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></div><div class="ide_buttons_div_wrapper"><div class="ide_buttons_div"><button btn_kind="play" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Exécuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)" data-tip-width="9"><img src="../../assets/images/icons8-play-64.png" class="skip_light_box" /></button><button btn_kind="download" style="margin-left:1em; margin-right:0.2em;" class="tooltip " data-tip-txt="Télécharger"><img src="../../assets/images/icons8-download-64.png" class="skip_light_box" /></button><button btn_kind="upload" style="margin-left:0.2em; margin-right:1em;" class="tooltip " data-tip-txt="Téléverser"><img src="../../assets/images/icons8-upload-64.png" class="skip_light_box" /></button><button btn_kind="restart" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Réinitialiser l'éditeur"><img src="../../assets/images/icons8-restart-64.png" class="skip_light_box" /></button><button btn_kind="save" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Sauvegarder dans le navigateur"><img src="../../assets/images/icons8-save-64.png" class="skip_light_box" /></button></div><div class="compteur_wrapper"><div class="compteur"></div></div></div></div>
+
+<div class="py_mk_hidden" id="solution_editor_2fa97d96b3c051acd26ae5b9d797b1f101320cab"></div>
+<div class="admonition tip">
+<p class="admonition-title">Ton image</p>
+<p><div id="image_pixels" class="py_mk_figure ">L'image sera affichée ici</div></p>
 </div>
 <details class="question" open="open">
-<summary>Exercice 11 : Un mystérieux tweet </summary>
-<p>Le 10 mars 2021, le compte twitter de la Banque d'Angleterre a posté le tweet ci-dessous :</p>
-<p><img alt="https://twitter.com/bankofengland/status/1369603974085685249" src="sequenceBinaire-BOE.png" /></p>
+<summary>À faire</summary>
 <ol>
-<li>Déchiffrez le message écrit sur l'image.</li>
-<li>Déchiffrez le hashtag du message.</li>
+<li>Exécute le programme, puis transforme ce visage : un clin d'œil, un chapeau…</li>
+<li>Efface tout et crée ta propre image de 8 × 8 pixels. <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Fais-en une capture d'écran.</li>
+<li>Écris à la suite les 64 bits de ton image sur une feuille, <strong>sans dire ce qu'elle représente</strong>, et donne-la à un autre binôme. Redessine l'image que tu as reçue à l'aide du programme.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Combien d'octets occupe cette image ?</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> L'autre binôme a-t-il retrouvé exactement ton image ? Qu'aurait-il obtenu en croyant que les lignes font 16 pixels ?</li>
 </ol>
 </details>
-<h2 id="codages-de-caracteres-daujourdhui">Codages de caractères d'aujourd'hui<a class="headerlink" href="#codages-de-caracteres-daujourdhui" title="Permanent link">⚓︎</a></h2>
-<p>La diversité des implémentations de la norme ASCII rendait délicat l'utilisation simultanée de plusieurs langues dans un même document ou page web : une thèse en hébreux sur la Grèce antique par exemple, ou un site web en arabe avec des mots de japonais. Un codage de caractères en <strong>Unicode</strong> avec <strong>2 octets par caractère</strong> n'a pas été adopté car les anglophones sont longtemps restés réticents à doubler la taille de l'espace mémoire nécessaire ou pour stocker un même texte.</p>
-<p>L'arrivée des smartphones ammène la nécessité de pouvoir proposer un même système/logiciel/application en différentes langues, ou d'écrire un courriel en chinois sur un téléphone acheté en France. Les informaticiens ont été contraints d'adopter une norme commune :  ce sera l'<strong>UTF-8</strong> (<em>Universal Character Set Transformation Format1 - 8 bits</em>). En plus de caractères cyrilliques, kanjis, hanzi, hangul,etc, l'UTF-8 permet de gérer même les emojis 🐓🥚🍳 ! </p>
-<p>Pour plus de détails sur la difficile adoption d'une norme de codage pour les caractères vous pouvez consulter ce <a class="md-button md-button--primary" href="https://kunststube.net/encoding/">billet</a> </p>
-<div class="admonition info">
-<p class="admonition-title">Point Python</p>
-<p>L'instruction <code>chr()</code> prend en entrée un code entier  et renvoie le caractère associé à un code.</p>
-<p>L'instruction <code>ord()</code> prend pour entrée un caractère et renvoie son Unicode.</p>
-<p>Taper <code>chr(65)</code>  et <code>ord("A")</code> dans la console python.</p>
-<p><div style="--n-buttons:2" class="term_wrapper"><div style="line-height:24px;--n-lines:5;" id="term_only_15dcd97a33e0f387e274026c156bb4dbfb65e1ec" class="py_mk_wrapper term_solo py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div> </p>
+<h2 id="2-numeriser-cest-approcher">2. Numériser, c'est approcher<a class="headerlink" href="#2-numeriser-cest-approcher" title="Permanent link">⚓︎</a></h2>
+<p>La photo de départ mesure 400 × 300 pixels. Elle est issue d'un capteur, donc déjà approchée. Tu vas la rendre de moins en moins précise.</p>
+<h3 id="moins-de-pixels-lechantillonnage">Moins de pixels : l'échantillonnage<a class="headerlink" href="#moins-de-pixels-lechantillonnage" title="Permanent link">⚓︎</a></h3>
+<div id="global_editor_8b7169915892b9c711c2242f36d17cc5ca864d8e" class="py_mk_ide"><div class="py_mk_wrapper md-typeset"><div class="comment_py_mk_wrapper"><div is_v="false" mode="" id="editor_8b7169915892b9c711c2242f36d17cc5ca864d8e"></div><span id="comment_editor_8b7169915892b9c711c2242f36d17cc5ca864d8e" class="comment tooltip">###<span style="--tool_shift: 95%;width:17em;" class="tooltiptext bottom">(Dés-)Active le code après la ligne <code># Tests</code> (insensible à la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)</span></span><div class="ide-split-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M3,3H11V5H3V3M13,3H21V5H13V3M3,7H11V9H3V7M13,7H21V9H13V7M3,11H11V13H3V11M13,11H21V13H13V11M3,15H11V17H3V15M13,15H21V17H13V15M3,19H11V21H3V19M13,19H21V21H13V19Z" /> </svg><span style="--tool_shift: 95%;width:23em;" class="tooltiptext bottom">Entrer ou sortir du mode "deux colonnes"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)</span></div><div class="ide-full-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M17 4H20C21.1 4 22 4.9 22 6V8H20V6H17V4M4 8V6H7V4H4C2.9 4 2 4.9 2 6V8H4M20 16V18H17V20H20C21.1 20 22 19.1 22 18V16H20M7 18H4V16H2V18C2 19.1 2.9 20 4 20H7V18M18 8H6V16H18V8Z" /> </svg><span style="--tool_shift: 95%;width:10em;" class="tooltiptext bottom">Entrer ou sortir du mode "plein écran"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)</span></div></div><div style="--n-buttons:2" class="term_wrapper"><div is_v="False" style="line-height:24px;--n-lines:5;" id="term_editor_8b7169915892b9c711c2242f36d17cc5ca864d8e" class="term_editor py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></div><div class="ide_buttons_div_wrapper"><div class="ide_buttons_div"><button btn_kind="play" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Exécuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)" data-tip-width="9"><img src="../../assets/images/icons8-play-64.png" class="skip_light_box" /></button><button btn_kind="download" style="margin-left:1em; margin-right:0.2em;" class="tooltip " data-tip-txt="Télécharger"><img src="../../assets/images/icons8-download-64.png" class="skip_light_box" /></button><button btn_kind="upload" style="margin-left:0.2em; margin-right:1em;" class="tooltip " data-tip-txt="Téléverser"><img src="../../assets/images/icons8-upload-64.png" class="skip_light_box" /></button><button btn_kind="restart" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Réinitialiser l'éditeur"><img src="../../assets/images/icons8-restart-64.png" class="skip_light_box" /></button><button btn_kind="save" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Sauvegarder dans le navigateur"><img src="../../assets/images/icons8-save-64.png" class="skip_light_box" /></button></div><div class="compteur_wrapper"><div class="compteur"></div></div></div></div>
+
+<div class="py_mk_hidden" id="solution_editor_8b7169915892b9c711c2242f36d17cc5ca864d8e"></div>
+<div class="admonition tip">
+<p class="admonition-title">Résultat</p>
+<p><div id="image_echantillonnage" class="py_mk_figure ">Les images seront affichées ici</div></p>
 </div>
 <details class="question" open="open">
-<summary>Exercice 12</summary>
-<p>Quel est l'unicode de l'emoji 😎 ? </p>
-<p><div style="--n-buttons:2" class="term_wrapper"><div style="line-height:24px;--n-lines:5;" id="term_only_4c93c1a760aec3dfe78dacb7e48652916d4f9de9" class="py_mk_wrapper term_solo py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div> </p>
-</details><script type="text/javascript">
+<summary>À faire</summary>
+<ol>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Recopie ce tableau et complète-le, en divisant à chaque fois la largeur et la hauteur par le même nombre.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Largeur</th>
+<th style="text-align: center;">Hauteur</th>
+<th style="text-align: center;">Pixels</th>
+<th style="text-align: center;">Octets</th>
+<th style="text-align: left;">Reconnaît-on la scène ?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">400</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">200</td>
+<td style="text-align: center;">150</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">30</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Quand on divise la largeur <strong>et</strong> la hauteur par 2, par combien la quantité de données est-elle divisée ?</p>
+</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> À partir de quelle taille ne reconnaît-on plus l'arbre ?</li>
+</ol>
+</details>
+<h3 id="moins-de-couleurs-la-quantification">Moins de couleurs : la quantification<a class="headerlink" href="#moins-de-couleurs-la-quantification" title="Permanent link">⚓︎</a></h3>
+<div id="global_editor_3729f1f71c6ac53ee5487f35035403703f6285ae" class="py_mk_ide"><div class="py_mk_wrapper md-typeset"><div class="comment_py_mk_wrapper"><div is_v="false" mode="" id="editor_3729f1f71c6ac53ee5487f35035403703f6285ae"></div><span id="comment_editor_3729f1f71c6ac53ee5487f35035403703f6285ae" class="comment tooltip">###<span style="--tool_shift: 95%;width:17em;" class="tooltiptext bottom">(Dés-)Active le code après la ligne <code># Tests</code> (insensible à la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)</span></span><div class="ide-split-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M3,3H11V5H3V3M13,3H21V5H13V3M3,7H11V9H3V7M13,7H21V9H13V7M3,11H11V13H3V11M13,11H21V13H13V11M3,15H11V17H3V15M13,15H21V17H13V15M3,19H11V21H3V19M13,19H21V21H13V19Z" /> </svg><span style="--tool_shift: 95%;width:23em;" class="tooltiptext bottom">Entrer ou sortir du mode "deux colonnes"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)</span></div><div class="ide-full-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M17 4H20C21.1 4 22 4.9 22 6V8H20V6H17V4M4 8V6H7V4H4C2.9 4 2 4.9 2 6V8H4M20 16V18H17V20H20C21.1 20 22 19.1 22 18V16H20M7 18H4V16H2V18C2 19.1 2.9 20 4 20H7V18M18 8H6V16H18V8Z" /> </svg><span style="--tool_shift: 95%;width:10em;" class="tooltiptext bottom">Entrer ou sortir du mode "plein écran"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)</span></div></div><div style="--n-buttons:2" class="term_wrapper"><div is_v="False" style="line-height:24px;--n-lines:5;" id="term_editor_3729f1f71c6ac53ee5487f35035403703f6285ae" class="term_editor py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></div><div class="ide_buttons_div_wrapper"><div class="ide_buttons_div"><button btn_kind="play" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Exécuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)" data-tip-width="9"><img src="../../assets/images/icons8-play-64.png" class="skip_light_box" /></button><button btn_kind="download" style="margin-left:1em; margin-right:0.2em;" class="tooltip " data-tip-txt="Télécharger"><img src="../../assets/images/icons8-download-64.png" class="skip_light_box" /></button><button btn_kind="upload" style="margin-left:0.2em; margin-right:1em;" class="tooltip " data-tip-txt="Téléverser"><img src="../../assets/images/icons8-upload-64.png" class="skip_light_box" /></button><button btn_kind="restart" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Réinitialiser l'éditeur"><img src="../../assets/images/icons8-restart-64.png" class="skip_light_box" /></button><button btn_kind="save" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Sauvegarder dans le navigateur"><img src="../../assets/images/icons8-save-64.png" class="skip_light_box" /></button></div><div class="compteur_wrapper"><div class="compteur"></div></div></div></div>
+
+<div class="py_mk_hidden" id="solution_editor_3729f1f71c6ac53ee5487f35035403703f6285ae"></div>
+<div class="admonition tip">
+<p class="admonition-title">Résultat</p>
+<p><div id="image_quantification" class="py_mk_figure ">Les images seront affichées ici</div></p>
+</div>
+<details class="question" open="open">
+<summary>À faire</summary>
+<ol>
+<li>Essaie <code>bits = 1</code>, puis <code>2</code>, <code>3</code>, <code>4</code>… jusqu'à <code>8</code>.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> À partir de combien de bits ne vois-tu plus de différence avec l'original ? Regarde bien le ciel.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Avec <code>bits = 1</code>, combien de couleurs différentes sont possibles ? Retrouve ce résultat par un calcul.</li>
+</ol>
+</details>
+<div class="admonition coeur">
+<p class="admonition-title">Bilan</p>
+<p>Moins de pixels ou moins de couleurs, c'est <strong>moins de données</strong>, mais une image <strong>moins fidèle</strong>. Il n'y a pas de réglage parfait : on choisit selon l'usage.</p>
+</div>
+<h2 id="3-compresser">3. Compresser<a class="headerlink" href="#3-compresser" title="Permanent link">⚓︎</a></h2>
+<p>Le programme enregistre la même photo dans trois formats, puis relit chaque fichier et compte les pixels qui ont changé.</p>
+<div id="global_editor_aeccee01ede4e957fce696463466a7ebd0fd4744" class="py_mk_ide"><div class="py_mk_wrapper md-typeset"><div class="comment_py_mk_wrapper"><div is_v="false" mode="" id="editor_aeccee01ede4e957fce696463466a7ebd0fd4744"></div><span id="comment_editor_aeccee01ede4e957fce696463466a7ebd0fd4744" class="comment tooltip">###<span style="--tool_shift: 95%;width:17em;" class="tooltiptext bottom">(Dés-)Active le code après la ligne <code># Tests</code> (insensible à la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)</span></span><div class="ide-split-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M3,3H11V5H3V3M13,3H21V5H13V3M3,7H11V9H3V7M13,7H21V9H13V7M3,11H11V13H3V11M13,11H21V13H13V11M3,15H11V17H3V15M13,15H21V17H13V15M3,19H11V21H3V19M13,19H21V21H13V19Z" /> </svg><span style="--tool_shift: 95%;width:23em;" class="tooltiptext bottom">Entrer ou sortir du mode "deux colonnes"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)</span></div><div class="ide-full-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M17 4H20C21.1 4 22 4.9 22 6V8H20V6H17V4M4 8V6H7V4H4C2.9 4 2 4.9 2 6V8H4M20 16V18H17V20H20C21.1 20 22 19.1 22 18V16H20M7 18H4V16H2V18C2 19.1 2.9 20 4 20H7V18M18 8H6V16H18V8Z" /> </svg><span style="--tool_shift: 95%;width:10em;" class="tooltiptext bottom">Entrer ou sortir du mode "plein écran"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)</span></div></div><div style="--n-buttons:2" class="term_wrapper"><div is_v="False" style="line-height:24px;--n-lines:5;" id="term_editor_aeccee01ede4e957fce696463466a7ebd0fd4744" class="term_editor py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></div><div class="ide_buttons_div_wrapper"><div class="ide_buttons_div"><button btn_kind="play" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Exécuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)" data-tip-width="9"><img src="../../assets/images/icons8-play-64.png" class="skip_light_box" /></button><button btn_kind="download" style="margin-left:1em; margin-right:0.2em;" class="tooltip " data-tip-txt="Télécharger"><img src="../../assets/images/icons8-download-64.png" class="skip_light_box" /></button><button btn_kind="upload" style="margin-left:0.2em; margin-right:1em;" class="tooltip " data-tip-txt="Téléverser"><img src="../../assets/images/icons8-upload-64.png" class="skip_light_box" /></button><button btn_kind="restart" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Réinitialiser l'éditeur"><img src="../../assets/images/icons8-restart-64.png" class="skip_light_box" /></button><button btn_kind="save" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Sauvegarder dans le navigateur"><img src="../../assets/images/icons8-save-64.png" class="skip_light_box" /></button></div><div class="compteur_wrapper"><div class="compteur"></div></div></div></div>
+
+<div class="py_mk_hidden" id="solution_editor_aeccee01ede4e957fce696463466a7ebd0fd4744"></div>
+<div class="admonition tip">
+<p class="admonition-title">Résultat</p>
+<p><div id="image_compression" class="py_mk_figure ">Les images seront affichées ici</div></p>
+</div>
+<details class="question" open="open">
+<summary>À faire</summary>
+<ol>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Calcule le nombre d'octets nécessaires pour 400 × 300 pixels à 3 octets chacun. Quel format donne presque ce résultat ?</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Quels formats redonnent exactement les pixels de départ ? Lequel est une compression <strong>sans perte</strong> ?</li>
+<li>Change la <code>qualite</code> du JPEG : 90, 50, 10, 1.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Quelle qualité choisirais-tu pour publier cette photo sur un site ? Justifie avec sa taille <strong>et</strong> son aspect.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Le logo d'une association doit rester parfaitement net. Quel format conseilles-tu ?</li>
+</ol>
+</details>
+<h2 id="4-ce-que-revele-le-fichier">4. Ce que révèle le fichier<a class="headerlink" href="#4-ce-que-revele-le-fichier" title="Permanent link">⚓︎</a></h2>
+<div class="admonition example">
+<p class="admonition-title">La situation</p>
+<p>Samedi 17 janvier 2026, Sacha annule sa venue à un anniversaire : « Je suis malade, je reste au lit toute la journée. » Le lendemain, Sacha envoie cette photo à ses amis : « En attendant d'aller mieux, je regarde mes vieilles photos. »</p>
+<p><img alt="Un paysage de montagnes enneigées sous le soleil" src="vacances.jpg" width="50%" /></p>
+<p><em>Personnage, photo et métadonnées sont fictifs.</em></p>
+</div>
+<details class="question" open="open">
+<summary>À faire</summary>
+<ol>
+<li><a download="vacances.jpg" href="vacances.jpg">Télécharge la photo</a>. Sous Windows, fais un clic droit sur le fichier, puis <strong>Propriétés</strong>, onglet <strong>Détails</strong>. <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Quand et avec quel appareil la photo a-t-elle été prise ?</li>
+<li>Relève la latitude et la longitude : Windows les affiche en degrés ; minutes ; secondes. Tape-les dans la recherche d'<a href="https://www.openstreetmap.org/">OpenStreetMap</a>, sur le modèle <code>48 51 30 N, 2 17 40 E</code> (la tour Eiffel). <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Où se trouvait Sacha ?</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Que contredisent les métadonnées ? Prouvent-elles à coup sûr ce qui s'est passé ?</li>
+<li>En bas de l'onglet <strong>Détails</strong>, clique sur <strong>Supprimer les propriétés et les informations personnelles</strong>, puis crée une copie sans ces propriétés. Ouvre la copie et ses <strong>Détails</strong>. <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Qu'est-ce qui a disparu ? Vois-tu une différence sur l'image ?</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Une personne publie chaque matin une photo prise de sa fenêtre, avec ses métadonnées. Que peut-on en déduire sur elle ?</li>
+</ol>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Avant de publier une photo</p>
+<ul>
+<li><strong>Les métadonnées</strong> : certaines applications les retirent de la photo publiée, d'autres non. Même retirées, l'application a pu les lire.</li>
+<li><strong>Le droit à l'image</strong> : il faut l'accord de la personne reconnaissable, et celui de ses responsables légaux si elle est mineure.</li>
+</ul>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> Écris en trois lignes le conseil que tu donnerais à Sacha.</p>
+</div>
+<h2 id="a-deposer-sur-elea">À déposer sur Éléa<a class="headerlink" href="#a-deposer-sur-elea" title="Permanent link">⚓︎</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> La capture d'écran de ton image de 8 × 8 pixels</li>
+<li class="task-list-item"><input type="checkbox"/> Le tableau de la partie 2</li>
+<li class="task-list-item"><input type="checkbox"/> Les réponses aux questions <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span></li>
+<li class="task-list-item"><input type="checkbox"/> Ton conseil à Sacha</li>
+<li class="task-list-item"><input type="checkbox"/> Les noms des deux membres du binôme</li>
+</ul><script type="text/javascript">
 CONFIG.needMermaid = false;
-CONFIG.overlordClasses = ["GlobalRunnersManager", "Terminal"];
-globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcr pwoC6-4si3]tm0\x1e0s010Q0t0D0R0o0H0A0j0w0o0k0a0b0C0b0h0e0n0O0O0t0S0m0O0d0e0t0r0e0L0S0r0J0C0)0J0f0f0L0b0f0m0f0J0a0t0k0t0C010g0E0T0F0%0A0n0R0t1j0E010I0H0b0n0B0t0M0I0u1n010i1u0t0A0c0o0C0!0V0A0Q1t011G1I1K0o0V0X1M1O1J1R1k1T1H010z0M0W1!1Q1$1S1U011N0D0D1/1P1%1u1?0F0z0f0j0N0C1X1B0Q0M1=1*1-0C0D0t0Q260M282a1u0F0H2i261Z1N1:1Q2k012m2o2r1|2u0t0x0C0j0z0b0t0b1t0p0P1*2B2D2F2H0o1r0Q0v1x291k2K2M2C2E2G0b0o0q0G2W0E2Y2l0w2T0!0o230f2+0p0U0z0D0Q0j1s1*0n231J0o1n2:0A012L2.0F0N0o0G0v0N0V1t0A0z0j0j1*2e25230R3g1t0K0k1*3e3g0t2=0N2i2J39010n0z0Q0H0o0D0z371k0S3n3M0o0B0D0H0z0F1t3P1u0H0D2G1`0N0A3S3U3W1t3v1u1-0l3K3M2u3;340j0n0w1t0m311-3n0t0R0H0c3z0n0M1-2|0N0!0M0o2i0n0C0q0Q0D4h1s1k3 0j412l2e0m0N3l2p0R3^0Q0b3V2g0C3H0Z0m0m1t0r0S3Z1@4F0m0t2H0f4h0q1t4k0z0t0y1*1Y0Y0!0$0o0L0C0h0O130n0e0J0S0n1h0O0b4P0e0d1y0C0f0{0L0d1d0r0h0k0J0b0L0m0h2G0h1t1m1o1q4n1u1w1y1A1C1E3}2M1W2y1;1(1?1J1L4#1{5t1~1*1,1.5s2t5u1*1^1`5F1}1)2l2123250V2i2+5N012c2e2g5S2j5H2l2n5Z0W0Y5L2u2w4D1#5G5B1I2!2P2I2X3E2N2#2Q2S2U0b2^5{5@2$2(2*3D1*352U3*2?2^2`2|2~1?310N336a0!38690w3b3d3f3h1k3j3l423p0N3r1}3u3w6t3z233C5`303H3J3L3N0E4M6N3+3V3X1k3/013#3%0o3)6S3-6V2b0t3=6N3^6*3`3|3~400t4244460o484a0Q4c0A4e4g4i4k4m6;4q6?4s0t4u4w4#4z4B4F4E2g0H4H4J4L5I4O4Q194T4V3L4Y0y.'
+CONFIG.overlordClasses = ["Terminal", "Ide", "GlobalRunnersManager"];
+globalThis.PAGE_IDES_CONFIG = '.\x1eJ{Mma561]Bpn8.l7Os}/qI hy0g(,uxder=G9fiN_2[oc:kw)b-jPtv3zEC*L4\x1e0b010G0F0M0#0R0H0O0P0L0e0K0p0F0K0g0X0%0S0z0f0h0e0S0F0P0g0e0G0f0X0K0F0p0}0X0h0L0h0z0h0%0P0z0S0e0X010T0w0.0k0y0O0l0e0d0G1x0w010*0R0F0e0A0G0r0*0Y0k0M0E0G0o0r0n1B010C1J0G0l0$0O0S0R0l0#1)0#1I010M0d0k0@0#0w0!0v0,090l0L0H0R0d0w1^1O1Q0O0r1/271_1{0w0+210k0H0G0k0e2l0H0B091@0d290O1U1W1Y2s0W1$1(1*0O1:0H0d1,1.1:1/1?2C010D0r0G0^1-1/1;1?281P0w0I0w0Q210w2)0w2s0z1p0h2/2-2s0C2(2*2,1o2-1p0z2=2@2)2s1o2`322~0l2*2+012`2{1p3537312|2|0h3d2^392-2:3c1$2 383g3m2}3p363k3m2/2`350i21210F1Q0r0M0l2S0B2Y0G2B1%011-0H2T2K2W1y012O0k0D0X0o0M0S2F1Q0#0r2N3P2R0S2l0#3)0r3+3-1J1`3@3)2H2J2V2M3W3Y0R3|2U2L1=423P0G0E0S0o0D3F0F1I0Q0i4a4c4e4g0O1G0#0x1M3,1y4j4l4d4f0:0O0U0V4u2$4k3`0y4r1.0O3$0X4E0Q010#0D0H0#0o1H3P0e3$1)2w4I4s0l2O3M0r2b2M4G011B1U0O0V0x0=1H1y0l0D0o0o3P2l3(3$0d0=1I0Y0h3P4?4^4L0M3@4i4.0e0D0?0O0H0D4(1y0z4 5l0O0A240D0k1I5o1J0@3F0^3I5r5t5v1y571J2R0u5j5l3_015J2w0o0e0y1I0{1Y0G3P2k0R0L0M4V5N0e0#1:1_3+4L0G0L481J0v223I0=5T4X5h0R4L0R0A0O0e0r2R4T1I0#5k5X1J3R0^2l0d4+2u0r0U5w3P0x621,0x0G0S0U0O0X0#5m0w5V2R6k6m6b6s6u5U4Y6y1J6l4+2l0$0G4Y6C6v6x69016I2J5l2G6E5W3P5c0O6L651y6Q3P2u0E0O0M3F5b3J4E0h0g6*5C6.0G6:1Q1I0%3P3F3:6M2R615*0G5,4+4K2Q2S2J6/0{5$4S4_1(0;0?0H2O3F180#0M0$5)6{3@0F0R5h0O0L0@2b6p3;4E670D6R6d0R6L61632S7q1.4+3@180U67187i6)5I4s0V0O1.0o1C62647P0l0O2S240H4+7A0^3/7E6X6G5O0H3(6I0x1?0K1o0p0-0g0F1r0-0S0m0%0g0L0X0-0p0X0|0h0P0F0m0P0m0S0%0L0P0-8u0S0S0f1c1f0z0e0p0h820-870e8p0z0X0P0f0K180h0f0%0m2O7v4B0G5T491J0#0V5}1-1Y7`6R4b1`6%6w6F6R7v7x3=0S7y5!0L1I1s5x3Q7y0L0G0:8i6q66680s4a7k7B0m0X8D0g0K820f0m0K0P1g0S8D0h0S0P8t0`8c0F0h0p8w0f1u0m0g8G0m7i1A1C1E1G1?1L1N1P1R0Y6p6l1/5$0o1.1E1P1!5`2D1+463V1J1^8-1|1~202224264*4,1|9)2g2i0l2k2m2o3K2s3M7.0S9R7q4}9V292A2j4s0?2!0w0e0V0e0=0wa22o1P2q2s0kaa0R1!0l0A2A2O1)1+2G2I9$411J2O7b3T405;015R0H1P4Sac8}216l5h0GaM2#8Q2}0l2j0G7q1:acao0R0?0n2l3H0(0G0B0BaJaL0H1%aQ1:4S0W0W2j1V1X0raca;aS0H2h0wa^b33D1E0L5#a23Ka%0?1%2s0q0H0M0A3I4Y0w1y0-2-2+0D2-1i0w0%2;01a|babc6o2q0kaZ4^1%0L2s0N7x6L4}0G2e29bp1zb24S0sbtbv0p1zb7bWa89`bk1/0B2xa bh4/a~2zbA2jb*0#b,b;b00+bxb/0R0S1:3+au3P6BaAaH3Y3!3$3(1:3@4E3X3.7DaZ3?3^8Z4/443=ay3 475N3{8@3UaBcg1(4m4z4h4v4.4b4y4o4q4s0F4OcEcA4o4CcL5Y4$4K4M4O4Q4S4U4W1J4Y0M4!1B4J4(6Z2u9N9=014.4:0M4=4@1:1I4{4}4 6p5b535;5658c@6{3$5dcD5{5i5k6v8~da5D7x5F0w5H015z7c5C5sdf1Idi5Pda5N5P0k5R8Y8/6Y3`245#5%cm5)5+0k5-4V5:1?5?5#0l5_2O5g5i9U607*7O967Hc50@6c776f626i5n6z4+bd6q6O8*d+2J3Sd/6(8:d;6K6M0od@dy7{6T1-6V2Sd:9(4+6$5;7Y016+6-6/3$6;dp0-6^7-6`6|4E6 1J712l626{dF77dH797-aE7d6{7f4e2l1?0:0=0@7n6Mc17r7t2b0#7w907B7^aZ7F68c|0d7Ket7N4T0M7QeO7T7V0S7Xd_7Z0R7#7%7)e#7,7.3S0@7=eScicld 8;7}0O7 1?9r850Fbr0g9w9A0p0p8s9gbb0h0X8y0X1a9f852-0K0:fa0P0p0g0g1b0%131d1u8g0Sfi0L8S0P0Sfw8UeP8Wdxcy4Q8$2J8)d^dz0/0E9*e55OeP8?1,8_bb8|2-c590920F94d)0w7G0G987jeH0^0%0p0P0K1n0L8DfI188R920f0-0mfe0%0f0zgabrf{gc0Lfw0m0f1d1I9G1D1F7i1K1M299O0u0D0e9Sbc5)e%0l9Yav2Ec72X2f4T1}1 212325bRc-2c9?gI1|9_9{2n2p2r2t2vgvgx7qgz7,b(bf0Racaeag1|ajaK9~4/aparatbAgEax2Sazcwc83PezgG3W0X0=b02#0P37hc0w030w0l250X2l0w3F0wh73+0w1`aMajgvbQ1-2f0rg%bQ0B5t1P1%e81%3#aSbB21dO6L5g0EaN2hb}ho0r21c0c2h90wbr0zb5byh!b}0%b5hS0w0t0t0w0mb90ebb3%bEb,apb/bjblbn0obT0mhnh8hq2oai253{hzb(h=bD3K2l0F0D0M2l6U4V4S0rh_a(0RhGh80WbJbLbN1X4VgPbQ1y0bhSbXho0B0r0Wi4b4hwi82Vg+b^0BhL6M0D0Eb/iQhNiIi6hxi9b?b)3Ib_hVeUb c1eUc46ad!cr9%fO3Z3#3%ckcf8Ue~i`ctco3}h0aGi 45h15NcF4n0:5e4xj90F4paZcJcQczcG4AcPjb4Hc)5b4N4icW4T5%4X4Z7-c(4%4)c,2agRc/cR4;59c^4`4|4~1J50c~541yd11JjId45c5;4wc!5|5Ldb5p7-dn5u8|3Pdk5Bj(5Edpch5KdscmdudwfY5ZdCgqdQ76785.dK3WdM5^0#9Z01dR5}dT7M7+dX6R6B6dd%6h6j6H6A6od.6t6Pe.6S6Ai:kqfY6Td{6NkwfTe0kue37mkC6R6!e8fYecelef6}5Gei1J53ekee3IkPb~epcies75dG5-7a64eA7zageDgqeG7leJ7peM1:eOeQ3=7?7C72e f=eXeZkd7OgB7R0#e*0H7WfY0r7!7$0l7(l3e$4K7/e{7ze}k~4Eea0rf2f43W1ef.9B871s0p0G9C0z8n922/fyfl0h0G9j9x0P6M879wgh0P8Qh=0zfF0Xfvfu0f9r0zf}0e9l1pfKje0U8X5N8#8%0RfSf04lfXkH3.f!7y8^3=8`f)8~l~7zf-f/kff@0/9a0^fAe,0G1p0:0G0-0G0K0ffee,9f9C0g0%851clAfllVf8840-gm4/9Hgp9Kgs9N1SiKa+3H1.gD4agFj63W9@gJ9,gM9/iy7R2dmRgUb@9|gY9 jC2J1_mJgBg+apg.afahg=algZg,g`i.0/2Ecqh5aCh3k*m 01g$3$a#2#gbhdhfhm0h0w0B6709bu0zlKb0mI3Gnh2-mjiHnonjh!mknebG0DiY9{63nsnqb90X1_1%l79T6{nF0kac1)2lbm3@gYg,b/0j0c0!g+asnHk-4V2wasnN0lnPjWnSh`380!0N0Jb(0ZbG0An!nJ0On@0G0An)n+nRben.2s0a0!0)n=2Cn54^hJbCh@benZ6w2sn:0JbT0bnIbPn%0AbXi)c3i#ibof2qn}n_oi01o6o80wob0#nC0K1zoGf?omoon$ozosi,ouod2ki%gZnV0!2)0T2=f;n#nKnG38ot0r2?2Cb-1Y4p1M0M5#1Qinbghn1_is38o:b0eY0;5#oIhTi#oVb+ojn;o!o$oO6{0koh2so,o.1%p0o=p3c$imnThqaso~anb{0wp2o@0Mp5iNoWo5o7olo#2Cpen|n^i+hWpkhqb{pnpzo_prozpub:2yp1o?p4nimjp63Oi/d?n3c9i^cc3*i{chk~i~cmcuj1i;cx43j5j3cmj8cBjnfVjkjecI4tq3q1cO4Dq3jzcT0Mjr4vjtcYdQjx4#c)jBgtc.c:0yjHd3c_jLc|511^jQ0wjS01jU5bd64Fd85}j@0wdc5qj)dgeodj0H5A6-j/do5Gj=j#dt0G5Kdv5Sj{dB5$j~4Xk0ewk2aHk5dOk7dQj!kcdV8.l0p*d#6e4pd(klktd,ko6rkBl@kmd,kv6Dl`rb5j0GhMd}r9eae17x2VkGra1@e7dWrfeb0e6,kNkW6=0mejedjVeg1yqReq73etq/k(eyn21MeBk-7heFmak=eL7sk^8=eR7@e~eVdYjN77l2q|7,l6l8larvlce:lelgr-gBe_7:e|r$lolbls62803W0|8L0f0F0z110m1a0%0e0e879vfl9i8D0{0p151b128G0-h=ga0gmhf{3F0Kgc1c1i0zlA0K0%mkmql+fMl/fQ8(lpks8,1{lbl|8@f%8{1y8}f+k{m57Tm70s.'
 </script><script src="../../js-per-pages/0-generic-python-snippets-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
 <script src="../../js-per-pages/1-error_logs-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
@@ -3707,6 +3913,12 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcr pwoC6-4si3]tm
 <script src="../../js-per-pages/2-pyodideSectionsRunner-runner-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
 <script src="../../js-per-pages/3-terminalRunner-term.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/4-0-idesManager-ide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/4-ideLogistic-ide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/4-ideRunner-ide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
 <script src="../../js-per-pages/start-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
@@ -3758,7 +3970,7 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcr pwoC6-4si3]tm
       <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
         
           
-          <a href="../CodagesB/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: 2 - Le hexadécimal">
+          <a href="../CodagesB/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: 2 - Images et couleurs">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -3768,20 +3980,20 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcr pwoC6-4si3]tm
                 Précédent
               </span>
               <div class="md-ellipsis">
-                2 - Le hexadécimal
+                2 - Images et couleurs
               </div>
             </div>
           </a>
         
         
           
-          <a href="../CodagesD/" class="md-footer__link md-footer__link--next" aria-label="Suivant: 4 - Les images">
+          <a href="../CodagesD/" class="md-footer__link md-footer__link--next" aria-label="Suivant: Bonus - Binaire et hexadécimal">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Suivant
               </span>
               <div class="md-ellipsis">
-                4 - Les images
+                Bonus - Binaire et hexadécimal
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -3956,6 +4168,8 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcr pwoC6-4si3]tm
         <script src="../../xtra/javascripts/rituels.js"></script>
       
         <script src="../../xtra/javascripts/exerciseurs.js"></script>
+      
+        <script src="../../xtra/javascripts/alien.js"></script>
       
         <script src="../../js/open_in_new_tab.js"></script>
       

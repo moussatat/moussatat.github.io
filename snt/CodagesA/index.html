@@ -45,7 +45,7 @@ If not, see <https://www.gnu.org/licenses/>.
     
     
       
-        <title>1 - Le binaire - Maths au CSJA</title>
+        <title>1 - Bits, octets et texte - Maths au CSJA</title>
       
     
     
@@ -77,6 +77,10 @@ If not, see <https://www.gnu.org/licenses/>.
 
 <script src="https://cdn.jsdelivr.net/npm/jquery.terminal@2.43.1/js/jquery.terminal.min.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/ace-builds@1.44.0/src-min-noconflict/ace.js" integrity="sha256-By0T5T0R4s7M//4aD6fxXPacVDXYl99T2YxxvhxKLn8=" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/ace-builds@1.44.0/src-min-noconflict/ext-language_tools.js" integrity="sha256-eZ46N0b3QkDX+7GjjlJfoBuXGKIH86UKJVARHhGzpWA=" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
+
 <script src="https://cdn.jsdelivr.net/pyodide/v0.25.0/full/pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
 
 <script src="../../js-libs/0-config.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
@@ -98,7 +102,7 @@ CONFIG.pmtUrl="https://gitlab.com/frederic-zinelli/pyodide-mkdocs-theme"
 CONFIG.projectId="csja"
 CONFIG.projectMoveFromOldId=null
 CONFIG.projectNoJsWarning=false
-CONFIG.pythonLibs=['alien_python', 'turtle']
+CONFIG.pythonLibs=['alien_python', 'images_snt', 'turtle']
 CONFIG.siteUrl="https://moussatat.github.io/"
 CONFIG.version="5.5.3"
 CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au projet en cours a \u00e9t\u00e9 trouv\u00e9e. Voulez-vous la supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)", "plural": "{N} entr\u00e9es non associ\u00e9es au projet en cours ont \u00e9t\u00e9 trouv\u00e9es. Voulez-vous toutes les supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)"}, "attemptsLeft": {"msg": "\u00c9valuations restantes"}, "check": {"msg": "Valider<br><kbd>Ctrl</kbd>+<kbd>Enter</kbd><br>(Clic droit pour l'historique)", "em": 9, "kbd": ""}, "comments": {"msg": "(D\u00e9s-)Active le code apr\u00e8s la ligne <code># Tests</code> (insensible \u00e0 la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)", "em": 17, "kbd": "Ctrl+I"}, "complementTrash": {"msg": "Nota : 1 entr\u00e9e non associ\u00e9e \u00e0 ce projet, qui ne sera pas supprim\u00e9e", "plural": "Nota : {N} entr\u00e9es non associ\u00e9es \u00e0 ce projet, qui ne seront pas supprim\u00e9es"}, "corr": {"msg": "\ud83d\udc0d Proposition de correction"}, "corrBtn": {"msg": "Tester la correction (serve)", "em": 0, "kbd": ""}, "delayedReveal": {"msg": "Solution affich\u00e9e dans {N} essai(s).", "format": "info"}, "download": {"msg": "T\u00e9l\u00e9charger", "em": 0, "kbd": ""}, "editorCode": {"msg": "\u00c9diteur", "format": "info"}, "failHead": {"msg": "Dommage !", "format": "warning"}, "failTail": {"msg": "est maintenant disponible", "plural": "sont maintenant disponibles"}, "feedback": {"msg": "Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)", "em": 19, "kbd": ""}, "figureAdmoTitle": {"msg": "Votre figure"}, "figureText": {"msg": "Votre trac\u00e9 sera ici"}, "fullScreen": {"msg": "Entrer ou sortir du mode \"plein \u00e9cran\"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)", "em": 10, "kbd": "Esc"}, "installDone": {"msg": "Installations termin\u00e9es !", "format": "info"}, "installStart": {"msg": "Installation de paquets python. Ceci peut prendre un certain temps...", "format": "info"}, "loadIde": {"msg": "Configure l'IDE avec ces donn\u00e9es", "em": 10, "kbd": ""}, "noCodesTrash": {"msg": "Pas de codes trouv\u00e9s pour le projet en cours sur ce navigateur."}, "p5Start": {"msg": "D\u00e9marre l'animation", "em": 0, "kbd": ""}, "p5Step": {"msg": "Avance d'une image", "em": 0, "kbd": ""}, "p5Stop": {"msg": "Arr\u00eate l'animation", "em": 0, "kbd": ""}, "pickerFailure": {"msg": "Veuillez cliquer sur la page entre deux utilisations des raccourcis clavier ou utiliser un bouton, afin de pouvoir t\u00e9l\u00e9verser un fichier."}, "play": {"msg": "Ex\u00e9cuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)", "em": 9, "kbd": "Ctrl+S"}, "publicTests": {"msg": "Tests publics", "format": "info"}, "pyBtn": {"msg": "Ex\u00e9cuter le code", "em": 9, "kbd": ""}, "qcmCheckTip": {"msg": "V\u00e9rifier les r\u00e9ponses", "em": 11, "kbd": ""}, "qcmMaskTip": {"msg": "Les r\u00e9ponses resteront cach\u00e9es...", "em": 11, "kbd": ""}, "qcmRedoTip": {"msg": "Recommencer", "em": 9, "kbd": ""}, "qcmTitle": {"msg": "Question", "plural": "Questions"}, "refresh": {"msg": "Une version plus r\u00e9cente du code existe.\nVeuillez copier vos \u00e9ventuelles modifications puis r\u00e9initialiser l'IDE.", "format": "warning"}, "rem": {"msg": "Remarques"}, "removeTrash": {"msg": "Il y a actuellement 1 r\u00e9f\u00e9rence enregistr\u00e9e sur ce navigateur.\nVoulez-vous l'effacer ?", "plural": "Il y a actuellement {N} r\u00e9f\u00e9rences enregistr\u00e9es sur ce navigateur.\nVoulez-vous toutes les effacer ?"}, "restart": {"msg": "R\u00e9initialiser l'\u00e9diteur", "em": 0, "kbd": ""}, "restartConfirm": {"msg": "ATTENTION: r\u00e9initialiser l'\u00e9diteur fera perdre les anciens codes, status de validation et historiques.", "em": 0, "kbd": ""}, "revealCorr": {"msg": "le corrig\u00e9"}, "revealJoin": {"msg": "et"}, "revealRem": {"msg": "les commentaires"}, "runScript": {"msg": "Script lanc\u00e9...", "format": "info"}, "save": {"msg": "Sauvegarder dans le navigateur", "em": 0, "kbd": ""}, "secretTests": {"msg": "Tests secrets", "format": "info"}, "show": {"msg": "Afficher corr & REMs", "em": 0, "kbd": ""}, "splitModePlaceholder": {"msg": "\u00c9diteur dans l'autre colonne"}, "splitScreen": {"msg": "Entrer ou sortir du mode \"deux colonnes\"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)", "em": 23, "kbd": ""}, "storageIdCollision": {"msg": "Contacter l'auteur du site web en lui fournissant ce message complet. Une collision potentielle d'ids entre plusieurs projets \u00e0 \u00e9t\u00e9 rencontr\u00e9e. Il faut ajouter ou modifier l'argument ID pour l'IDE suivant:"}, "successHead": {"msg": "Bravo !", "format": "success"}, "successHeadExtra": {"msg": "Vous avez r\u00e9ussi tous les tests !"}, "successMsg": {"msg": "OK", "format": "success"}, "successMsgNoTests": {"msg": "Termin\u00e9 sans erreur.", "format": "info"}, "successTail": {"msg": "Pensez \u00e0 lire"}, "test1Ide": {"msg": "Lance ce test", "em": 7, "kbd": ""}, "testIdes": {"msg": "Lance tous les tests...", "em": 7, "kbd": ""}, "testStop": {"msg": "Arr\u00eate les tests", "em": 6, "kbd": ""}, "tests": {"msg": "\n\n\n# Tests\n\n\n", "as_pattern": "^#\\s*Tests"}, "testsDone": {"msg": "Tests termin\u00e9s", "format": "info"}, "tipTrash": {"msg": "Supprimer du navigateur les codes enregistr\u00e9s pour Maths au CSJA", "em": 15, "kbd": ""}, "titleCorr": {"msg": "Solution"}, "titleRem": {"msg": "Remarques"}, "unforgettable": {"msg": "N'oubliez pas de faire une validation !", "format": "warning"}, "upload": {"msg": "T\u00e9l\u00e9verser", "em": 0, "kbd": ""}, "validation": {"msg": "Validation - ", "format": "info"}, "wrapTerm": {"msg": "Si activ\u00e9, le texte copi\u00e9 dans le terminal est joint sur une seule ligne avant d'\u00eatre copi\u00e9 dans le presse-papier", "em": 19, "kbd": ""}, "zip": {"msg": "Archiver les codes des IDEs exportables de la page", "em": 14, "kbd": ""}, "zipAskForNames": {"msg": "Veuillez pr\u00e9ciser votre/vos noms (cha\u00eene vide interdite) :"}}
@@ -176,6 +180,8 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     
       <link rel="stylesheet" href="../../xtra/stylesheets/exerciseurs.css">
     
+      <link rel="stylesheet" href="../../xtra/stylesheets/alien.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -212,7 +218,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <div data-md-component="skip">
       
         
-        <a href="#codage-binaire" class="md-skip">
+        <a href="#bits-octets-et-texte" class="md-skip">
           Aller au contenu
         </a>
       
@@ -245,7 +251,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1 - Le binaire
+              1 - Bits, octets et texte
             
           </span>
         </div>
@@ -2230,7 +2236,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    🚧 Alien (débranché)
+    Python avec Alien
     
   </span>
   
@@ -2248,12 +2254,12 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
     <li class="md-nav__item">
-      <a href="../../python/TP_turtle/" class="md-nav__link">
+      <a href="../../python/atelier_module_turtle/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    🚧 Le module turtle
+    Le module turtle
     
   </span>
   
@@ -2458,7 +2464,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    1 - Le binaire
+    1 - Bits, octets et texte
     
   </span>
   
@@ -2471,7 +2477,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    1 - Le binaire
+    1 - Bits, octets et texte
     
   </span>
   
@@ -2494,18 +2500,45 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#le-systeme-binaire-pour-les-entiers-positifs" class="md-nav__link">
+  <a href="#1-tout-est-code-par-des-0-et-des-1" class="md-nav__link">
     <span class="md-ellipsis">
-      Le système binaire pour les entiers positifs
+      1. Tout est codé par des 0 et des 1
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#bonus-le-systeme-binaire-et-les-entiers-negatifs" class="md-nav__link">
+  <a href="#2-mesurer-une-quantite-de-donnees" class="md-nav__link">
     <span class="md-ellipsis">
-      Bonus : Le système binaire et les entiers négatifs
+      2. Mesurer une quantité de données
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-coder-un-texte" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Coder un texte
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-et-les-accents-le-chinois-les-emojis" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Et les accents, le chinois, les emojis ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-fais-le-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Fais le point
     </span>
   </a>
   
@@ -2532,7 +2565,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    2 - Le hexadécimal
+    2 - Images et couleurs
     
   </span>
   
@@ -2555,7 +2588,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    3 - Les caractères
+    3 - (TP) Du monde aux données
     
   </span>
   
@@ -2578,7 +2611,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    4 - Les images
+    Bonus - Binaire et hexadécimal
     
   </span>
   
@@ -3505,32 +3538,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5v-2H5V8h14v1h2V5a2 2 0 0 0-2-2m2.7 10.35-1 1-2.05-2 1-1c.2-.21.54-.22.77 0l1.28 1.28c.19.2.19.52 0 .72M12 18.94l6.07-6.06 2.05 2L14.06 21H12z"/></svg>
   
   <span class="md-ellipsis">
-    Déroulement
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../dnl/archive2025/" class="md-nav__link">
-        
-  
-  
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 21H4V10h2v9h12v-9h2zM3 3h18v6H3zm6.5 8h5c.28 0 .5.22.5.5V13H9v-1.5c0-.28.22-.5.5-.5M5 5v2h14V5z"/></svg>
-  
-  <span class="md-ellipsis">
-    Archives 2024-2025
+    Déroulement 2026-2027
     
   </span>
   
@@ -3577,18 +3585,45 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#le-systeme-binaire-pour-les-entiers-positifs" class="md-nav__link">
+  <a href="#1-tout-est-code-par-des-0-et-des-1" class="md-nav__link">
     <span class="md-ellipsis">
-      Le système binaire pour les entiers positifs
+      1. Tout est codé par des 0 et des 1
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#bonus-le-systeme-binaire-et-les-entiers-negatifs" class="md-nav__link">
+  <a href="#2-mesurer-une-quantite-de-donnees" class="md-nav__link">
     <span class="md-ellipsis">
-      Bonus : Le système binaire et les entiers négatifs
+      2. Mesurer une quantité de données
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-coder-un-texte" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Coder un texte
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-et-les-accents-le-chinois-les-emojis" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Et les accents, le chinois, les emojis ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-fais-le-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Fais le point
     </span>
   </a>
   
@@ -3642,536 +3677,427 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
 
 
-<h1 id="codage-binaire">Codage binaire<a class="headerlink" href="#codage-binaire" title="Permanent link">⚓︎</a></h1>
-<details class="question">
-<summary>Introduction</summary>
-<p>Un petit tour mathémagique <a class="md-button md-button--primary" href="https://sorciersdesalem.math.cnrs.fr/Base2/base2.html">Les sorciers de Salem</a> </p>
-<p>Fonctionnement du codage binaire <a class="md-button md-button--primary" href="https://www.scienceinschool.org/sis-game/Teacher/card-demo.html">par scienceinschool.org</a></p>
-</details>
+<h1 id="bits-octets-et-texte">Bits, octets et texte<a class="headerlink" href="#bits-octets-et-texte" title="Permanent link">⚓︎</a></h1>
 <div class="admonition abstract">
 <p class="admonition-title">Objectifs</p>
-<p>Comprendre le système binaire de représentation des entiers positifs et négatifs. </p>
-</div>
-<div class="admonition info">
-<p class="admonition-title">Consignes</p>
 <ul>
-<li>Compléter et rendre sur école directe le document complété</li>
-<li>Vous pouvez travailler en bînome, renseigner votre partenaire dans l'espace réservé. </li>
-<li>Les groupes de 3 ou plus sont <strong>interdits</strong>.</li>
-<li>Le travail est sauvegardé au fur et à mesure. Vous pouvez poursuivre en cas de coupure.</li>
-<li>Vous pouvez travailler sur un document hors-ligne, et renseigner les réponses une fois terminé. </li>
+<li>Savoir ce que sont un <strong>bit</strong> et un <strong>octet</strong>, et utiliser les unités ko, Mo, Go et To.</li>
+<li>Coder et décoder un texte avec une <strong>table de correspondance</strong>.</li>
+<li>Comprendre pourquoi le codage d'un texte est <strong>exact</strong>.</li>
 </ul>
 </div>
-<h2 id="le-systeme-binaire-pour-les-entiers-positifs">Le système binaire pour les entiers positifs<a class="headerlink" href="#le-systeme-binaire-pour-les-entiers-positifs" title="Permanent link">⚓︎</a></h2>
-<p>En informatique le système binaire est à la base de l'électronique numérique. Dans cette partie nous illustrons l'écriture binaire des nombres entiers positifs.</p>
-<p>Dans le système décimal, celui qui nous est familier, nous utilisons dix chiffres, de 0 à 9.  La position des chiffres représente le nombre de puissances de 10.</p>
-<p>Pour le nombre décimal 70685, le chiffre le plus à droite représente les unités <span class="arithmatex">\(10^0\)</span>, le chiffre situé juste à sa gauche les dizaines <span class="arithmatex">\(10^1\)</span> puis arrivent les centaines <span class="arithmatex">\(10^2\)</span>, les milliers <span class="arithmatex">\(10^3\)</span> et ainsi de suite :</p>
-<div class="arithmatex">\[
-70685 = 7\times 10^{4} + 0\times 10^3 + 6 \times 10^2 + 8 \times 10^1 + 5\times 10^0
-\]</div>
+<h2 id="1-tout-est-code-par-des-0-et-des-1">1. Tout est codé par des 0 et des 1<a class="headerlink" href="#1-tout-est-code-par-des-0-et-des-1" title="Permanent link">⚓︎</a></h2>
+<p>Un message, une photo, une chanson : pour être enregistrée ou envoyée par une machine, toute information est représentée par une suite de 0 et de 1.</p>
+<div class="admonition coeur">
+<p class="admonition-title">À retenir</p>
+<ul>
+<li>Un <strong>bit</strong> est un chiffre qui vaut 0 ou 1.</li>
+<li>Un <strong>octet</strong> est un groupe de <strong>8 bits</strong>, par exemple <code>01001101</code>.</li>
+<li><strong>Coder</strong> une information, c'est l'associer à des symboles en suivant une <strong>règle</strong>. Sans la règle, la suite de 0 et de 1 ne veut rien dire.</li>
+</ul>
+</div>
+<details class="question" open="open">
+<summary>Exercice 1 : combien de possibilités ?</summary>
+<p>Avec 1 bit, on peut coder 2 valeurs : <code>0</code> et <code>1</code>.</p>
+<ol>
+<li>Écris toutes les valeurs possibles avec 2 bits, puis avec 3 bits. Combien y en a-t-il ?</li>
+<li>Que se passe-t-il chaque fois qu'on ajoute un bit ?</li>
+<li>Combien de valeurs différentes peut-on coder avec un octet ?</li>
+</ol>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>Avec 2 bits : <code>00</code>, <code>01</code>, <code>10</code>, <code>11</code>, soit 4 valeurs. Avec 3 bits : 8 valeurs.</li>
+<li>Le nombre de valeurs est multiplié par 2.</li>
+<li>Un octet code 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = <strong>256 valeurs</strong>.</li>
+</ol>
+</details>
+</details>
+<details class="tip">
+<summary>Pour s'amuser : le tour de magie des sorciers de Salem</summary>
+<p>Le magicien devine ton nombre grâce au binaire. Sauras-tu trouver le truc ?</p>
+<p><a class="md-button md-button--primary" href="https://sorciersdesalem.math.cnrs.fr/Base2/base2.html">Les sorciers de Salem</a></p>
+</details>
+<h2 id="2-mesurer-une-quantite-de-donnees">2. Mesurer une quantité de données<a class="headerlink" href="#2-mesurer-une-quantite-de-donnees" title="Permanent link">⚓︎</a></h2>
 <table>
 <thead>
 <tr>
-<th style="text-align: center;">Puissances de 10</th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{7}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{6}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{5}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{4}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{3}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{2}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{1}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(10^{0}\)</span></th>
+<th style="text-align: left;">Unité</th>
+<th style="text-align: left;">Valeur</th>
+<th style="text-align: left;">Ordre de grandeur</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">10000000</td>
-<td style="text-align: center;">1000000</td>
-<td style="text-align: center;">100000</td>
-<td style="text-align: center;">10000</td>
-<td style="text-align: center;">1000</td>
-<td style="text-align: center;">100</td>
-<td style="text-align: center;">10</td>
-<td style="text-align: center;">1</td>
+<td style="text-align: left;">1 octet (o)</td>
+<td style="text-align: left;">8 bits</td>
+<td style="text-align: left;">une lettre</td>
 </tr>
 <tr>
-<td style="text-align: center;"><span class="arithmatex">\(70685_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">7</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">6</td>
-<td style="text-align: center;">8</td>
-<td style="text-align: center;">5</td>
+<td style="text-align: left;">1 kilooctet (ko)</td>
+<td style="text-align: left;">1 000 octets</td>
+<td style="text-align: left;">une demi-page de texte</td>
+</tr>
+<tr>
+<td style="text-align: left;">1 mégaoctet (Mo)</td>
+<td style="text-align: left;">1 000 ko</td>
+<td style="text-align: left;">une photo compressée de qualité moyenne</td>
+</tr>
+<tr>
+<td style="text-align: left;">1 gigaoctet (Go)</td>
+<td style="text-align: left;">1 000 Mo</td>
+<td style="text-align: left;">une à deux heures de vidéo en ligne</td>
+</tr>
+<tr>
+<td style="text-align: left;">1 téraoctet (To)</td>
+<td style="text-align: left;">1 000 Go</td>
+<td style="text-align: left;">le disque dur d'un ordinateur</td>
 </tr>
 </tbody>
 </table>
-<p>Dans une numération binaire, seuls 2 chiffres sont utilisés : 0 et 1. Un nombre binaire se présente sous forme particulière, par exemple <span class="arithmatex">\(1.0.1\)</span>  ou <span class="arithmatex">\(1.1.1.1.0.0.1.1\)</span> (prononcer les chiffres un à un). La position d'un <strong>chiffre binaire</strong> est appelée <strong>bit</strong> ( de l'anglais <strong>BInary digiT</strong> )  et représente une puissance de 2. </p>
+<details class="question" open="open">
+<summary>Exercice 2 : ordres de grandeur</summary>
+<ol>
+<li>Un roman contient environ 500 000 caractères, codés sur un octet chacun. Quelle est sa taille en ko ?</li>
+<li>Combien de romans comme celui-ci tiennent sur une clé USB de 16 Go ?</li>
+<li>Combien de photos de 4 Mo tiennent sur la même clé ?</li>
+</ol>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>500 000 octets = <strong>500 ko</strong>, soit 0,5 Mo.</li>
+<li>16 Go = 16 000 Mo, et 16 000 ÷ 0,5 = <strong>32 000 romans</strong>.</li>
+<li>16 000 ÷ 4 = <strong>4 000 photos</strong>.</li>
+</ol>
+</details>
+</details>
+<h2 id="3-coder-un-texte">3. Coder un texte<a class="headerlink" href="#3-coder-un-texte" title="Permanent link">⚓︎</a></h2>
+<p>Pour coder un texte, on se met d'accord sur une <strong>table de correspondance</strong> : à chaque caractère, son code. La plus célèbre est la table <strong>ASCII</strong>, une norme américaine de 1963. En voici un extrait, écrit sur un octet par caractère.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Caractère</th>
+<th style="text-align: center;">Code</th>
+<th style="text-align: center;">Caractère</th>
+<th style="text-align: center;">Code</th>
+<th style="text-align: center;">Caractère</th>
+<th style="text-align: center;">Code</th>
+<th style="text-align: center;">Caractère</th>
+<th style="text-align: center;">Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><code>01000001</code></td>
+<td style="text-align: center;"><strong>R</strong></td>
+<td style="text-align: center;"><code>01010010</code></td>
+<td style="text-align: center;"><strong>i</strong></td>
+<td style="text-align: center;"><code>01101001</code></td>
+<td style="text-align: center;"><strong>z</strong></td>
+<td style="text-align: center;"><code>01111010</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><code>01000010</code></td>
+<td style="text-align: center;"><strong>S</strong></td>
+<td style="text-align: center;"><code>01010011</code></td>
+<td style="text-align: center;"><strong>j</strong></td>
+<td style="text-align: center;"><code>01101010</code></td>
+<td style="text-align: center;"><strong>0</strong></td>
+<td style="text-align: center;"><code>00110000</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><code>01000011</code></td>
+<td style="text-align: center;"><strong>T</strong></td>
+<td style="text-align: center;"><code>01010100</code></td>
+<td style="text-align: center;"><strong>k</strong></td>
+<td style="text-align: center;"><code>01101011</code></td>
+<td style="text-align: center;"><strong>1</strong></td>
+<td style="text-align: center;"><code>00110001</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>D</strong></td>
+<td style="text-align: center;"><code>01000100</code></td>
+<td style="text-align: center;"><strong>U</strong></td>
+<td style="text-align: center;"><code>01010101</code></td>
+<td style="text-align: center;"><strong>l</strong></td>
+<td style="text-align: center;"><code>01101100</code></td>
+<td style="text-align: center;"><strong>2</strong></td>
+<td style="text-align: center;"><code>00110010</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>E</strong></td>
+<td style="text-align: center;"><code>01000101</code></td>
+<td style="text-align: center;"><strong>V</strong></td>
+<td style="text-align: center;"><code>01010110</code></td>
+<td style="text-align: center;"><strong>m</strong></td>
+<td style="text-align: center;"><code>01101101</code></td>
+<td style="text-align: center;"><strong>3</strong></td>
+<td style="text-align: center;"><code>00110011</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F</strong></td>
+<td style="text-align: center;"><code>01000110</code></td>
+<td style="text-align: center;"><strong>W</strong></td>
+<td style="text-align: center;"><code>01010111</code></td>
+<td style="text-align: center;"><strong>n</strong></td>
+<td style="text-align: center;"><code>01101110</code></td>
+<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: center;"><code>00110100</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>G</strong></td>
+<td style="text-align: center;"><code>01000111</code></td>
+<td style="text-align: center;"><strong>X</strong></td>
+<td style="text-align: center;"><code>01011000</code></td>
+<td style="text-align: center;"><strong>o</strong></td>
+<td style="text-align: center;"><code>01101111</code></td>
+<td style="text-align: center;"><strong>5</strong></td>
+<td style="text-align: center;"><code>00110101</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>H</strong></td>
+<td style="text-align: center;"><code>01001000</code></td>
+<td style="text-align: center;"><strong>Y</strong></td>
+<td style="text-align: center;"><code>01011001</code></td>
+<td style="text-align: center;"><strong>p</strong></td>
+<td style="text-align: center;"><code>01110000</code></td>
+<td style="text-align: center;"><strong>6</strong></td>
+<td style="text-align: center;"><code>00110110</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>I</strong></td>
+<td style="text-align: center;"><code>01001001</code></td>
+<td style="text-align: center;"><strong>Z</strong></td>
+<td style="text-align: center;"><code>01011010</code></td>
+<td style="text-align: center;"><strong>q</strong></td>
+<td style="text-align: center;"><code>01110001</code></td>
+<td style="text-align: center;"><strong>7</strong></td>
+<td style="text-align: center;"><code>00110111</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>J</strong></td>
+<td style="text-align: center;"><code>01001010</code></td>
+<td style="text-align: center;"><strong>a</strong></td>
+<td style="text-align: center;"><code>01100001</code></td>
+<td style="text-align: center;"><strong>r</strong></td>
+<td style="text-align: center;"><code>01110010</code></td>
+<td style="text-align: center;"><strong>8</strong></td>
+<td style="text-align: center;"><code>00111000</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>K</strong></td>
+<td style="text-align: center;"><code>01001011</code></td>
+<td style="text-align: center;"><strong>b</strong></td>
+<td style="text-align: center;"><code>01100010</code></td>
+<td style="text-align: center;"><strong>s</strong></td>
+<td style="text-align: center;"><code>01110011</code></td>
+<td style="text-align: center;"><strong>9</strong></td>
+<td style="text-align: center;"><code>00111001</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>L</strong></td>
+<td style="text-align: center;"><code>01001100</code></td>
+<td style="text-align: center;"><strong>c</strong></td>
+<td style="text-align: center;"><code>01100011</code></td>
+<td style="text-align: center;"><strong>t</strong></td>
+<td style="text-align: center;"><code>01110100</code></td>
+<td style="text-align: center;"><em>espace</em></td>
+<td style="text-align: center;"><code>00100000</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>M</strong></td>
+<td style="text-align: center;"><code>01001101</code></td>
+<td style="text-align: center;"><strong>d</strong></td>
+<td style="text-align: center;"><code>01100100</code></td>
+<td style="text-align: center;"><strong>u</strong></td>
+<td style="text-align: center;"><code>01110101</code></td>
+<td style="text-align: center;"><strong>!</strong></td>
+<td style="text-align: center;"><code>00100001</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>N</strong></td>
+<td style="text-align: center;"><code>01001110</code></td>
+<td style="text-align: center;"><strong>e</strong></td>
+<td style="text-align: center;"><code>01100101</code></td>
+<td style="text-align: center;"><strong>v</strong></td>
+<td style="text-align: center;"><code>01110110</code></td>
+<td style="text-align: center;"><strong>?</strong></td>
+<td style="text-align: center;"><code>00111111</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>O</strong></td>
+<td style="text-align: center;"><code>01001111</code></td>
+<td style="text-align: center;"><strong>f</strong></td>
+<td style="text-align: center;"><code>01100110</code></td>
+<td style="text-align: center;"><strong>w</strong></td>
+<td style="text-align: center;"><code>01110111</code></td>
+<td style="text-align: center;"><strong>.</strong></td>
+<td style="text-align: center;"><code>00101110</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>P</strong></td>
+<td style="text-align: center;"><code>01010000</code></td>
+<td style="text-align: center;"><strong>g</strong></td>
+<td style="text-align: center;"><code>01100111</code></td>
+<td style="text-align: center;"><strong>x</strong></td>
+<td style="text-align: center;"><code>01111000</code></td>
+<td style="text-align: center;"><strong>,</strong></td>
+<td style="text-align: center;"><code>00101100</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Q</strong></td>
+<td style="text-align: center;"><code>01010001</code></td>
+<td style="text-align: center;"><strong>h</strong></td>
+<td style="text-align: center;"><code>01101000</code></td>
+<td style="text-align: center;"><strong>y</strong></td>
+<td style="text-align: center;"><code>01111001</code></td>
+<td style="text-align: center;"><strong>'</strong></td>
+<td style="text-align: center;"><code>00100111</code></td>
+</tr>
+</tbody>
+</table>
 <div class="admonition example">
 <p class="admonition-title">Exemple</p>
-<div class="arithmatex">\[
-\begin{aligned}
-1.0.1_{base 2} &amp; = 1\times 4 + 0\times 2 + 1\times 1=5_{base 10}\\
-1.1.0_{base 2} &amp; = 1\times 4 + 1\times 2 + 0\times 1=6_{base 10}\\
-1.0.1.1.0.0.1_{base 2} &amp; = 64 +16+8+1  =89_{base 10} 
-\end{aligned}
-\]</div>
+<p>Le prénom <code>Lyna</code> est codé par 4 octets : <code>01001100 01111001 01101110 01100001</code>.</p>
 </div>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">Puissances de 2</th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{7}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{6}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{5}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{4}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{3}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{2}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{1}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{0}\)</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">128</td>
-<td style="text-align: center;">64</td>
-<td style="text-align: center;">32</td>
-<td style="text-align: center;">16</td>
-<td style="text-align: center;">8</td>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(5_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(6_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(89_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-</tr>
-</tbody>
-</table>
 <details class="question" open="open">
-<summary>Exercice 1</summary>
-<p>Retrouve l'écriture décimale à partir de l'écriture binaire des entiers ci-dessous. Reporte le calcul à effectuer sur ton cahier de brouillon. </p>
-<div class="arithmatex">\[
-\begin{aligned}
- &amp;11    &amp;&amp; 1101 &amp;&amp; 10101    &amp;&amp; 10001    &amp;&amp; 10110
-\end{aligned}
-\]</div>
+<summary>Exercice 3 : un mystérieux tweet</summary>
+<p>Le 10 mars 2021, la Banque d'Angleterre a publié ce <a href="https://twitter.com/bankofengland/status/1369603974085685249">tweet</a>.</p>
+<p><img alt="Un tweet de la Banque d'Angleterre, avec un message et un hashtag écrits en binaire" src="tweet-boe.png" width="60%" /></p>
+<ol>
+<li>Partagez-vous les lignes de l'image et déchiffrez le message.</li>
+<li>Déchiffrez le hashtag : <code>01000010 01001111 01000101</code>.</li>
+<li>Qu'annonçait la Banque d'Angleterre ?</li>
+</ol>
+<details class="tip">
+<summary>Indice</summary>
+<p>Les majuscules commencent par <code>010</code>, les minuscules par <code>011</code> et les chiffres par <code>0011</code>.</p>
 </details>
+</details>
+<p>Une machine fait ce travail bien plus vite. Le programme ci-dessous code un texte, lettre par lettre.</p>
 <details class="question" open="open">
-<summary>Exercice 2</summary>
-<p>Les écritures binaires des entiers <span class="arithmatex">\(n\)</span> et <span class="arithmatex">\(m\)</span> sont partiellement connues. On a marqué avec par un <span class="arithmatex">\(X\)</span> les bits inconnus. Donner toutes les écritures décimales possibles des entiers <span class="arithmatex">\(n\)</span> et <span class="arithmatex">\(m\)</span>.</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">Puissances de 2</th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{7}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{6}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{5}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{4}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{3}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{2}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{1}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{0}\)</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">128</td>
-<td style="text-align: center;">64</td>
-<td style="text-align: center;">32</td>
-<td style="text-align: center;">16</td>
-<td style="text-align: center;">8</td>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(n\)</span></td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">X</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">X</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(m\)</span></td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">X</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">X</td>
-</tr>
-</tbody>
-</table>
-</details>
-<details class="coeur" open="open">
-<summary>Exercice 2</summary>
-<p>Combien de valeurs différentes peut-on enregistrer sur 8 bits ? sur <span class="arithmatex">\(n\)</span> bits ?</p>
-</details>
-<details class="question" open="open">
-<summary>Exercice 4</summary>
-<p>Complétez les cases marquées par un point d'interrogation et retrouver les écritures binaires des nombres donnés.</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">Puissances de 2</th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{7}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{6}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{5}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{4}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{3}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{2}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{1}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{0}\)</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">128</td>
-<td style="text-align: center;">64</td>
-<td style="text-align: center;">32</td>
-<td style="text-align: center;">16</td>
-<td style="text-align: center;">8</td>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(82_{base 10}\)</span></td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">?</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">?</td>
-<td style="text-align: center;">0</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(145_{base 10}\)</span></td>
-<td style="text-align: center;">?</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">?</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(226_{base 10}\)</span></td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">?</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">?</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(238_{base 10}\)</span></td>
-<td style="text-align: center;">?</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">?</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-</tr>
-</tbody>
-</table>
-</details>
-<details class="question" open="open">
-<summary>Exercice 5</summary>
-<p>Retrouver les écritures binaires des nombres suivants.</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">Puissances de 2</th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{7}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{6}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{5}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{4}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{3}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{2}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{1}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{0}\)</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">128</td>
-<td style="text-align: center;">64</td>
-<td style="text-align: center;">32</td>
-<td style="text-align: center;">16</td>
-<td style="text-align: center;">8</td>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(21_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(46_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(55_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(78_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(91_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(149_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(177_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(216_{base 10}\)</span></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-</tbody>
-</table>
-</details>
-<details class="question" open="open">
-<summary>Exercice 6</summary>
-<p>Heureusement, les ordinateurs excellent dans la conversion entre écriture décimale et binaire.  On peut rentrer les nombres entiers directement en écriture binaire, à condition d'utiliser le préfixe <code>0b</code>.</p>
+<summary>Exercice 4 : ton message secret</summary>
 <ol>
 <li>
-<p>Taper dans la console de votre pythonette  <code>0b10</code> et <code>0b1011</code> et retrouver les écritures décimales correspondantes.</p>
-<p><div style="--n-buttons:2" class="term_wrapper"><div style="line-height:24px;--n-lines:5;" id="term_only_d61c998fc2dea26e9ade02c71b708e2b392fe496" class="py_mk_wrapper term_solo py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div> </p>
+<p>Avant d'exécuter ce programme, prévois le premier octet affiché à l'aide de la table. Vérifie.</p>
+<p><div id="global_editor_dc6f619e00c6bd82029ec52b4ac6e3a58b248675" class="py_mk_ide"><div class="py_mk_wrapper md-typeset"><div class="comment_py_mk_wrapper"><div is_v="false" mode="" id="editor_dc6f619e00c6bd82029ec52b4ac6e3a58b248675"></div><span id="comment_editor_dc6f619e00c6bd82029ec52b4ac6e3a58b248675" class="comment tooltip">###<span style="--tool_shift: 95%;width:17em;" class="tooltiptext bottom">(Dés-)Active le code après la ligne <code># Tests</code> (insensible à la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)</span></span><div class="ide-split-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M3,3H11V5H3V3M13,3H21V5H13V3M3,7H11V9H3V7M13,7H21V9H13V7M3,11H11V13H3V11M13,11H21V13H13V11M3,15H11V17H3V15M13,15H21V17H13V15M3,19H11V21H3V19M13,19H21V21H13V19Z" /> </svg><span style="--tool_shift: 95%;width:23em;" class="tooltiptext bottom">Entrer ou sortir du mode "deux colonnes"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)</span></div><div class="ide-full-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M17 4H20C21.1 4 22 4.9 22 6V8H20V6H17V4M4 8V6H7V4H4C2.9 4 2 4.9 2 6V8H4M20 16V18H17V20H20C21.1 20 22 19.1 22 18V16H20M7 18H4V16H2V18C2 19.1 2.9 20 4 20H7V18M18 8H6V16H18V8Z" /> </svg><span style="--tool_shift: 95%;width:10em;" class="tooltiptext bottom">Entrer ou sortir du mode "plein écran"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)</span></div></div><div style="--n-buttons:2" class="term_wrapper"><div is_v="False" style="line-height:24px;--n-lines:8;" id="term_editor_dc6f619e00c6bd82029ec52b4ac6e3a58b248675" class="term_editor py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></div><div class="ide_buttons_div_wrapper"><div class="ide_buttons_div"><button btn_kind="play" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Exécuter le code\<br>(\<kbd>Ctrl\</kbd>+\<kbd>S\</kbd>)\<br>(\<kbd>Ctrl\</kbd>+\<kbd>S\</kbd>)" data-tip-width="9"><img src="../../assets/images/icons8-play-64.png" class="skip_light_box" /></button><button btn_kind="download" style="margin-left:1em; margin-right:0.2em;" class="tooltip " data-tip-txt="Télécharger"><img src="../../assets/images/icons8-download-64.png" class="skip_light_box" /></button><button btn_kind="upload" style="margin-left:0.2em; margin-right:1em;" class="tooltip " data-tip-txt="Téléverser"><img src="../../assets/images/icons8-upload-64.png" class="skip_light_box" /></button><button btn_kind="restart" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Réinitialiser l'éditeur"><img src="../../assets/images/icons8-restart-64.png" class="skip_light_box" /></button><button btn_kind="save" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Sauvegarder dans le navigateur"><img src="../../assets/images/icons8-save-64.png" class="skip_light_box" /></button></div><div class="compteur_wrapper"><div class="compteur"></div></div></div></div></p>
+<div markdown="1" id="solution_editor_dc6f619e00c6bd82029ec52b4ac6e3a58b248675" class="py_mk_hidden" data-search-exclude >
+</div>
 </li>
 <li>
-<p>Utiliser l'instruction <code>bin(37)</code> et <code>bin(139)</code> pour retrouver l'écriture binaire des nombres entiers <span class="arithmatex">\(37\)</span> et <span class="arithmatex">\(139\)</span>.</p>
-<p><div style="--n-buttons:2" class="term_wrapper"><div style="line-height:24px;--n-lines:5;" id="term_only_93486c4c0ff105c3c90fa8c5698d6af68e1d6c25" class="py_mk_wrapper term_solo py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div> </p>
+<p>Remplace <code>Salut</code> par un message secret de 5 à 12 caractères, sans accent. Recopie son code et donne-le à un autre binôme.</p>
+</li>
+<li>
+<p>Colle le code reçu dans ce deuxième programme pour le déchiffrer.</p>
+<p><div id="global_editor_cb38a84ec29912a0ede0b9fa8eed8fc8c2fba168" class="py_mk_ide"><div class="py_mk_wrapper md-typeset"><div class="comment_py_mk_wrapper"><div is_v="false" mode="" id="editor_cb38a84ec29912a0ede0b9fa8eed8fc8c2fba168"></div><span id="comment_editor_cb38a84ec29912a0ede0b9fa8eed8fc8c2fba168" class="comment tooltip">###<span style="--tool_shift: 95%;width:17em;" class="tooltiptext bottom">(Dés-)Active le code après la ligne <code># Tests</code> (insensible à la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)</span></span><div class="ide-split-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M3,3H11V5H3V3M13,3H21V5H13V3M3,7H11V9H3V7M13,7H21V9H13V7M3,11H11V13H3V11M13,11H21V13H13V11M3,15H11V17H3V15M13,15H21V17H13V15M3,19H11V21H3V19M13,19H21V21H13V19Z" /> </svg><span style="--tool_shift: 95%;width:23em;" class="tooltiptext bottom">Entrer ou sortir du mode "deux colonnes"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)</span></div><div class="ide-full-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M17 4H20C21.1 4 22 4.9 22 6V8H20V6H17V4M4 8V6H7V4H4C2.9 4 2 4.9 2 6V8H4M20 16V18H17V20H20C21.1 20 22 19.1 22 18V16H20M7 18H4V16H2V18C2 19.1 2.9 20 4 20H7V18M18 8H6V16H18V8Z" /> </svg><span style="--tool_shift: 95%;width:10em;" class="tooltiptext bottom">Entrer ou sortir du mode "plein écran"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)</span></div></div><div style="--n-buttons:2" class="term_wrapper"><div is_v="False" style="line-height:24px;--n-lines:5;" id="term_editor_cb38a84ec29912a0ede0b9fa8eed8fc8c2fba168" class="term_editor py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></div><div class="ide_buttons_div_wrapper"><div class="ide_buttons_div"><button btn_kind="play" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Exécuter le code\<br>(\<kbd>Ctrl\</kbd>+\<kbd>S\</kbd>)\<br>(\<kbd>Ctrl\</kbd>+\<kbd>S\</kbd>)" data-tip-width="9"><img src="../../assets/images/icons8-play-64.png" class="skip_light_box" /></button><button btn_kind="download" style="margin-left:1em; margin-right:0.2em;" class="tooltip " data-tip-txt="Télécharger"><img src="../../assets/images/icons8-download-64.png" class="skip_light_box" /></button><button btn_kind="upload" style="margin-left:0.2em; margin-right:1em;" class="tooltip " data-tip-txt="Téléverser"><img src="../../assets/images/icons8-upload-64.png" class="skip_light_box" /></button><button btn_kind="restart" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Réinitialiser l'éditeur"><img src="../../assets/images/icons8-restart-64.png" class="skip_light_box" /></button><button btn_kind="save" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Sauvegarder dans le navigateur"><img src="../../assets/images/icons8-save-64.png" class="skip_light_box" /></button></div><div class="compteur_wrapper"><div class="compteur"></div></div></div></div></p>
+<div markdown="1" id="solution_editor_cb38a84ec29912a0ede0b9fa8eed8fc8c2fba168" class="py_mk_hidden" data-search-exclude >
+</div>
+</li>
+<li>
+<p>Le message décodé est-il <strong>exactement</strong> celui qui avait été codé, ou seulement un message qui lui ressemble ?</p>
 </li>
 </ol>
 </details>
 <div class="admonition coeur">
-<p class="admonition-title">à retenir</p>
-<p>Le nombre de bits alloués à un nombre binaire détermine la grandeur de ce nombre.  </p>
-<ul>
-<li>Avec 4 bits, on peut représenter les nombres de <code>0b0000</code> à
-<code>0b1111</code> (0 à 15 en décimal).   </li>
-<li>Avec 8 bits (un <strong>octet</strong>, on peut représenter les nombres de <code>0b00000000</code> à
-<code>0b11111111</code> (0 à 255 en décimal). </li>
-</ul>
-<p>Sur 4 bits, on peut enregistrer   <span class="arithmatex">\(2^4 = 16\)</span> valeurs différentes.</p>
-<p>Sur 8 bits, on peut enregistrer <span class="arithmatex">\(2^8 = 256\)</span> valeurs possibles.  </p>
-<p>Sur <span class="arithmatex">\(n\)</span> bits, le plus grand entier que l'on peut enregistrer est <span class="arithmatex">\(2^n-1\)</span>.</p>
-<p>L'écriture binaire nécessite environ <span class="arithmatex">\(\log_2(10)\approx 3.3219\)</span> fois plus de chiffres que l'écriture décimale. Typiquement, pour des entiers d'écriture décimale à 10 chiffres, l'écriture binaire sera sur 32 bits environ.</p>
+<p class="admonition-title">À retenir</p>
+<p>Le codage d'un texte est <strong>exact</strong> : en appliquant la règle à l'envers, on retrouve le texte de départ, sans aucune perte.</p>
 </div>
+<h2 id="4-et-les-accents-le-chinois-les-emojis">4. Et les accents, le chinois, les emojis ?<a class="headerlink" href="#4-et-les-accents-le-chinois-les-emojis" title="Permanent link">⚓︎</a></h2>
+<p>La table ASCII ne contient que 128 caractères, sans aucune lettre accentuée. Chaque pays a donc ajouté ses propres caractères, et un texte écrit avec une table mais lu avec une autre devenait illisible : <code>Ã©</code> à la place de <code>é</code>, par exemple.</p>
+<p>Aujourd'hui, presque tous les sites web utilisent la même norme, <strong>UTF-8</strong>. Elle couvre les écritures du monde entier et les emojis. Un caractère y occupe <strong>de 1 à 4 octets</strong>, et les caractères ASCII gardent leur code.</p>
 <details class="question" open="open">
-<summary>Exercice 7 : le bug de l'an 2038</summary>
-<p>À l'aide de la page <a class="md-button--primary" href="https://fr.wikipedia.org/wiki/Bug_de_l%27an_2038"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path d="m640 51.2-.3 12.2c-28.1.8-45 15.8-55.8 40.3-25 57.8-103.3 240-155.3 358.6H415l-81.9-193.1c-32.5 63.6-68.3 130-99.2 193.1-.3.3-15 0-15-.3C172 352.3 122.8 243.4 75.8 133.4 64.4 106.7 26.4 63.4.2 63.7c0-3.1-.3-10-.3-14.2h161.9v13.9c-19.2 1.1-52.8 13.3-43.3 34.2 21.9 49.7 103.6 240.3 125.6 288.6 15-29.7 57.8-109.2 75.3-142.8-13.9-28.3-58.6-133.9-72.8-160-9.7-17.8-36.1-19.4-55.8-19.7V49.8l142.5.3v13.1c-19.4.6-38.1 7.8-29.4 26.1 18.9 40 30.6 68.1 48.1 104.7 5.6-10.8 34.7-69.4 48.1-100.8 8.9-20.6-3.9-28.6-38.6-29.4.3-3.6 0-10.3.3-13.6 44.4-.3 111.1-.3 123.1-.6v13.6c-22.5.8-45.8 12.8-58.1 31.7l-59.2 122.8c6.4 16.1 63.3 142.8 69.2 156.7L559.2 91.8c-8.6-23.1-36.4-28.1-47.2-28.3V49.6l127.8 1.1z"/></svg></span>ikipedia</a>  répondre aux questions :</p>
-<ul>
-<li>Quel est le plus grand entier signé (positif ou négatif) que l'on peut enregistrer sur 32-bit ? </li>
-<li>Convertir le nombre précédent de secondes en années.</li>
-<li>Quelle date afficheront les systèmes informatiques concernés le 19 janvier 2038 à 3h 14 min 8 s ?</li>
-<li>Donner quelques systèmes concernés par ce bug.</li>
-</ul>
-</details>
-<h2 id="bonus-le-systeme-binaire-et-les-entiers-negatifs">Bonus : Le système binaire et les entiers négatifs<a class="headerlink" href="#bonus-le-systeme-binaire-et-les-entiers-negatifs" title="Permanent link">⚓︎</a></h2>
-<p>Pour représenter un entier relatif en binaire, on utilisera le bit de poids fort (le bit situé à l'extrême gauche) pour représenter le signe :</p>
-<ul>
-<li><code>0</code> pour indiquer un nombre positif</li>
-<li><code>1</code> pour les nombres négatifs</li>
-</ul>
-<p>Pour un codage sur 4 bit, le bit le plus fort étant réservé au signe, le plus grand nombre que l'on peut coder est <span class="arithmatex">\(7\)</span>.</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">Puissances de 2</th>
-<th style="text-align: center;"><span class="arithmatex">\(\pm\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{2}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{1}\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(2^{0}\)</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(7_\text{base 10}\)</span></td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(5_\text{base 10}\)</span></td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(0_\text{base 10}\)</span></td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">0</td>
-</tr>
-</tbody>
-</table>
-<p>Pour représenter le nombre <span class="arithmatex">\(-5_\text{base 10}\)</span>, la méthode la plus simple serait d'écrire <span class="arithmatex">\(1101\)</span>.</p>
-<p>Pour des raisons techniques, on peut aussi utiliser la méthode  du <strong>complément à deux</strong>. Elle permet de s'assurer que la somme de deux nombres opposés est nulle.</p>
-<div class="admonition example">
-<p class="admonition-title">Exemples de calcul du complément à 2</p>
-<ol>
-<li>
-<p>Pour coder <span class="arithmatex">\(-5_\text{base 10}\)</span> sur 4 bits :</p>
-<ul>
-<li>on écrit la valeur absolue de <span class="arithmatex">\(5\)</span> en binaire sur 4 bits : <span class="arithmatex">\(0101\)</span> (le bit le plus fort à 0).</li>
-<li>on écrit le complément à <span class="arithmatex">\(1\)</span> en inversant tous les bits : <span class="arithmatex">\(1010\)</span></li>
-<li>on ajoute <span class="arithmatex">\(1\)</span> au résultat : <span class="arithmatex">\(-5_\text{base 10}=1011\)</span></li>
-</ul>
-<p>Notez alors que <span class="arithmatex">\(0101_\text{base 2} + 1011_\text{base 2}+   = 0000_\text{base 2}\)</span> (avec retenue de <span class="arithmatex">\(1\)</span> qui est éliminée).</p>
-</li>
-<li>
-<p>Pour coder <span class="arithmatex">\(-20_\text{base 10}\)</span> sur 8 bits :</p>
-<ul>
-<li>on écrit  <span class="arithmatex">\(20\)</span> en binaire sur 8 bits : <code>0001 0100</code> (le bit le plus fort à 0).</li>
-<li>on écrit le complément à <span class="arithmatex">\(1\)</span> en inversant tous les bits : <code>1110 1011</code></li>
-<li>on ajoute <span class="arithmatex">\(1\)</span> au résultat : <span class="arithmatex">\(-20_\text{base 10}=1110 1100\)</span>.</li>
-</ul>
-</li>
-</ol>
+<summary>Exercice 5 : le poids d'un emoji</summary>
+<p>Voici la taille de quelques caractères en UTF-8.</p>
+<p><div id="global_editor_809bc78d2690a6fe6f55c9f405d8d8a83afe80f7" class="py_mk_ide"><div class="py_mk_wrapper md-typeset"><div class="comment_py_mk_wrapper"><div is_v="false" mode="" id="editor_809bc78d2690a6fe6f55c9f405d8d8a83afe80f7"></div><span id="comment_editor_809bc78d2690a6fe6f55c9f405d8d8a83afe80f7" class="comment tooltip">###<span style="--tool_shift: 95%;width:17em;" class="tooltiptext bottom">(Dés-)Active le code après la ligne <code># Tests</code> (insensible à la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)</span></span><div class="ide-split-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M3,3H11V5H3V3M13,3H21V5H13V3M3,7H11V9H3V7M13,7H21V9H13V7M3,11H11V13H3V11M13,11H21V13H13V11M3,15H11V17H3V15M13,15H21V17H13V15M3,19H11V21H3V19M13,19H21V21H13V19Z" /> </svg><span style="--tool_shift: 95%;width:23em;" class="tooltiptext bottom">Entrer ou sortir du mode "deux colonnes"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)</span></div><div class="ide-full-screen tooltip svg-switch-btn twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">   <path d="M17 4H20C21.1 4 22 4.9 22 6V8H20V6H17V4M4 8V6H7V4H4C2.9 4 2 4.9 2 6V8H4M20 16V18H17V20H20C21.1 20 22 19.1 22 18V16H20M7 18H4V16H2V18C2 19.1 2.9 20 4 20H7V18M18 8H6V16H18V8Z" /> </svg><span style="--tool_shift: 95%;width:10em;" class="tooltiptext bottom">Entrer ou sortir du mode "plein écran"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)</span></div></div><div style="--n-buttons:2" class="term_wrapper"><div is_v="False" style="line-height:24px;--n-lines:8;" id="term_editor_809bc78d2690a6fe6f55c9f405d8d8a83afe80f7" class="term_editor py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></div><div class="ide_buttons_div_wrapper"><div class="ide_buttons_div"><button btn_kind="play" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Exécuter le code\<br>(\<kbd>Ctrl\</kbd>+\<kbd>S\</kbd>)\<br>(\<kbd>Ctrl\</kbd>+\<kbd>S\</kbd>)" data-tip-width="9"><img src="../../assets/images/icons8-play-64.png" class="skip_light_box" /></button><button btn_kind="download" style="margin-left:1em; margin-right:0.2em;" class="tooltip " data-tip-txt="Télécharger"><img src="../../assets/images/icons8-download-64.png" class="skip_light_box" /></button><button btn_kind="upload" style="margin-left:0.2em; margin-right:1em;" class="tooltip " data-tip-txt="Téléverser"><img src="../../assets/images/icons8-upload-64.png" class="skip_light_box" /></button><button btn_kind="restart" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Réinitialiser l'éditeur"><img src="../../assets/images/icons8-restart-64.png" class="skip_light_box" /></button><button btn_kind="save" style="margin-left:0.2em; margin-right:0.2em;" class="tooltip " data-tip-txt="Sauvegarder dans le navigateur"><img src="../../assets/images/icons8-save-64.png" class="skip_light_box" /></button></div><div class="compteur_wrapper"><div class="compteur"></div></div></div></div></p>
+<div markdown="1" id="solution_editor_809bc78d2690a6fe6f55c9f405d8d8a83afe80f7" class="py_mk_hidden" data-search-exclude >
 </div>
-<details class="question" open="open">
-<summary>Exercice bonus</summary>
 <ol>
-<li>Coder sur 8 bit, les nombres entiers négatifs <span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(-56\)</span> avec la méthode du complément à 2.</li>
-<li>Que vallent en base 10 les entiers relatifs codés sur 8 bits par la méthode du complément à 2 : <code>0110 1100</code> et <code>1110 1101</code></li>
+<li>Quel caractère occupe le plus d'octets ?</li>
+<li>Ajoute d'autres caractères à la liste : <code>"ç"</code>, <code>"字"</code>, <code>"🐓"</code>, <code>"7"</code>…</li>
+<li>Lequel prend le plus de place : le mot <code>poule</code> ou l'emoji 🐓 ?</li>
 </ol>
 </details>
-<div class="admonition tip">
-<p class="admonition-title">À savoir</p>
-<p>Acune des écritures <span class="arithmatex">\(1101\)</span> ou <span class="arithmatex">\(1011\)</span> est plus légitime pour représenter le nombre <span class="arithmatex">\(-5\)</span>.
-C'est à l'informaticien de décider du sens accordé aux bits. Dans les deux cas :</p>
-<ul>
-<li>le plus grand <strong>entier signé</strong> que l'on peut enregistrer sur 8 bits est <span class="arithmatex">\(2^7-1=127\)</span></li>
-<li>le plus grand <strong>entier signé</strong> que l'on peut enregistrer sur <span class="arithmatex">\(n\)</span> bit est <span class="arithmatex">\(2^{n-1}-1\)</span></li>
+<h2 id="5-fais-le-point">5. Fais le point<a class="headerlink" href="#5-fais-le-point" title="Permanent link">⚓︎</a></h2>
+<div class="admonition tip py_mk_admonition_qcm qcm_shuffle qcm_single py_mk_qcm_id_00014">
+<p class="admonition-title">Questions</p>
+<p></p KEEP><ol class="py_mk_questions_list_qcm py_mk_question_qcm"></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="1" markdown>
+Un octet, c'est :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+8 bits</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+un bit qui vaut 8</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+1 000 bits</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+8 caractères</p>
+<p></li>
 </ul>
-</div><script type="text/javascript">
+</li></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="3" markdown>
+Combien de valeurs différentes peut-on coder avec 4 bits ?</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+4</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+8</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+16</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+256</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="2" markdown>
+Un message de 140 caractères ASCII, à un octet par caractère, occupe :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+140 bits</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+140 octets</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+140 ko</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+1 120 octets</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP><li class="py_mk_question_qcm qcm_single qcm_shuffle" correct="2" markdown>
+Le codage d'un texte est exact. Cela signifie que :</p>
+<p></p KEEP><ul class="py_mk_item_qcm">
+<li class="py_mk_item_qcm" markdown="1">
+le texte ne contient pas de faute d'orthographe</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+on retrouve le texte de départ à l'identique en le décodant</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+chaque caractère occupe toujours un octet</p>
+<p></li>
+<li class="py_mk_item_qcm" markdown="1">
+deux tables différentes donnent toujours le même code</p>
+<p></li>
+</ul>
+</li></p>
+<p></p KEEP></ol></p>
+</div>
+<p><a class="md-button md-button--primary" href="../CodagesB/">Suite : les images <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a></p><script type="text/javascript">
 CONFIG.needMermaid = false;
-CONFIG.overlordClasses = ["GlobalRunnersManager", "Terminal"];
-globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcAr pwoC)6-4si3]t(m0\x1e0s010S0t0E0U0o0I0A0j0w0o0b0L0k0C0h0h0d0m0C0r0b0t0n0r0L0t0h0n0_0V0r0C0e0k0f0e0V0d0t0r0f0Q0h0r0m0t0N0h0L010g0F0W0G0*0A0n0U0t1m0F010J0I0b0n0B0t0O0D0u1q010i1x0t0A0c0o0C0%0Y0A0S1w011J1L1N0o0Y0!1P1R1M1U1n1W1K010z0O0Z1%1T1)1V1X011Q0E0E1=1S1*1x1_0G0z0f0j0P0C1!1E0S0O1^1-1:0C0E0t0S290O2b2d1x0G0I2l291$1Q1?1T2n012p2r2u1 2x0t0x0C0j0z0_0b1w0p0R1-2E2G2I0t0b0o1u0S0v1A2c1n2M2O2F2H2J0o0q0H2Z0F2#2o0w2W0%0o260f2-0p0X0z0E0S0j1v1-0n261M0o1q2=0A012N2:0G0P0o0H0v0P0Y1w0A0z0j0j1-2h28260U3i1w0M0k1-3g3i0t2@0P2l2L3b010n0z0S0I0o0E0z391n0V3p3O0o0B0E0I0z0G1w3R1x0I0E0_1}0P0A3U3W3Y1w3x1x1:0l3M3O2x3?360j0n0w1w0m331:3p0t0U0I0c3B0n0O1:2~0P0%0O0o2l0n0C0q0S0E4j1v1n410j432o2h0m0P3n2s0U1V0V0f0k0V1_2l0b3X2j0C3J0$0m0m1w0r0V3#1`4M1h2S0f4j0q1w4m0z0t0y1-1#0#0%0)0o0h0Q0N0d0L0C0N0C0V4O4E0a0C0Q0/4{0n0d0C0a0L0;0,0n0m0L1a0k0,0@0a1w1p1r1t4p1x1z1B1D1F1H3 2O1Z2B1@1+1_1M1O4+1~5x211-1/1;5w2w5y1-1{1}5J201,2o2426280Y2l2-5R012f2h2j5W2m5L2o2q5%0Z0#5P2x2z4K1(5K5F1L2%2R2K2!3G2P2(2S2U2i2X0b2`5 5{2)2+671-372X3,2^2`2|2~301_330P356e0%3a6d0w3d3f3h3j1n3l3n443r0P3t203w3y6x3B263E5~323J3L3N3P0F4T6R3-3X3Z1n3;013%3)0o3+6W3/6Z2e0t3@6R3`6.3|3~40420t4446480o4a4c0S4e0A4g4i4k4m4o6^4s6`4u0t4w4y4+1V0f3+0T0Q0e0K4G0S4I4M4L2j0I4O4Q4S5M4V0t4X4Z4#3N4(0y.'
+CONFIG.overlordClasses = ["Terminal", "Ide", "GlobalRunnersManager", "Qcm"];
+globalThis.PAGE_IDES_CONFIG = '.\x1e{(,muxdaS56=1]9fipn_82.[oc:klw7)bs-}AqItv3 hy+C0re4g\x1e0a010X0g0q0N0y0W0t0g0z0k0p0k0m0o0X0V0V0.0G0g0u0v0V0v0?0z0j0v0G0Y0h0.0X0P0h0j0u0G0v0Y0u0k0E0j010A0Q0!0r0S0t0s0h0d0X1l0Q010U0y0g0h0Z0X0H0K0I0z1A0X0W0w1p010c1x0X0s0O0t1I0s0N1R0N1w011O1Q1S0t1X0W0d1U0y1W1Y1!1$010e0H1K1-1/1W1!1u0H0H1C0X0Q0l0Q09010i0h0C0e0N26090s2e0p0*0Q0C0X0N0N0W220q0s0Q1~201D0A2e0Q2y0Q0s0y0d0G2o230Q0*0g0b2k2m2o0F2z2P2Q2z032A0e0d090e0^0X0o0W0y0Q0g220C0h2j2l2n221B0s0H2j2,0N0h0G2k2x2z0y0z1X0N2G2h1+0h0N0b2B2D2o1P260V1d262O2Q2T0z220s2V2X2Z2#2%3o0V2!0z0W0(0Q0H0e0W0Q0u0Q0G0(0H2}2y0r3w1W0b2 311P1R0g0l2625010F1=1I0W0+1V1X1|1m1#1P010r0e2{0q0z1)1E0N0H1;3+1^3v2l3=0H3@3_1x0r0y3 3=1+1`3%1Z3)1=43453$1:4b3+0X0f0z2a2)0g1w0x0n4i4k4m0$0t1u0N0R1A3^1m4q4s4l0e4n0t0B0D4B0Q4D420S4y1.0t0C0q0G4L0x010N3A0N2k1=290q1R0t1p4Q0s1=0q0d210H0t0H1|4r4O0r0q0t0D0R0(1v1m3m0C0C3+2o3;4T0d0(1w0I0m3+4 514S0q3 4p4`010h2b0y0t0W0e4.1m0V575u0t0Z2$0e0r1w5x1x2I1_2q5A5C5E1m5f1x1^0L5s5u41015R4+2+0S1w0p291^3+3K0y0p0q4$4h1x361X0d0r3@4S0X0p4a1x0M0s5,0s0(5!3+5p0)4S0y0Z0t0h1 1K5|2n0e0X3+3Z0+2o0d4?4;0H0B5F3+0R6b1U0R0X0z0B0t0G0N5v0Q5$0C5(1x6t4?6j6A6C5#5%6h6I6u2o0O0X296M6D6F6H016J1-5u1*6O6G6Q015k0t6U0W5|6Z6,4;0f0t0q2)5j0s1E1w0u3+5b0s6`6|4T6~4L0P3+2)3|6b0X6a2m0X5?5^4R1@1_1I6|5$5-3A521Q0%0)0W1=2)170N0q0O367f3 0g0y2b0t344@6x2o401m6f6,6l0y6U6a6c6;0q1.4?3 170B2n177t6?3`4z0D0t1.0C1q6b1^7Y4R1K2$0W4?7L3{7O4L7,5Q0W3;6J0R1!0G0?0p0E0V0h0m0j0Y1g0v0h0o1b0Y0o0m170E145`0j0m0k0k0u0X0v5`0E1i0E170j0k0o0g0j0h0v0m0g0g8I6V8p0u0Y0k0h0u0o1=7G4I0X5!5/4Y0D5r1I6G6*6!4j436;8/6,7G7I0N1U7J5+0p1w0~5G010z7J0p0X0$0G7%1w7R0J4i7v0*1U0G0P0u8X0Y6x108p8k3t2)0V8a5$8z0$0u0p0z0u0z0v0p998w0u1w1o1q1s1u1!1z1B1D1F0I7c1J1L1N4i1(4f3(1x1=1R1T1*1,9Z5|3*1x7m3#1.491!7o22243d0m0^0^9{0Q0V0ma19}0V9 a29|0ma5a2a2a9a0a1a8a3a72d2f0s2t212G2d012g2i3O2l0Q2q0Q9@0w0H0r4T370F2w2r2z392E9^au3Mas0N1P0v3h2R3i2-2?3D3F3@2(1.6~1W0Q5u2U2W2Y3t3q3I2s1E2uaJal1D0Q0Taw0R0W382CaIaQ0Q2T2+2-2M220L0e0q0Q8=1Xaw3l3na*2!2$2e2e3K2q37a=0X3X6i0*9:1{9,4c3.4T3;1X3 4L9-5W7N3}bz7P9#5)448{9)484gbI42bKbN9!bC4j4F4n5m4E4u0g4w2l4z0g4W5nbVb!4I4KbY4O4-5j4V4p4Y4!4$644T4*4,4z4.3+4:4=4@4_5)0S4|4~501X1w54561x585j5b5|5e5gcb7f4T5l4C5n655r5t6D92cv5L7I5N0Q5P015I0+5K5BcA1wcD5Xcv5V5XaA0h8(6E6P5)2$5,5.bP5o7h7j4?2k5{1!5~60624%5q67697@6d9b5t6,6L6l6n6b6q5w6s6u0z6w6y6X8@d06Kbrd51m836#6S0X6U6W6B6YcU6Rd86(1Kd61x6.6:6=dk016^75co2q6 5O9273dx6}dA0Q7a1x7c2o7e7g5=5@4?7l7^1-7p0h7r2o1!0$0(0*7y6V307C7E4@0N7H959g802l4L7R577i7U7fc=7_2=d+7%7)3kdp5W7.7:0s7=7W7^7B7`3!0*7~d/bEbHdc0H850t871!0E0Y0p0}2`0h0@0j8Qet9m8L8B0u0E0:0z8c1Bew0g0p0Y0 0k0V0o0Y0E9C0h0|0Pev8B0k0~eo0o5$9C8Z3`d,8$cSbC0N8+1-8.dbdu8;0*dt6+e(d-8{948{8~900^6i95970g996yc@6g9d7ud!0+0ueN0G0z0E0u0g0v8I8e0/0X0/0j0j0ze!eKevfj9k0u1a96fe8c9I3,9K1t7t1y1A4=1G2beq1M631%1T9+5V9%469*9;bObC9/bS9,0z0h0W7A1K1E2G0x260K263capbf0of=3V2X0~17f`2d4Gfz0g2X9s0X260nbi5 2if(f*30f,aKawf)f+2o0HaE2P2_5-2k2G2k0s0bgcgj0X0w1R9@0b26fN0I0u3g0Fa-bk3Mgvge3b3V2w1$go556Q26aM0b0HgH3W3Yd9fT8)3-3/by3?bB8!eg3~bHbC4dbL1KfXbt5Vg=f$fU4t4G0$b:0#g~4H4xb(b*bZg b#4Jh7b;c0b?4Wb_6;b{5:b}74b 1.4/4;9Qc51Z5n1pc95hcc530e55d@594:5c1mcl1xhxdycq4Mcsc/cNc cg5zcI5D903+cF6`74hTcBcL0X5ShPcZcP5Ze25*cXfI4%c#dP5_c)3)c+2qc-64c/0C68e8c?7Qc^bq3!5s7ic|6p6rdl6v6x6zdie26$6Lige;e_ic6T6V0CdacTimdddm1/7xil6!dri2is6!dw6{dy781w0k725KiFdF797bbEdM5;7ih?dR7n1J7KdV2adX3)dZ7wd$7Ad)1Xd+e{7Kef3|bHd?cgd^7Vd{ead}7$6ye07+du0He47;7?7Xi{0t7{edi/0+d:ehj1ekemi$0XeKeO0P0Pa10h0p0j0E0o0G0p0p7cjwa18L8c8i0@3t0z0=8X1h0?9y0Efg108x0kfs0G0}0-6V0P8!e)0B8%5Ve-8,0ye:iC6,e?8?iy8^d,8`8|e~jvf092e}7Kf4f6c~0Q9c0J.'
 </script><script src="../../js-per-pages/0-generic-python-snippets-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
 <script src="../../js-per-pages/1-error_logs-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
@@ -4185,6 +4111,14 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcAr pwoC)6-4si3]
 <script src="../../js-per-pages/2-pyodideSectionsRunner-runner-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
 <script src="../../js-per-pages/3-terminalRunner-term.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/4-0-idesManager-ide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/4-ideLogistic-ide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/4-ideRunner-ide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/qcms-qcm.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
 <script src="../../js-per-pages/start-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
 
@@ -4253,13 +4187,13 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcAr pwoC)6-4si3]
         
         
           
-          <a href="../CodagesB/" class="md-footer__link md-footer__link--next" aria-label="Suivant: 2 - Le hexadécimal">
+          <a href="../CodagesB/" class="md-footer__link md-footer__link--next" aria-label="Suivant: 2 - Images et couleurs">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Suivant
               </span>
               <div class="md-ellipsis">
-                2 - Le hexadécimal
+                2 - Images et couleurs
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -4434,6 +4368,8 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e5dv87b:9,l1qfa_[k2{e.hyx}ungcAr pwoC)6-4si3]
         <script src="../../xtra/javascripts/rituels.js"></script>
       
         <script src="../../xtra/javascripts/exerciseurs.js"></script>
+      
+        <script src="../../xtra/javascripts/alien.js"></script>
       
         <script src="../../js/open_in_new_tab.js"></script>
       

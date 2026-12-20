@@ -45,7 +45,7 @@ If not, see <https://www.gnu.org/licenses/>.
     
     
       
-        <title>4 - Les images - Maths au CSJA</title>
+        <title>Bonus - Binaire et hexadécimal - Maths au CSJA</title>
       
     
     
@@ -75,6 +75,10 @@ If not, see <https://www.gnu.org/licenses/>.
 
 <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" integrity="sha256-eZrrJcwDc/3uDhsdt61sL2oOBY362qM3lon1gyExkL0=" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" rel="stylesheet"/>
 
+<script src="https://cdn.jsdelivr.net/npm/jquery.terminal@2.43.1/js/jquery.terminal.min.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.25.0/full/pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
+
 <script src="../../js-libs/0-config.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="text/javascript"></script>
 
 <script type="text/javascript">
@@ -94,7 +98,7 @@ CONFIG.pmtUrl="https://gitlab.com/frederic-zinelli/pyodide-mkdocs-theme"
 CONFIG.projectId="csja"
 CONFIG.projectMoveFromOldId=null
 CONFIG.projectNoJsWarning=false
-CONFIG.pythonLibs=['alien_python', 'turtle']
+CONFIG.pythonLibs=['alien_python', 'images_snt', 'turtle']
 CONFIG.siteUrl="https://moussatat.github.io/"
 CONFIG.version="5.5.3"
 CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au projet en cours a \u00e9t\u00e9 trouv\u00e9e. Voulez-vous la supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)", "plural": "{N} entr\u00e9es non associ\u00e9es au projet en cours ont \u00e9t\u00e9 trouv\u00e9es. Voulez-vous toutes les supprimer ?\n(Vous risquez de perdre des donn\u00e9es d'un site voisin !)"}, "attemptsLeft": {"msg": "\u00c9valuations restantes"}, "check": {"msg": "Valider<br><kbd>Ctrl</kbd>+<kbd>Enter</kbd><br>(Clic droit pour l'historique)", "em": 9, "kbd": ""}, "comments": {"msg": "(D\u00e9s-)Active le code apr\u00e8s la ligne <code># Tests</code> (insensible \u00e0 la casse)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>I</kbd>)", "em": 17, "kbd": "Ctrl+I"}, "complementTrash": {"msg": "Nota : 1 entr\u00e9e non associ\u00e9e \u00e0 ce projet, qui ne sera pas supprim\u00e9e", "plural": "Nota : {N} entr\u00e9es non associ\u00e9es \u00e0 ce projet, qui ne seront pas supprim\u00e9es"}, "corr": {"msg": "\ud83d\udc0d Proposition de correction"}, "corrBtn": {"msg": "Tester la correction (serve)", "em": 0, "kbd": ""}, "delayedReveal": {"msg": "Solution affich\u00e9e dans {N} essai(s).", "format": "info"}, "download": {"msg": "T\u00e9l\u00e9charger", "em": 0, "kbd": ""}, "editorCode": {"msg": "\u00c9diteur", "format": "info"}, "failHead": {"msg": "Dommage !", "format": "warning"}, "failTail": {"msg": "est maintenant disponible", "plural": "sont maintenant disponibles"}, "feedback": {"msg": "Tronquer ou non le feedback dans les terminaux (sortie standard & stacktrace / relancer le code pour appliquer)", "em": 19, "kbd": ""}, "figureAdmoTitle": {"msg": "Votre figure"}, "figureText": {"msg": "Votre trac\u00e9 sera ici"}, "fullScreen": {"msg": "Entrer ou sortir du mode \"plein \u00e9cran\"<br>(<kbd>Esc</kbd>)<br>(<kbd>Esc</kbd>)", "em": 10, "kbd": "Esc"}, "installDone": {"msg": "Installations termin\u00e9es !", "format": "info"}, "installStart": {"msg": "Installation de paquets python. Ceci peut prendre un certain temps...", "format": "info"}, "loadIde": {"msg": "Configure l'IDE avec ces donn\u00e9es", "em": 10, "kbd": ""}, "noCodesTrash": {"msg": "Pas de codes trouv\u00e9s pour le projet en cours sur ce navigateur."}, "p5Start": {"msg": "D\u00e9marre l'animation", "em": 0, "kbd": ""}, "p5Step": {"msg": "Avance d'une image", "em": 0, "kbd": ""}, "p5Stop": {"msg": "Arr\u00eate l'animation", "em": 0, "kbd": ""}, "pickerFailure": {"msg": "Veuillez cliquer sur la page entre deux utilisations des raccourcis clavier ou utiliser un bouton, afin de pouvoir t\u00e9l\u00e9verser un fichier."}, "play": {"msg": "Ex\u00e9cuter le code<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)<br>(<kbd>Ctrl</kbd>+<kbd>S</kbd>)", "em": 9, "kbd": "Ctrl+S"}, "publicTests": {"msg": "Tests publics", "format": "info"}, "pyBtn": {"msg": "Ex\u00e9cuter le code", "em": 9, "kbd": ""}, "qcmCheckTip": {"msg": "V\u00e9rifier les r\u00e9ponses", "em": 11, "kbd": ""}, "qcmMaskTip": {"msg": "Les r\u00e9ponses resteront cach\u00e9es...", "em": 11, "kbd": ""}, "qcmRedoTip": {"msg": "Recommencer", "em": 9, "kbd": ""}, "qcmTitle": {"msg": "Question", "plural": "Questions"}, "refresh": {"msg": "Une version plus r\u00e9cente du code existe.\nVeuillez copier vos \u00e9ventuelles modifications puis r\u00e9initialiser l'IDE.", "format": "warning"}, "rem": {"msg": "Remarques"}, "removeTrash": {"msg": "Il y a actuellement 1 r\u00e9f\u00e9rence enregistr\u00e9e sur ce navigateur.\nVoulez-vous l'effacer ?", "plural": "Il y a actuellement {N} r\u00e9f\u00e9rences enregistr\u00e9es sur ce navigateur.\nVoulez-vous toutes les effacer ?"}, "restart": {"msg": "R\u00e9initialiser l'\u00e9diteur", "em": 0, "kbd": ""}, "restartConfirm": {"msg": "ATTENTION: r\u00e9initialiser l'\u00e9diteur fera perdre les anciens codes, status de validation et historiques.", "em": 0, "kbd": ""}, "revealCorr": {"msg": "le corrig\u00e9"}, "revealJoin": {"msg": "et"}, "revealRem": {"msg": "les commentaires"}, "runScript": {"msg": "Script lanc\u00e9...", "format": "info"}, "save": {"msg": "Sauvegarder dans le navigateur", "em": 0, "kbd": ""}, "secretTests": {"msg": "Tests secrets", "format": "info"}, "show": {"msg": "Afficher corr & REMs", "em": 0, "kbd": ""}, "splitModePlaceholder": {"msg": "\u00c9diteur dans l'autre colonne"}, "splitScreen": {"msg": "Entrer ou sortir du mode \"deux colonnes\"<br>(<kbd>Alt+:</kbd> ; <kbd>Ctrl</kbd> pour inverser les colonnes)", "em": 23, "kbd": ""}, "storageIdCollision": {"msg": "Contacter l'auteur du site web en lui fournissant ce message complet. Une collision potentielle d'ids entre plusieurs projets \u00e0 \u00e9t\u00e9 rencontr\u00e9e. Il faut ajouter ou modifier l'argument ID pour l'IDE suivant:"}, "successHead": {"msg": "Bravo !", "format": "success"}, "successHeadExtra": {"msg": "Vous avez r\u00e9ussi tous les tests !"}, "successMsg": {"msg": "OK", "format": "success"}, "successMsgNoTests": {"msg": "Termin\u00e9 sans erreur.", "format": "info"}, "successTail": {"msg": "Pensez \u00e0 lire"}, "test1Ide": {"msg": "Lance ce test", "em": 7, "kbd": ""}, "testIdes": {"msg": "Lance tous les tests...", "em": 7, "kbd": ""}, "testStop": {"msg": "Arr\u00eate les tests", "em": 6, "kbd": ""}, "tests": {"msg": "\n\n\n# Tests\n\n\n", "as_pattern": "^#\\s*Tests"}, "testsDone": {"msg": "Tests termin\u00e9s", "format": "info"}, "tipTrash": {"msg": "Supprimer du navigateur les codes enregistr\u00e9s pour Maths au CSJA", "em": 15, "kbd": ""}, "titleCorr": {"msg": "Solution"}, "titleRem": {"msg": "Remarques"}, "unforgettable": {"msg": "N'oubliez pas de faire une validation !", "format": "warning"}, "upload": {"msg": "T\u00e9l\u00e9verser", "em": 0, "kbd": ""}, "validation": {"msg": "Validation - ", "format": "info"}, "wrapTerm": {"msg": "Si activ\u00e9, le texte copi\u00e9 dans le terminal est joint sur une seule ligne avant d'\u00eatre copi\u00e9 dans le presse-papier", "em": 19, "kbd": ""}, "zip": {"msg": "Archiver les codes des IDEs exportables de la page", "em": 14, "kbd": ""}, "zipAskForNames": {"msg": "Veuillez pr\u00e9ciser votre/vos noms (cha\u00eene vide interdite) :"}}
@@ -172,6 +176,8 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     
       <link rel="stylesheet" href="../../xtra/stylesheets/exerciseurs.css">
     
+      <link rel="stylesheet" href="../../xtra/stylesheets/alien.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -208,7 +214,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <div data-md-component="skip">
       
         
-        <a href="#codage-des-images" class="md-skip">
+        <a href="#bonus-binaire-et-hexadecimal" class="md-skip">
           Aller au contenu
         </a>
       
@@ -241,7 +247,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              4 - Les images
+              Bonus - Binaire et hexadécimal
             
           </span>
         </div>
@@ -2226,7 +2232,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    🚧 Alien (débranché)
+    Python avec Alien
     
   </span>
   
@@ -2244,12 +2250,12 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
     <li class="md-nav__item">
-      <a href="../../python/TP_turtle/" class="md-nav__link">
+      <a href="../../python/atelier_module_turtle/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    🚧 Le module turtle
+    Le module turtle
     
   </span>
   
@@ -2445,7 +2451,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    1 - Le binaire
+    1 - Bits, octets et texte
     
   </span>
   
@@ -2468,7 +2474,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    2 - Le hexadécimal
+    2 - Images et couleurs
     
   </span>
   
@@ -2491,7 +2497,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    3 - Les caractères
+    3 - (TP) Du monde aux données
     
   </span>
   
@@ -2523,7 +2529,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    4 - Les images
+    Bonus - Binaire et hexadécimal
     
   </span>
   
@@ -2536,7 +2542,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
   
   <span class="md-ellipsis">
-    4 - Les images
+    Bonus - Binaire et hexadécimal
     
   </span>
   
@@ -2559,18 +2565,27 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#seance-1" class="md-nav__link">
+  <a href="#1-ecrire-un-nombre-en-binaire" class="md-nav__link">
     <span class="md-ellipsis">
-      Séance 1
+      1. Écrire un nombre en binaire
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#seance-2" class="md-nav__link">
+  <a href="#2-lecriture-hexadecimale" class="md-nav__link">
     <span class="md-ellipsis">
-      Séance 2
+      2. L'écriture hexadécimale
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-les-nombres-negatifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Les nombres négatifs
     </span>
   </a>
   
@@ -3501,32 +3516,7 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5v-2H5V8h14v1h2V5a2 2 0 0 0-2-2m2.7 10.35-1 1-2.05-2 1-1c.2-.21.54-.22.77 0l1.28 1.28c.19.2.19.52 0 .72M12 18.94l6.07-6.06 2.05 2L14.06 21H12z"/></svg>
   
   <span class="md-ellipsis">
-    Déroulement
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../dnl/archive2025/" class="md-nav__link">
-        
-  
-  
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 21H4V10h2v9h12v-9h2zM3 3h18v6H3zm6.5 8h5c.28 0 .5.22.5.5V13H9v-1.5c0-.28.22-.5.5-.5M5 5v2h14V5z"/></svg>
-  
-  <span class="md-ellipsis">
-    Archives 2024-2025
+    Déroulement 2026-2027
     
   </span>
   
@@ -3573,18 +3563,27 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#seance-1" class="md-nav__link">
+  <a href="#1-ecrire-un-nombre-en-binaire" class="md-nav__link">
     <span class="md-ellipsis">
-      Séance 1
+      1. Écrire un nombre en binaire
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#seance-2" class="md-nav__link">
+  <a href="#2-lecriture-hexadecimale" class="md-nav__link">
     <span class="md-ellipsis">
-      Séance 2
+      2. L'écriture hexadécimale
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-les-nombres-negatifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Les nombres négatifs
     </span>
   </a>
   
@@ -3638,41 +3637,289 @@ CONFIG.lang={"allOthersTrash": {"msg": "1 entr\u00e9e non associ\u00e9e au proje
   
 
 
-<h1 id="codage-des-images">Codage des images<a class="headerlink" href="#codage-des-images" title="Permanent link">⚓︎</a></h1>
+<h1 id="bonus-binaire-et-hexadecimal">Bonus : binaire et hexadécimal<a class="headerlink" href="#bonus-binaire-et-hexadecimal" title="Permanent link">⚓︎</a></h1>
 <div class="admonition info">
-<p class="admonition-title">Consignes</p>
-<p>2 activités sur le thème <strong>Images numériques</strong> proposées par l'association des Olympiades Internationales d'Informatique et intégrées au programme de SNT de seconde.</p>
-<p>Les activités sont accessibles à la page <a class="md-button md-button--primary" href="https://concours.castor-informatique.fr/"><strong>concours.castor-informatique.fr</strong></a> </p>
-<ul>
-<li>connectez vous en utilisant le <strong>code du groupe</strong>.</li>
-<li>renseignez les noms de votre binôme</li>
-<li>notez le <strong>code de secours personnel</strong>, afin de reprendre l'activité en cas de coupure</li>
-</ul>
+<p class="admonition-title">Pour les curieux</p>
+<p>Cette page n'est pas exigible en seconde. Elle s'adresse à celles et ceux qui veulent aller plus loin, par exemple avant la spécialité <strong>NSI</strong> en première.</p>
 </div>
-<h2 id="seance-1">Séance 1<a class="headerlink" href="#seance-1" title="Permanent link">⚓︎</a></h2>
-<p>code du groupe : cck3p6e5 </p>
-<div class="admonition abstract">
-<p class="admonition-title">Objectifs</p>
-<ul>
-<li>vocabulaire de l'image numérique : pixels, codage RGB, profondeur, format, encodage</li>
-<li>le format Portable Bit Map</li>
-<li>l'encodage Run-length encoding (RLE)</li>
-</ul>
+<h2 id="1-ecrire-un-nombre-en-binaire">1. Écrire un nombre en binaire<a class="headerlink" href="#1-ecrire-un-nombre-en-binaire" title="Permanent link">⚓︎</a></h2>
+<p>En écriture décimale, la position d'un chiffre indique une puissance de 10 :</p>
+<div class="arithmatex">\[
+685 = 6\times 10^2 + 8 \times 10^1 + 5\times 10^0
+\]</div>
+<p>En binaire, c'est le même principe avec des puissances de 2 :</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Puissances de 2</th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{7}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{6}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{5}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{4}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{3}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{2}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{1}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(2^{0}\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Valeur</td>
+<td style="text-align: center;">128</td>
+<td style="text-align: center;">64</td>
+<td style="text-align: center;">32</td>
+<td style="text-align: center;">16</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">5 = 4 + 1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">89 = 64 + 16 + 8 + 1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<details class="question" open="open">
+<summary>Exercice 1</summary>
+<ol>
+<li>Donne l'écriture décimale de <code>1101</code>, <code>10001</code> et <code>10110</code>.</li>
+<li>Donne l'écriture binaire sur 8 bits de 21, 78 et 216.</li>
+<li>Quel est le plus grand nombre que l'on peut écrire sur 8 bits ?</li>
+</ol>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>13, 17 et 22.</li>
+<li><code>00010101</code>, <code>01001110</code> et <code>11011000</code>.</li>
+<li><code>11111111</code>, soit 255. Sur <span class="arithmatex">\(n\)</span> bits, c'est <span class="arithmatex">\(2^n-1\)</span>.</li>
+</ol>
+</details>
+</details>
+<div class="admonition tip">
+<p class="admonition-title">Avec Python</p>
+<p>Le préfixe <code>0b</code> annonce une écriture binaire. Essaie <code class="highlight"><span class="mb">0b1011</span></code>, puis <code class="highlight"><span class="nb">bin</span><span class="p">(</span><span class="mi">37</span><span class="p">)</span></code>.</p>
+<p><div style="--n-buttons:2" class="term_wrapper"><div style="line-height:24px;--n-lines:5;" id="term_only_7f852316db8e726c6fedf05f9278b284e2ba6044" class="py_mk_wrapper term_solo py_mk_terminal"></div><div class="term_btns_wrapper"><div class="twemoji stdout-ctrl tooltip"><svg viewBox="0 0 24 24" fill="none"     stroke="var(--md-default-fg-color)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"     xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg"> <g>   <path d="M 4,21.4 V 2.6 C 4,2.3 4.3,2 4.6,2 h 11.65 c 0.16,0 0.31,0.06 0.42,0.18 l 3.15,3.15 C 19.94,5.44 20,5.59 20,5.75 V 21.4 C 20,21.73 19.73,22 19.4,22 H 4.6 C 4.3,22 4,21.73 4,21.4 Z" ></path>   <path d="M 16,5.4 V 2.35 C 16,2.16 16.16,2 16.35,2 c 0.09,0 0.18,0.03 0.25,0.10 l 3.29,3.29 C 19.96,5.46 20,5.55 20,5.65 20,5.84 19.84,6 19.65,6 H 16.6 C 16.27,6 16,5.73 16,5.4 Z" ></path>   <path d="m 8,9.25 h 8" ></path>   <path d="M 7.9,13.25 H 15.9"></path>   <path d="M 7.9,11.25 H 14.4" ></path>   <path d="M 7.9,19.25 H 14.4" ></path>   <path d="m 7.9,15.25 h 8" ></path>   <path d="M 7.9,17.25 H 11.9" ></path>   <path d="m 8,5.25 h 4" ></path>   <path d="m 8,7.25 h 4" ></path> </g> <g><path class="stdout-x-ray-svg" d="M 3,11.4 v 6 L 21,13.8 V 7.7 Z" style="fill:var(--md-default-bg-color);stroke-width:0;" ></path></g> </svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Tronquer ou non le feedback dans les terminaux (sortie standard &amp; stacktrace / relancer le code pour appliquer)</span></div><div class="stdout-wraps-btn tooltip svg-switch-btn twemoji deactivated"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M7 21H5V3h2v18m7-18h-2v6h2V3m0 12h-2v6h2v-6m5-3-3-3v2H9v2h7v2l3-3Z"> </path></svg><span style="--tool_shift: 97%;width:19em;" class="tooltiptext bottom">Si activé, le texte copié dans le terminal est joint sur une seule ligne avant d'être copié dans le presse-papier</span></div></div></div></p>
 </div>
-<h2 id="seance-2">Séance 2<a class="headerlink" href="#seance-2" title="Permanent link">⚓︎</a></h2>
-<p>code du groupe : 55afq6nj </p>
-<div class="admonition abstract">
-<p class="admonition-title">Objectifs</p>
-<ul>
-<li>analyser d'une image numérique avec le retouche d'image GIMP (inversion, calques)</li>
-<li>métadonnées d'une image</li>
-<li>formats de fichiers, compression. </li>
-</ul>
-</div><script type="text/javascript">
+<h2 id="2-lecriture-hexadecimale">2. L'écriture hexadécimale<a class="headerlink" href="#2-lecriture-hexadecimale" title="Permanent link">⚓︎</a></h2>
+<p>Les longues suites de 0 et de 1 sont pénibles à lire. On regroupe donc les bits <strong>par 4</strong>, et chaque groupe s'écrit avec un seul symbole, de <code>0</code> à <code>9</code> puis de <code>A</code> à <code>F</code>.</p>
+<div class="grid">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Décimal</th>
+<th style="text-align: center;">Hexadécimal</th>
+<th style="text-align: center;">Binaire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"><code>0</code></td>
+<td style="text-align: center;"><code>0000</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;"><code>1</code></td>
+<td style="text-align: center;"><code>0001</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;"><code>2</code></td>
+<td style="text-align: center;"><code>0010</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;"><code>3</code></td>
+<td style="text-align: center;"><code>0011</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;"><code>4</code></td>
+<td style="text-align: center;"><code>0100</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;"><code>5</code></td>
+<td style="text-align: center;"><code>0101</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;"><code>6</code></td>
+<td style="text-align: center;"><code>0110</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;"><code>7</code></td>
+<td style="text-align: center;"><code>0111</code></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Décimal</th>
+<th style="text-align: center;">Hexadécimal</th>
+<th style="text-align: center;">Binaire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;"><code>8</code></td>
+<td style="text-align: center;"><code>1000</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;"><code>9</code></td>
+<td style="text-align: center;"><code>1001</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;"><code>A</code></td>
+<td style="text-align: center;"><code>1010</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;"><code>B</code></td>
+<td style="text-align: center;"><code>1011</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;"><code>C</code></td>
+<td style="text-align: center;"><code>1100</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;"><code>D</code></td>
+<td style="text-align: center;"><code>1101</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;"><code>E</code></td>
+<td style="text-align: center;"><code>1110</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;"><code>F</code></td>
+<td style="text-align: center;"><code>1111</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Un octet s'écrit donc avec <strong>2 symboles</strong> : <code>1011 0011</code> s'écrit <code>B3</code>.</p>
+<details class="question" open="open">
+<summary>Exercice 2 : les couleurs du web</summary>
+<p>Sur une page web, une couleur s'écrit avec <code>#</code> et ses trois octets en hexadécimal : rouge, vert, bleu. Par exemple, <code>#FF0000</code> est un rouge pur.</p>
+<ol>
+<li>Quelle couleur est <code>#FFFF00</code> ? Et <code>#000000</code> ?</li>
+<li>Écris en hexadécimal la couleur (16, 179, 108).</li>
+</ol>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>Du jaune, puis du noir.</li>
+<li><code>#10B36C</code>.</li>
+</ol>
+</details>
+</details>
+<details class="question" open="open">
+<summary>Exercice 3 : les adresses MAC</summary>
+<p>Chaque carte réseau possède une adresse MAC de 6 octets. Dans une adresse attribuée en usine, les 3 premiers octets désignent le fabricant et les 3 suivants le numéro de la carte. Voici une adresse : <code>00:1C:B3:4F:25:FE</code>.</p>
+<ol>
+<li>Combien de bits compte une adresse MAC ?</li>
+<li>Écris le dernier octet en binaire.</li>
+<li>Les téléphones récents se présentent souvent aux réseaux wifi avec une adresse MAC tirée au hasard. À ton avis, pourquoi ?</li>
+</ol>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>6 × 8 = 48 bits.</li>
+<li><code>FE</code> s'écrit <code>1111 1110</code>.</li>
+<li>Une adresse fixe permet de reconnaître un appareil, donc de suivre les déplacements de la personne qui le porte. Le métro de Londres, par exemple, explique <a href="https://tfl.gov.uk/corporate/privacy-and-cookies/wi-fi-data-collection">comment il utilise les données wifi</a> de ses voyageurs.</li>
+</ol>
+</details>
+</details>
+<h2 id="3-les-nombres-negatifs">3. Les nombres négatifs<a class="headerlink" href="#3-les-nombres-negatifs" title="Permanent link">⚓︎</a></h2>
+<p>Comment écrire <span class="arithmatex">\(-5\)</span> avec seulement des 0 et des 1 ? Les ordinateurs utilisent en général le <strong>complément à deux</strong>, qui garantit que la somme de deux nombres opposés donne zéro.</p>
+<div class="admonition example">
+<p class="admonition-title">Coder <span class="arithmatex">\(-5\)</span> sur 4 bits</p>
+<ol>
+<li>On écrit 5 en binaire : <code>0101</code>.</li>
+<li>On inverse tous les bits : <code>1010</code>.</li>
+<li>On ajoute 1 : <code>1011</code>.</li>
+</ol>
+<p>Vérification : <code>0101 + 1011 = 1 0000</code>. La retenue ne tient pas sur 4 bits, il reste bien <code>0000</code>.</p>
+</div>
+<p>Un nombre négatif commence toujours par <code>1</code>. Le plus grand entier que l'on peut écrire sur <span class="arithmatex">\(n\)</span> bits avec cette règle est <span class="arithmatex">\(2^{n-1}-1\)</span>, soit 127 sur 8 bits.</p>
+<details class="question" open="open">
+<summary>Exercice 4</summary>
+<ol>
+<li>Code <span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(-56\)</span> sur 8 bits.</li>
+<li>Quels nombres sont codés par <code>0110 1100</code> et <code>1110 1101</code> ?</li>
+</ol>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li><code>1111 1111</code> et <code>1100 1000</code>.</li>
+<li>108 et <span class="arithmatex">\(-19\)</span>.</li>
+</ol>
+</details>
+</details>
+<details class="question" open="open">
+<summary>Exercice 5 : le bug de l'an 2038</summary>
+<p>De nombreux systèmes mesurent le temps en secondes depuis le 1<sup>er</sup> janvier 1970, sur 32 bits, avec la règle du complément à deux.</p>
+<ol>
+<li>Quel est le plus grand nombre de secondes que l'on peut enregistrer ?</li>
+<li>Convertis ce nombre en années.</li>
+<li>Avec l'article <a href="https://fr.wikipedia.org/wiki/Bug_de_l%27an_2038">Bug de l'an 2038</a>, explique ce qu'afficheront ces systèmes le 19 janvier 2038 à 3 h 14 min 8 s.</li>
+</ol>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li><span class="arithmatex">\(2^{31}-1 = 2\,147\,483\,647\)</span> secondes.</li>
+<li>Environ 68 ans, d'où l'année 2038.</li>
+<li>Le compteur passe au plus petit nombre négatif : ces systèmes afficheront le 13 décembre 1901.</li>
+</ol>
+</details>
+</details><script type="text/javascript">
 CONFIG.needMermaid = false;
-CONFIG.overlordClasses = [];
-globalThis.PAGE_IDES_CONFIG = '.\x1e{}\x1e0a0b.'
-</script>
+CONFIG.overlordClasses = ["Terminal", "GlobalRunnersManager"];
+globalThis.PAGE_IDES_CONFIG = '.\x1e{,muxda56D1]9finp_82.[oc:klw7bs-}qtv3 hyC0re4g\x1e0a010I0R0Q0c0r0w0p0A0N0r0C0n0s0h0t0K0k0i0f0D0s0R0C0t0i0x0i0n0R0f0n0P0h0n0m0t0C0s0D0t0s0S0R0t0D0g0i0P0S0S010y0L0U0q0(0p0g0c0R1l0L010O0w0f0g0T0R0E0j0u1p010b1w0R0p0J0r0x0#0W0p0I1v011I1K1M0r0W0Y1O1Q1L1T1m1V1J010d0E0X1$1S1(1U1W011P0Q0Q1;1R1)1w1^0q0d0D0A0o0x1Z1D0I0E1@1,1/0x0Q0R0I280E2a2c1w0q0w2k281#1P1=1S2m012o2q2t1~2w0R0e0x0A0d0f0 1v0v0l1,2D2F2H0 0r1t0I0M1z2b1m2L2N2E2G2I0f0r0z0B2X0L2Z2n0N2U0#0r250D2,0v0V0d0Q0I0A1u1,0g251L0r1p2;0p1^0o0c1B1D0r0E2v2M2/0q0o0r0B0M0o0W1v0p0d0A0A1,2g27250c3o1v0F0k1,3m3o0R2?0o2k2K3h010g0d0I0w0r0Q0d381m0P3v3U0r0T0Q0w0d0q1v3X1w0w0Q2I1|0o0p3!3$3(1v3D1w1/0H3S3U2w3|350A0g0N1v0n321/3v0R0c0w0J3H0g0E1/2}0o0#0E3e0I0g0x0z0I0Q4p1u1m470A492n2g0n0o3t2r0c1U0P0D0k0P0k0k1^2k0f3%2i0x3P0!0n0n1v0t0P3+1_4U0~0 1f4q1v4s0d0R0G0G.'
+</script><script src="../../js-per-pages/0-generic-python-snippets-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/1-error_logs-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/1-packagesInstaller-install-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/1-runtimeManager-runtime-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/2-0-runnersManager-runners.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/2-pyodideSectionsRunner-runner-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/3-terminalRunner-term.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
+<script src="../../js-per-pages/start-pyodide.js" crossorigin="anonymous" referrerpolicy="no-referrer" charset="utf-8" type="module"></script>
+
 
 
 
@@ -3721,7 +3968,7 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e{}\x1e0a0b.'
       <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
         
           
-          <a href="../CodagesC/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: 3 - Les caractères">
+          <a href="../CodagesC/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: 3 - (TP) Du monde aux données">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -3731,7 +3978,7 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e{}\x1e0a0b.'
                 Précédent
               </span>
               <div class="md-ellipsis">
-                3 - Les caractères
+                3 - (TP) Du monde aux données
               </div>
             </div>
           </a>
@@ -3919,6 +4166,8 @@ globalThis.PAGE_IDES_CONFIG = '.\x1e{}\x1e0a0b.'
         <script src="../../xtra/javascripts/rituels.js"></script>
       
         <script src="../../xtra/javascripts/exerciseurs.js"></script>
+      
+        <script src="../../xtra/javascripts/alien.js"></script>
       
         <script src="../../js/open_in_new_tab.js"></script>
       
